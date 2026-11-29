@@ -1,277 +1,213 @@
 {
-  "generated_at_kst": "2026-11-28 13:03 KST",
-  "period": "11/27 07:00 ~ 11/28 07:00 KST",
+  "generated_at_kst": "2026-11-29 12:08 KST",
+  "period": "11/28 07:00 ~ 11/29 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "S&P 500, Nasdaq은 AI 낙관론이 다시 돌아오면서 1년여 만에 최고의 주를 마감합니다 — VZ, ANT, ADBE, TSLA In Focus",
-        "description": "한편, 다우존스 지수는 2022년 10월 이후 최고의 한 주를 기록했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss",
+        "title": "월마트와 코스트코가 올해 S&P 500과 나스닥을 이겼습니다. 2027년의 Better Buy는 다음과 같습니다.",
+        "description": "Walmart나 Costco 대신 Target의 재출현은 더 높은 수익 잠재력을 제공할 가능성이 높습니다.",
+        "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 06:29",
+        "publishedAt": "11/29 03:05",
         "score": 10
       },
       {
-        "title": "연준 금리 인상 기대에도 불구하고 귀금속 가격이 최근 저점에서 회복을 연장함에 따라 금은 3% 급등",
-        "description": "금요일 금 가격은 급등하여 아티파이에 대한 정서가 개선되면서 주초에 도달한 15개월 최저치에서 회복세를 이어갔습니다.",
-        "url": "https://investorshub.advfn.com/market-news/article/40773/gold-surges-3-as-precious-metals-extend-recovery-from-recent-lows-despite-fed-rate-hike-expectations?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/27 19:15",
-        "score": 10
+        "title": "AI 투자 우려 속 기술주 반등…나스닥 2.3% 상승 [뉴욕증시]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026112857597",
+        "source": "hankyung.com",
+        "publishedAt": "11/28 07:11",
+        "score": 8
       },
       {
-        "title": "다우존스 선물: 주식시장이 강세를 보이고 Tesla가 7건의 신규 매수를 주도합니다. Nvidia의 Jensen Huang이 국회의사당으로 향합니다",
-        "description": "거칠고 강력한 시장 주간에 Tesla 주식은 신규 매수를 주도합니다. Nvidia의 Jensen Huang이 국회의사당으로 향하고 있습니다.",
-        "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-stock.html?.tsrc=rss",
+        "title": "JP Morgan Chase & Company 주식은 S&P 500보다 실적이 저조합니까?",
+        "description": "JPMorgan Chase & Co. 주식은 지난 1년 동안 S&P 500에 비해 뒤처져 있는 반면, 분석가들은 이 주식의 전망에 대해 조심스럽게 낙관하고 있습니다.",
+        "url": "https://www.barchart.com/story/news/9045410/is-jp-morgan-chase-company-stock-underperforming-the-s-p-500?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 04:54",
-        "score": 9
-      },
-      {
-        "title": "S&P 500 선물 상위 7,300위로 주식 선물이 추수감사절 밤에 찢어졌습니다.",
-        "description": "월스트리트가 추수감사절을 쉬고 있는 동안 선물은 현물 시장에서는 볼 수 없었던 급등을 보였습니다. 얇은 볼륨, 미스터리한 촉매제, 완고한 격차",
-        "url": "https://247wallst.com/investing/2026/11/27/stock-futures-rip-on-thanksgiving-night-as-sp-500-futures-top-7300/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/27 21:02",
+        "publishedAt": "11/29 04:20",
         "score": 6
       },
       {
-        "title": "State Street SPDR S&P 500 ETF Trust(SPY)가 귀하의 투자 레이더에 포함되어야 합니까?",
-        "description": "SPY에 대한 스타일 박스 ETF 보고서",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/state-street-spdr-p-500-102002352.html?.tsrc=rss",
+        "title": "Anthropic은 Nasdaq-100을 향하고 있습니다. 이것이 QQQ 투자자에게 의미하는 바는 다음과 같습니다.",
+        "description": "이 ETF의 주주들은 의도적으로 매수하든 아니든 Claude Maker를 소유하려고 합니다.",
+        "url": "https://www.fool.com/investing/2026/11/28/anthropic-is-headed-for-the-nasdaq-100-here-s-what-that-means-for-qqq-investors/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/27 19:20",
+        "publishedAt": "11/29 03:41",
+        "score": 6
+      },
+      {
+        "title": "빅 롱? Michael Burry는 Nasdaq-100 Short를 마감하고 그의 포트폴리오가 이제 거의 완전히 길어졌다고 말합니다.",
+        "description": "AI 붐에 반대하는 투자자는 방금 진로를 바꿨지만 그의 목록에는 여전히 목표가 있습니다. 마이클 버리(Michael Burry)의 새 책에서 그가 어떤 주식을 보유하고 있는지 공개합니다.",
+        "url": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/29 00:55",
         "score": 6
       }
     ],
     "kr_market": [
       {
-        "title": "[마감시황] 외국인 1조원 넘게 샀다…코스피 4900선 회복·코스닥 8% 급등 마감",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202611275045i",
-        "source": "hankyung.com",
-        "publishedAt": "11/27 15:49",
-        "score": 10
-      },
-      {
-        "title": "서울의 안정화 희망에 삼성전자 주가 4.55% 급등",
-        "description": "코스피는 당국이 마켓펀드 확대에 무게를 두는 가운데 미국의 칩 관세 면제로 무역 우려가 완화되면서 4.34% 급등했다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-jump-4-192812989.html?.tsrc=rss",
+        "title": "삼성전자(KOSE:A005930), 워치헬스 기능 확장, 주가는 여전히 저렴할까?",
+        "description": "갤럭시 워치 건강 업그레이드 및 삼성전자 주식 삼성전자(KOSE:A005930)가 최근 자사의 뉴스에서 주요 건강 추적 업데이트를 추진했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-extends-150859709.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 04:28",
-        "score": 8
-      },
-      {
-        "title": "\"눈물 쏟고 고개 숙이고\"…코스피 반토막에 전문가들도 '충격'",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202611274867H",
-        "source": "hankyung.com",
-        "publishedAt": "11/27 18:17",
+        "publishedAt": "11/29 00:08",
         "score": 5
       },
       {
-        "title": "바이오·로봇·배터리 급등…코스닥 간만에 웃었다",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026112753921",
-        "source": "hankyung.com",
-        "publishedAt": "11/27 17:45",
+        "title": "삼성전자(KOSE:A005930)의 AI 리더십 개편은 무엇을 시사하는가?",
+        "description": "삼성전자(KOSE:A005930)는 반도체와 모바일 사업부에 초점을 맞춘 대대적인 임원 개편을 발표했습니다. 광고로 인정받은 엔지니어",
+        "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-signaling-131332437.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/28 22:13",
         "score": 5
       },
       {
-        "title": "'증안펀드 증액' 기대에 코스닥 급등",
+        "title": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026112754441",
+        "url": "https://www.hankyung.com/article/2026112862667",
         "source": "hankyung.com",
-        "publishedAt": "11/27 17:43",
+        "publishedAt": "11/28 21:51",
+        "score": 5
+      },
+      {
+        "title": "코스피 5000선 뚫을까…증안펀드·젠슨 황에 쏠린 눈[다음주 주요변수 미리보기]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202611275312i",
+        "source": "hankyung.com",
+        "publishedAt": "11/28 12:00",
+        "score": 5
+      },
+      {
+        "title": "삼성전자 출신 임원도 경고…韓 반도체 웃고 있을 때 아니다 [강경주의 테크X]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026112750696",
+        "source": "hankyung.com",
+        "publishedAt": "11/28 09:30",
         "score": 5
       }
     ],
     "macro": [
       {
-        "title": "[한상춘의 세계경제 읽기] 한국 아크로호의 북극 항해 성공… 바이오업계도 관심 가져야",
+        "title": "'안전자산' 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
         "description": "",
-        "url": "https://www.hankyung.com/article/202611029902i",
+        "url": "https://www.hankyung.com/article/202611262188i",
         "source": "hankyung.com",
-        "publishedAt": "11/27 08:28",
-        "score": 1
+        "publishedAt": "11/28 13:00",
+        "score": 5
       }
     ],
     "bonds": [
       {
-        "title": "나스닥은 국채 수익률이 장기 5.29%를 기록하면서 시장 반등을 주도했습니다.",
-        "description": "채권수익률 상승에도 주가 상승. 다우와 S&P 500은 0.5% 상승",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-leads-market-rebound-treasury-195242969.html?.tsrc=rss",
+        "title": "주간 스프레드: 이번 주 미국 국채 수익률과 달러의 형성 원인",
+        "description": "주식 반등으로 인해 2026년 11월 27일로 끝나는 주 동안 미국 국채에 대한 수요가 줄어들었고, 이로 인해 금리가 낮은 국채 수익률이 높아졌습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-2/cNb6BZLR9VS?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 04:52",
+        "publishedAt": "11/28 08:52",
         "score": 8
       }
     ],
     "commodities": [
       {
-        "title": "캐나다 원자재: 중동에서 분쟁이 계속되면서 유가는 혼조세를 보이고 있습니다.",
-        "description": "원유 가격은 금요일 오전 중반 중동 지역의 분쟁이 계속되면서 혼조세를 보였습니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/canada-commodities-oil-prices-mixed-145049962.html?.tsrc=rss",
+        "title": "주목해야 할 Dorchester Minerals 및 기타 2가지 최고 에너지 주식",
+        "description": "금리 거래자들은 차입 비용이 향후 10년 동안 높은 수준을 유지할 수 있으며 이로 인해 에너지 안보가 다시 제자리로 돌아올 것이라고 확신하고 있습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/dorchester-minerals-2-other-top-121010371.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/27 23:50",
-        "score": 5
-      },
-      {
-        "title": "Commerzbank는 미국 주식 선물이 회복되면서 국채가 하락하고 유가가 상승했다고 말합니다.",
-        "description": "미국 국채는 금요일 초반 거래에서 하락세를 보인 반면, 미국 주식 선물은 이후에도 계속 회복세를 보였습니다.",
-        "url": "https://finance.yahoo.com/economy/policy/articles/treasuries-fall-us-equity-futures-112819287.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/27 20:28",
-        "score": 5
-      },
-      {
-        "title": "월가서 '금값 바닥론' 솔솔 [한경 프리미엄9 TODAY]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026112753341",
-        "source": "hankyung.com",
-        "publishedAt": "11/27 17:23",
-        "score": 5
-      },
-      {
-        "title": "에너지 전달은 주목해야 할 3가지 상위 파이프라인 주식을 이끌고 있습니다.",
-        "description": "유조선 공격과 정유소 가동 중단으로 인한 공급 우려로 인해 가격이 상승하고 원유가 실제로 어떻게 작동하는지에 관심이 쏠리면서 석유가 다시 주목을 받고 있습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/energy-transfer-heads-3-top-191152076.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 04:11",
-        "score": 3
-      },
-      {
-        "title": "부문 업데이트: 금요일 오후 에너지주 상승",
-        "description": "금요일 오후 에너지주는 NYSE 에너지 부문 지수가 1.6% 상승하고 세인트 루이스가 상승하는 등 상승세를 보였습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-friday-174441830.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 02:44",
+        "publishedAt": "11/28 21:10",
         "score": 3
       }
     ],
     "fx": [
       {
-        "title": "미국 달러 가격 예측: DXY는 EUR/USD, GBP/USD가 ECB, BoE에 무게를 두면서 103.86 아래로 미끄러집니다.",
-        "description": "미국 달러 가격 예측: EUR/USD가 1.0999를 바라보고 GBP/USD가 1.3131 피벗을 테스트함에 따라 DXY는 거의 확실한 Fed 인상 전에 103.86 피벗 아래로 미끄러집니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064317496.html?.tsrc=rss",
+        "title": "Jensen Huang이 Nvidia CEO로 돌아왔습니다. 그의 5000억 달러 규모의 AI 자금 조달 계획은 여전히 ​​1달러도 투자하지 않았습니다. NVDA 주식의 의미.",
+        "description": "Huang은 Nvidia로 돌아왔지만 그의 5000억 달러 규모의 AI 자금 조달 계획은 단일 거래에 자금을 지원하지 않았으며 이를 성공시키려면 더 많은 위험을 감수해야 할 수도 있습니다.",
+        "url": "https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/27 15:43",
-        "score": 7
-      },
-      {
-        "title": "Palantir, 유럽 수요 증가에 따라 대규모 방산 계약 체결",
-        "description": "거대 소프트웨어 회사의 다음 성장 기회는 미국 너머에 있습니다.",
-        "url": "https://finance.yahoo.com/technology/articles/palantir-lands-major-defense-deal-175756769.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 02:57",
-        "score": 3
-      },
-      {
-        "title": "달러는 T-Note 수익률로 더 높이 움직입니다.",
-        "description": "달러 지수(DXY00)는 금요일에 +0.37% 상승했습니다. 달러는 달러 금리를 강화시키는 T-note 수익률 상승 속에 금요일 상승했습니다.",
-        "url": "https://www.barchart.com/story/news/9036638/dollar-moves-higher-with-t-note-yields?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 04:27",
+        "publishedAt": "11/29 04:55",
         "score": 1
       },
       {
-        "title": "달러 랠리의 다음 단계는 무엇입니까? 투자자가 주목해야 할 ETF",
-        "description": "미 달러화는 연준의 매파적 기대와 AI 관련 불확실성 속에서 상승세를 보이고 있다. 투자자들이 돈을 벌기 위해 고려할 수 있는 ETF는 다음과 같습니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/whats-next-dollar-rally-etfs-154500717.html?.tsrc=rss",
+        "title": "BCA 연구는 금으로 돌아오기 전에 지속적인 미국 달러 정점을 기다리고 있습니다",
+        "description": "BCA 리서치는 금에 대한 매수 포지션을 청산했으며 미국 달러가 지속적인 정점에 도달한 후에야 시장에 다시 진입할 계획입니다.",
+        "url": "https://investorshub.advfn.com/market-news/article/40810/bca-research-awaits-sustained-us-dollar-peak-before-returning-to-gold?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 00:45",
+        "publishedAt": "11/28 20:39",
         "score": 1
       },
       {
-        "title": "미국 달러는 사전 무역을 앞두고 금요일 오전에 혼합되었습니다. 세인트루이스 GDPNow",
-        "description": "미국 달러는 금요일 오전 주요 거래 상대국에 대해 혼조세를 보였습니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-mixed-early-friday-122715199.html?.tsrc=rss",
+        "title": "주간 스프레드: 이번 주 미국 국채 수익률과 달러의 형성 원인",
+        "description": "주식 반등으로 인해 2026년 11월 27일로 끝나는 주 동안 미국 국채에 대한 수요가 줄어들었고, 이로 인해 금리가 낮은 국채 수익률이 높아졌습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-2/cNb6BZLR9VS?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/27 21:27",
+        "publishedAt": "11/28 08:52",
         "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "TSMC 주식은 미국 관세 제안으로 칩이 목록에서 제외됨에 따라 1.84% 상승",
-        "description": "USTR은 대만산 제품에 대해 최대 15%의 관세를 제안했지만 반도체와 서버는 면제된 것으로 보이며 공개 의견은 1월 5일 마감될 예정입니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html?.tsrc=rss",
+        "title": "워렌 버핏은 수탁자에게 아내의 상속 재산 중 90%를 하나의 S&P 500 펀드에 투자하라고 지시하고 뱅가드로 명명했습니다. $500,000의 경우 VOO의 연간 비용은 $150이고 SPY의 비용은 $472.50입니다.",
+        "description": "버핏의 유언장은 수탁자에게 자신의 미망인 상속 재산의 90%가 어디로 가야 하는지 정확히 알려주며, 그는 펀드 회사의 이름을 지정하지만 종목표는 지정하지 않습니다. S&P 500 E 2종",
+        "url": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 04:46",
-        "score": 3
-      },
-      {
-        "title": "트럼프의 새로운 관세가 대만을 강타했지만 칩은 아끼지 않았습니다. TSMC와 Apple에게는 좋은 소식입니다.",
-        "description": "주요 시사점워싱턴은 대만에 대해 최대 15%의 관세를 제안했으며, 협상이 실패할 경우 최대 25%의 관세를 제안했습니다. 대만 고시로 칩·스마트폰·PC·서비스 제외",
-        "url": "https://www.tikr.com/blog/trumps-new-tariffs-hit-taiwan-but-spare-its-chips-thats-good-news-for-tsmc-and-apple?ref=yahoofinance&tlnk=yf-261127-wff3mmwm&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/27 22:40",
-        "score": 3
-      },
-      {
-        "title": "검토 및 미리보기: 감사 거래",
-        "description": "금요일에 주식이 반등하여 지수가 2008년 이후 최고의 한 주를 보냈습니다.",
-        "url": "https://finance.yahoo.com/m/b4b967f3-ecb0-3cea-89c7-f0d0c38cee92/review-%26-preview%3A-gratitude.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 06:00",
+        "publishedAt": "11/29 02:23",
         "score": 1
       },
       {
-        "title": "시장 변동으로 인해 소매 거래자들이 겁을 먹고 CME 그룹이 18% 상승했습니다.",
-        "description": "Investing.com과 Yahoo Finance LLC는 아래 링크를 통해 일부 항목에 대해 수수료나 수익을 얻을 수 있습니다.",
-        "url": "https://finance.yahoo.com/markets/options/articles/market-swings-spooked-retail-traders-204136574.html?.tsrc=rss",
+        "title": "Fortuna Mining (TSX:FVI)은 187% 상승한 후 적정 가치 이하로 거래됩니까?",
+        "description": "Fortuna Mining은 장기 보유자에게 다년간 매우 강력한 주가 상승을 보상했지만 최근 주가 변동으로 인해 새로운 질문이 제기되었습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/does-fortuna-mining-tsx-fvi-151011027.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 05:41",
+        "publishedAt": "11/29 00:10",
         "score": 1
       },
       {
-        "title": "AI 칩 주가는 급등했고 워렌 버핏의 애플은 26% 상승했다.",
-        "description": "Investing.com과 Yahoo Finance LLC는 아래 링크를 통해 일부 항목에 대해 수수료나 수익을 얻을 수 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-swung-wildly-204129003.html?.tsrc=rss",
+        "title": "Palantir Technologies(PLTR), 폴란드 국방 소프트웨어 계약 체결",
+        "description": "Palantir Technologies(NasdaqGS:PLTR)는 전장 분석을 위해 Maven 스마트 시스템 소프트웨어를 폴란드 국방부에 공급하기로 합의했습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-signed-poland-020938771.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 05:41",
+        "publishedAt": "11/28 11:09",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "AST SpaceMobile은 Berenberg의 목표 가격을 30달러로 인하했음에도 불구하고 2% 상승했고, Rocket Lab은 Electron 출시 후 5% 상승했습니다. Cathie Wood가 지원하는 SpaceX가 3% 상승",
-        "description": "3개의 우주주가 연휴를 앞두고 반등하고 있지만, 단 한 곳만이 잔혹한 분석가 재설정을 받았습니다. 위성에 대한 베렌버그의 경고는 경고인가?",
-        "url": "https://247wallst.com/investing/2026/11/27/ast-spacemobile-gains-2-despite-berenbergs-price-target-cut-to-30-rocket-lab-climbs-5-after-electron-launch-cathie-wood-backed-spacex-rises-3/?.tsrc=rss",
+        "title": "AI 칩 주식 2종 매수 후 5년간 보유",
+        "description": "매각으로 인해 수년간의 성장이 아직 남아 있는 두 리더가 하락했습니다.",
+        "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/27 23:04",
-        "score": 8
-      },
-      {
-        "title": "AI 칩 주가는 급등했고 워렌 버핏의 애플은 26% 상승했다.",
-        "description": "Investing.com과 Yahoo Finance LLC는 아래 링크를 통해 일부 항목에 대해 수수료나 수익을 얻을 수 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-stocks-swung-wildly-204129003.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 05:41",
+        "publishedAt": "11/29 03:20",
         "score": 7
       },
       {
-        "title": "화웨이가 HBM 칩을 개발하면서 마이크론은 새로운 AI 메모리 위협에 직면",
-        "description": "화웨이는 맞춤형 고대역폭 메모리 기술을 개발하고 있습니다.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/micron-faces-ai-memory-threat-171328560.html?.tsrc=rss",
+        "title": "예측: Palantir와 Nvidia는 2027년 말까지 이만큼 가치가 있을 것입니다(힌트: 단 1개만 매수)",
+        "description": "포트폴리오를 위해 이러한 AI 충실한 회사 중 하나를 선택하려는 투자자는 지금 당장 쉽게 선택할 수 있습니다.",
+        "url": "https://www.fool.com/investing/2026/11/28/prediction-palantir-and-nvidia-will-be-worth-this-much-by-year-end-2027-hint-only-1-is-a-buy/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/28 02:13",
-        "score": 7
-      },
-      {
-        "title": "ARK 자율 기술 및 로봇공학 ETF(ARKQ) 매각: 11월 25일 Tesla가 주도",
-        "description": "이 펀드는 1억 4,960만 달러의 주식을 매각하여 33개 직위를 감원하고 아무것도 추가하지 않았으며 Tesla와 SpaceX가 가장 큰 감소를 보였습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ark-autonomous-technology-robotics-etf-110448164.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/27 20:04",
-        "score": 7
-      },
-      {
-        "title": "2028년 이전에는 TSMC에 위협이 되지 않습니다: 인텔의 파운드리 격차는 여전히 엄청납니다",
-        "description": "Intel은 15년 만에 최고의 데이터 센터 성장을 기록했지만 파운드리에서는 여전히 현금이 부족하고 TSMC는 AI 수요가 공급을 초과한다고 말합니다. 누락된 서명 1개",
-        "url": "https://247wallst.com/investing/2026/11/27/no-threat-to-tsmc-before-2028-intels-foundry-gap-is-still-huge/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/28 00:45",
+        "publishedAt": "11/28 23:44",
         "score": 6
+      },
+      {
+        "title": "AI 투자 우려 속 기술주 반등…나스닥 2.3% 상승 [뉴욕증시]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026112857597",
+        "source": "hankyung.com",
+        "publishedAt": "11/28 07:11",
+        "score": 6
+      },
+      {
+        "title": "예측: 이것은 1년 후 인류 주식의 가격이 될 것입니다",
+        "description": "뜨거운 IPO 주식은 이미 하락하고 있습니다.",
+        "url": "https://www.fool.com/investing/2026/11/28/prediction-this-will-be-anthropic-stock-s-price-in-1-year/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/29 03:50",
+        "score": 5
+      },
+      {
+        "title": "Anthropic은 Nasdaq-100을 향하고 있습니다. 이것이 QQQ 투자자에게 의미하는 바는 다음과 같습니다.",
+        "description": "이 ETF의 주주들은 의도적으로 매수하든 아니든 Claude Maker를 소유하려고 합니다.",
+        "url": "https://www.fool.com/investing/2026/11/28/anthropic-is-headed-for-the-nasdaq-100-here-s-what-that-means-for-qqq-investors/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/29 03:41",
+        "score": 5
       }
     ]
   }
