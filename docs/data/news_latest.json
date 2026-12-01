@@ -1,179 +1,212 @@
 {
-  "generated_at_kst": "2026-11-30 12:36 KST",
-  "period": "11/29 07:00 ~ 11/30 07:00 KST",
+  "generated_at_kst": "2026-12-01 20:03 KST",
+  "period": "11/30 07:00 ~ 12/01 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "AI 주식의 약세장은 국제 ETF에 좋은 소식이 될 수 있습니다 - 이 한 가지 큰 이유",
-        "description": "미국 주식 시장 매도세로 인해 달러가 약세를 보인다면 이는 해외 주식을 매수하는 것이 더 낫다는 의미입니다.",
-        "url": "https://www.fool.com/investing/2026/11/29/a-bear-market-in-ai-stocks-could-be-good-news-for-international-etfs-for-this-1-big-reason/?.tsrc=rss",
+        "title": "모건스탠리, 강세장이 다음 단계로 접어들면서 매수할 주식 10개 선정",
+        "description": "Morgan Stanley는 칩 주식의 강력한 복귀를 앞두고 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 01:50",
+        "publishedAt": "12/01 03:34",
         "score": 6
       },
       {
-        "title": "Arthur Hayes는 Trump의 Nvidia 움직임을 구제 금융 신호로 보고 '말도 안 될 정도로 놀라운' 암호화폐 강세장을 열 수 있다고 말합니다.",
-        "description": "Hayes는 연준이 다시 돈을 인쇄하기 전에 투자자들이 얼마나 많은 시장 고통을 경험해야 하는지에 대한 문제일 뿐이라고 말했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-trump-nvidia-bailout-signal-ridiculously-amazing-crypto-bull-market/cNR5GACR9ni?.tsrc=rss",
+        "title": "업데이트: 통신 서비스, 기술은 미국 주식 지수를 상승시키는 데 도움이 되고 재무부는 달러화로 상승합니다.",
+        "description": "(첫 번째 단락의 지수/가격 변동, 거시 경제 데이터 및 회사 뉴스 업데이트)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-help-lift-182404104.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 17:10",
-        "score": 5
-      },
-      {
-        "title": "주식시장은 이번 세기에 두 번째로 뭔가를 했고, 다음에 무슨 일이 일어날지에 대한 역사는 분명합니다.",
-        "description": "현재 매도세에는 분명한 분열이 있으며 이로 인해 일부 주식이 매도되었을 수도 있습니다.",
-        "url": "https://www.fool.com/investing/2026/11/29/stock-market-did-something-second-time-century-history-what-happens-next/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/30 04:35",
+        "publishedAt": "12/01 03:24",
         "score": 4
       },
       {
-        "title": "그녀는 2028년 초에 은퇴하여 120만 달러의 401(k), 80%의 주식을 보유할 계획입니다. 월스트리트의 기록적인 이익 베팅이 반등하고 주가가 10% 하락하면 인출이 시작되자마자 그녀는 $96,000를 잃게 됩니다",
-        "description": "전통적 401(k)에 120만 달러, 그 중 80%를 주식으로 갖고 2028년 초에 은퇴할 계획인 가상의 저축자를 생각해 보십시오. 그녀의 추론은 간단하다",
-        "url": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss",
+        "title": "월스트리트에 따르면 Palantir 주식의 상승 여력은 40%입니다.",
+        "description": "Palantir는 공개 기업으로서 역사상 가장 빠른 성장을 기록했지만, 내부자들이 조용히 매수하는 동안 주가는 계속 하락하고 있습니다. 그 격차는 무엇입니까?",
+        "url": "https://247wallst.com/investing/2026/11/30/palantir-stock-has-40-upside-potential-according-to-wall-street/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 11:18",
+        "publishedAt": "12/01 02:33",
         "score": 4
       },
       {
-        "title": "억만장자 기술 투자자가 이 5개 AI 주식에 큰 투자를 했습니다.",
-        "description": "Lone Pine의 Stephen Mandel은 3분기에 Amazon, Meta, TSMC, Alphabet 및 Intel의 주식을 공격적으로 매입했습니다.",
-        "url": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
+        "title": "기술 주식이 회복을 연장함에 따라 상장 거래 자금, 주식 선물이 벨 프리 월요일에 더 높아졌습니다.",
+        "description": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.3% 상승했고 적극적으로 거래되었습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 01:33",
-        "score": 2
+        "publishedAt": "11/30 23:08",
+        "score": 4
+      },
+      {
+        "title": "Bill Ackman은 주식 시장이 2026년을 마무리할 \"강세장 위치에 있다\"고 말했습니다.",
+        "description": "Bill Ackman은 인덱스 펀드, 레버리지 퀀트, 매파적으로 들리지 않는 연준을 기반으로 하는 연말 랠리를 보고 있습니다. 국채수익률 4.94%와 2개 예정",
+        "url": "https://247wallst.com/investing/2026/11/30/bill-ackman-says-the-stock-market-is-positioned-for-a-bull-run-to-finish-2026/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/30 22:22",
+        "score": 4
       }
     ],
     "kr_market": [
       {
-        "title": "AI 주도 랠리가 풀리면서 한국 주식은 불확실한 2027년에 직면",
-        "description": "Investing.com -- 기록적인 1,540억 달러의 외국 자본 유출과 약세로 인해 2027년 한국 주식은 어려운 전망에 직면해 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/south-korean-stocks-face-uncertain-041821257.html?.tsrc=rss",
+        "title": "코스피 6% 급등에 삼성전자 주가 7.04% 급등",
+        "description": "한국이 시장안정기금을 확대하자 외국인 투자자들은 서울에 2조8790억 원을 쏟아 부었다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-jump-7-174033861.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 13:18",
-        "score": 5
+        "publishedAt": "12/01 02:40",
+        "score": 10
       },
       {
-        "title": "네이버, AI 팩토리 구축 속도…수익성도 잡을까",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026112972031",
-        "source": "hankyung.com",
-        "publishedAt": "11/29 17:34",
-        "score": 3
-      }
-    ],
-    "macro": [
-      {
-        "title": "피터 쉬프(Peter Schiff)는 미국이 금융 위기를 피하기 위해 '악마와의 거래'를 했다고 말하며 미국 경제는 터지기를 기다리는 '하나의 거대한 거품'이라고 경고합니다",
-        "description": "오랫동안 금 강세론은 정책 입안자들이 수년간의 인플레이션으로 인해 심화된 금융 위기를 효과적으로 거래해 미국 경제를 좌지우지했다고 주장했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/peter-schiff-america-deal-with-devil-avoid-financial-crisis-us-economy-gigantic-bubble/cNRPMw4R9nf?.tsrc=rss",
+        "title": "SK하이닉스는 서울에서 11% 상승했다. 이 한국 ETF의 약 5분의 1이 주식에 편입되어 있습니다.",
+        "description": "정부 구제 기금과 AI 메모리 베팅으로 한국 주식이 급등했지만, 인기 있는 국가 ETF는 은퇴 계좌에 훨씬 더 많은 노출을 제공할 수 있습니다.",
+        "url": "https://247wallst.com/investing/etf/2026/11/30/sk-hynix-jumped-11-in-seoul-roughly-one-fifth-of-this-south-korea-etf-is-riding-on-the-stock/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 12:53",
-        "score": 1
+        "publishedAt": "12/01 02:57",
+        "score": 9
       }
     ],
-    "bonds": [],
+    "macro": [],
+    "bonds": [
+      {
+        "title": "업데이트: 통신 서비스, 기술은 미국 주식 지수를 상승시키는 데 도움이 되고 재무부는 달러화로 상승합니다.",
+        "description": "(첫 번째 단락의 지수/가격 변동, 거시 경제 데이터 및 회사 뉴스 업데이트)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-help-lift-182404104.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 03:24",
+        "score": 8
+      },
+      {
+        "title": "미국 달러는 재무부 수익률이 상승함에 따라 Loonie에 대해 더 높이 움직입니다.",
+        "description": "미국 달러는 월요일 오후 10년 만기 국채 수익률이 상승함에 따라 캐나다 달러 대비 상승했습니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182238952.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 03:22",
+        "score": 8
+      }
+    ],
     "commodities": [
       {
-        "title": "유가 하락으로 연료비 절감에 주목해야 할 3가지 항공사 주식",
-        "description": "OPEC+가 생산량을 안정적으로 유지하고 그룹 내부의 논쟁이 향후 공급 규율에 대한 우려를 불러일으키는 동안 유가는 이번 달 급락했습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-airline-stocks-watch-lower-190648762.html?.tsrc=rss",
+        "title": "옥수수와 콩 강세는 생명의 조짐을 보이고 있지만 가격 상승을 유지하려면 더 많은 힘이 필요합니다",
+        "description": "지금까지 죽어가던 곡물 선물 시장의 강세장은 금요일 옥수수와 대두를 중심으로 다시 살아났습니다.",
+        "url": "https://www.barchart.com/story/news/9062860/corn-and-bean-bulls-are-showing-signs-of-life-but-they-need-more-strength-to-keep-prices-climbing?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 04:06",
-        "score": 6
-      },
-      {
-        "title": "OPEC은 2027년 생산 목표를 달성했지만 설정을 지연했습니다. 유가에 미치는 영향.",
-        "description": "사우디아라비아를 포함한 OPEC 회원국 7곳은 성명을 통해 손상된 에너지 인프라를 복원하는 데는 비용과 시간이 많이 걸리고 영향을 미친다고 말했습니다.",
-        "url": "https://finance.yahoo.com/m/42984f87-7db7-3ce9-827b-82c3998c1bad/opec-meets-but-delays-setting.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/30 05:53",
-        "score": 5
-      },
-      {
-        "title": "도이체방크, 2027년 글로벌 원유 공급 과잉 반등으로 브렌트유 가격 하락 예상",
-        "description": "도이체방크는 글로벌 투자 증가로 브렌트유 가격이 2027년 하반기 동안 배럴당 70달러 이하로 하락할 것으로 예상했다.",
-        "url": "https://investorshub.advfn.com/market-news/article/40818/deutsche-bank-expects-brent-crude-to-fall-as-global-oil-supply-surplus-returns-in-2027?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/29 23:50",
-        "score": 5
-      },
-      {
-        "title": "Devon Energy, EOG Resources 또는 ConocoPhillips의 주식 중 몇 주가 배당금으로 한 달에 1,000달러를 지불합니까?",
-        "description": "주요 내용현재 가격으로 월 $1,000의 배당금에는 Devon Energy의 약 $401,600, EOG Resources의 $405,700 또는 ConocoPhill의 $441,300가 소요됩니다.",
-        "url": "https://www.tikr.com/blog/how-many-shares-of-devon-energy-eog-resources-or-conocophillips-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261129-qj5vh56j&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/30 06:50",
+        "publishedAt": "12/01 05:00",
         "score": 3
       },
       {
-        "title": "구리 가격의 매도가 매수 기회인가요? 전략가의 답변",
-        "description": "Investing.com -- 구리의 최근 매도세로 인해 가격이 펀더멘털 밸류에이션에 가까워졌지만 투자자들은 구리 구리 매수에 신중해야 합니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/selloff-copper-prices-buying-opportunity-002825716.html?.tsrc=rss",
+        "title": "부문 업데이트: 에너지 주식이 벨 월요일 이전에 상승했습니다.",
+        "description": "에너지 주식은 월요일 State Street Energy Select Sector SPDR ET를 통해 더 높은 벨 프리 벨을 기록했습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 09:28",
+        "publishedAt": "11/30 23:25",
         "score": 3
       }
     ],
-    "fx": [],
-    "geopolitics": [
+    "fx": [
       {
-        "title": "OPEC+는 이란 전쟁으로 인해 2027년 생산량 및 용량 결정을 올해 중순으로 연기했습니다.",
-        "description": "Investing.com - OPEC+는 일요일 온라인 회의에서 향후 생산량 할당량과 회원국 생산 능력에 대한 주요 결정을 연기했습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/opec-delays-2027-output-capacity-163646463.html?.tsrc=rss",
+        "title": "긴축적인 연준 정책 전망에 따른 달러 상승",
+        "description": "달러 지수(DXY00)는 월요일에 +0.36% 상승했습니다. 월요일 달러화는 연준이 연방기금 금리를 25bp 인상할 것이라는 기대감으로 상승했습니다.",
+        "url": "https://www.barchart.com/story/news/9063326/dollar-gains-on-the-outlook-for-tighter-fed-policy?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 01:36",
+        "publishedAt": "12/01 05:34",
         "score": 1
       },
       {
-        "title": "피터 쉬프(Peter Schiff)는 미국이 금융 위기를 피하기 위해 '악마와의 거래'를 했다고 말하며 미국 경제는 터지기를 기다리는 '하나의 거대한 거품'이라고 경고합니다",
-        "description": "오랫동안 금 강세론은 정책 입안자들이 수년간의 인플레이션으로 인해 심화된 금융 위기를 효과적으로 거래해 미국 경제를 좌지우지했다고 주장했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/peter-schiff-america-deal-with-devil-avoid-financial-crisis-us-economy-gigantic-bubble/cNRPMw4R9nf?.tsrc=rss",
+        "title": "업데이트: 통신 서비스, 기술은 미국 주식 지수를 상승시키는 데 도움이 되고 재무부는 달러화로 상승합니다.",
+        "description": "(첫 번째 단락의 지수/가격 변동, 거시 경제 데이터 및 회사 뉴스 업데이트)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-help-lift-182404104.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 12:53",
+        "publishedAt": "12/01 03:24",
+        "score": 1
+      },
+      {
+        "title": "미국 달러는 재무부 수익률이 상승함에 따라 Loonie에 대해 더 높이 움직입니다.",
+        "description": "미국 달러는 월요일 오후 10년 만기 국채 수익률이 상승함에 따라 캐나다 달러 대비 상승했습니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182238952.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 03:22",
+        "score": 1
+      }
+    ],
+    "geopolitics": [
+      {
+        "title": "상장지수펀드, 미국 주식은 정오 이후 상승",
+        "description": "광범위한 시장 지표 광범위한 시장 상장지수펀드 IWM 및 IVV가 상승했습니다. 적극적으로 거래됨 I",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 03:27",
+        "score": 1
+      },
+      {
+        "title": "도이체방크가 2030년 SpaceX의 \"발사 적자\"를 경고하면서 Rocket Lab은 6% 급등",
+        "description": "주요 사항Rocket Lab 주가는 Deutsche Bank가 SpaceX가 계속 유지하면 2030년까지 최대 100개의 Falcon 9와 동등한 발사가 발생할 적자에 대해 경고한 후 6% 상승했습니다.",
+        "url": "https://www.tikr.com/blog/rocket-lab-soars-6-as-deutsche-bank-warns-of-a-2030-spacex-launch-deficit?ref=yahoofinance&tlnk=yf-261130-vmqhw6f3&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 01:41",
+        "score": 1
+      },
+      {
+        "title": "재구성 가능한 지능형 표면(RIS) 하드웨어 시장 보고서 2026 | Samsung, Huawei, ZTE 및 Greenerwave가 6G 도입을 가속화함에 따라 CAGR 21.4%를 활용하세요.",
+        "description": "플레이어: 삼성, 화웨이, 소니, 시스코, 브로드컴. 프로필은 RIS 하드웨어, 혁신, 연결 드라이버, 애플리케이션, 지역 및 추세를 다룹니다.Dubl",
+        "url": "https://finance.yahoo.com/technology/articles/reconfigurable-intelligent-surfaces-ris-hardware-153800685.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 00:38",
+        "score": 1
+      },
+      {
+        "title": "기술 주식이 회복을 연장함에 따라 상장 거래 자금, 주식 선물이 벨 프리 월요일에 더 높아졌습니다.",
+        "description": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.3% 상승했고 적극적으로 거래되었습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/30 23:08",
+        "score": 1
+      },
+      {
+        "title": "SpaceX의 Falcon 9 이동으로 위성이 좌초될 수 있다고 Deutsche Bank는 경고합니다. RKLB와 FLY는 3년 간격으로 돈을 벌 수 있습니다.",
+        "description": "Falcon 9는 Starlink를 넘어 연간 약 50회 이상의 임무를 수행합니다. 중개회사는 Rocket Lab, Firefly, Stoke Space 및 PLD Space에 대한 채용을 확인했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-falcon-9-strand-satellites-deutsche-bank-rklb-fly-cash-in-3-year-gap/cNR4eTrR9FI?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "11/30 17:16",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "Deutsche Bank는 SpaceX가 자체적으로 우주선을 유지한다면 2030년 \"발사 부족\"을 예상합니다. 로켓 연구소의 개통입니다",
-        "description": "주요 시사점Deutsche Bank 우주 정상 회담의 메모에 따르면 SpaceX가 Starship을 유지할 경우 2030년까지 최대 100개의 Falcon 9와 동등한 발사의 \"발사 적자\"가 발생합니다.",
-        "url": "https://www.tikr.com/blog/deutsche-bank-sees-a-2030-launch-deficit-if-spacex-keeps-starship-for-itself-thats-rocket-labs-opening?ref=yahoofinance&tlnk=yf-261129-vqwxhw93&.tsrc=rss",
+        "title": "ARM(Advanced RISC Machine) 마이크로프로세서 글로벌 시장 보고서 2026 | Arm, NVIDIA, Qualcomm 및 Apple이 2030년까지 198억 9천만 달러를 목표로 AI, 엣지 및 데이터 센터를 활용합니다.",
+        "description": "플레이어: Amazon, Apple, Google, Microsoft 및 Samsung. 프로필에는 모바일, 임베디드, 자동차, 엣지, 데이터 통신을 제공하는 ARM 마이크로프로세서 회사가 포함됩니다.",
+        "url": "https://finance.yahoo.com/technology/articles/advanced-risc-machine-arm-microprocessor-153600641.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 20:09",
-        "score": 12
+        "publishedAt": "12/01 00:36",
+        "score": 13
       },
       {
-        "title": "IonQ 매출 336% 급증. 양자 컴퓨팅 혁명이 도래했나요?",
-        "description": "IonQ는 블록버스터 분기와 10억 달러의 잔고를 기록했지만 현금 소모가 가속화되는 동안 주가는 계속 하락하고 있습니다. 제목 뒤에 numbe",
-        "url": "https://247wallst.com/investing/2026/11/29/ionq-revenue-surges-336-has-the-quantum-computing-revolution-arrived/?.tsrc=rss",
+        "title": "Amazon의 새로운 AI 칩 계획은 Nvidia 주식을 조만간 탈선시키지 않을 것입니다.",
+        "description": "실제 위협은 훨씬 나중에 나타날 수 있습니다.",
+        "url": "https://www.thestreet.com/investing/stocks/nvidia-amazon-trainium-2027?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 02:05",
-        "score": 5
+        "publishedAt": "12/01 06:23",
+        "score": 10
       },
       {
-        "title": "Palantir는 방산업체에서 AI 강자로 거듭났습니다. 초기 투자자들이 만든 것은 다음과 같습니다",
-        "description": "Palantir의 매출은 거의 두 배로 늘었고 AI 플랫폼이 미국 기업을 압도했지만 1년 전 일부 구매자가 시장을 뒤쫓고 있습니다. 무엇을 알아보세요",
-        "url": "https://247wallst.com/investing/2026/11/29/palantir-went-from-defense-contractor-to-ai-powerhouse-heres-what-early-investors-made/?.tsrc=rss",
+        "title": "글로벌 엣지 인공 지능(AI) 프로세서 시장 보고서 2026 | NVIDIA, Intel, Qualcomm 및 NXP의 저전력 온디바이스 AI 가속화로 2030년까지 CAGR 18.3% 활용",
+        "description": "첨단 AI 프로세서, IoT 수요, 제품 혁신, M&A, 동향 및 지역 활동을 다루는 Google, Samsung, NVIDIA, Intel 및 Qualcomm의 프로필입니다.D",
+        "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 03:32",
-        "score": 4
+        "publishedAt": "12/01 00:44",
+        "score": 10
       },
       {
-        "title": "공장에 AI·로봇 도입해 원가율 10%P 낮췄다",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026112971871",
-        "source": "hankyung.com",
-        "publishedAt": "11/29 17:32",
-        "score": 4
+        "title": "Jeff Bezos는 Amazon의 AI 칩이 네 번째 기둥이 될 것으로 보고 있습니다. Andy Jassy는 Nvidia를 괴롭히는 논란이 계속됨에 따라 Trainium 약속에서 2,250억 달러 이상을 보유하고 있다고 말합니다.",
+        "description": "Amazon은 비용 절감을 위해 자체 AI 칩을 만들었고 Jeff Bezos는 이제 이를 회사의 차세대 비즈니스로 보고 있습니다. re:Invent와 Nvidia und를 만나보세요",
+        "url": "https://247wallst.com/investing/2026/11/30/jeff-bezos-reportedly-sees-amazons-ai-chips-becoming-its-fourth-pillar-andy-jassy-says-it-has-over-225-billion-in-trainium-commitments-as-controversy-continues-to-plague-nvidia/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/01 00:10",
+        "score": 10
       },
       {
-        "title": "Arthur Hayes는 Trump의 Nvidia 움직임을 구제 금융 신호로 보고 '말도 안 될 정도로 놀라운' 암호화폐 강세장을 열 수 있다고 말합니다.",
-        "description": "Hayes는 연준이 다시 돈을 인쇄하기 전에 투자자들이 얼마나 많은 시장 고통을 경험해야 하는지에 대한 문제일 뿐이라고 말했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-trump-nvidia-bailout-signal-ridiculously-amazing-crypto-bull-market/cNR5GACR9ni?.tsrc=rss",
+        "title": "Amazon, 자체 Trainium AI 칩으로 Nvidia 고객을 위해 출시",
+        "description": "Amazon은 자신이 짓지 않은 데이터 센터에서 Trainium 칩을 조용히 테스트하고 있으며 대규모 판매 홍보가 구체화되고 있습니다. 저렴한 실리콘, 공급 제한,",
+        "url": "https://247wallst.com/investing/2026/11/30/amazon-is-coming-for-nvidias-customers-with-its-own-trainium-ai-chips/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/29 17:10",
-        "score": 4
+        "publishedAt": "11/30 21:22",
+        "score": 10
       }
     ]
   }
