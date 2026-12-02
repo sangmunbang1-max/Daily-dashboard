@@ -1,212 +1,178 @@
 {
-  "generated_at_kst": "2026-12-01 20:03 KST",
-  "period": "11/30 07:00 ~ 12/01 07:00 KST",
+  "generated_at_kst": "2026-12-03 02:41 KST",
+  "period": "12/01 07:00 ~ 12/02 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "모건스탠리, 강세장이 다음 단계로 접어들면서 매수할 주식 10개 선정",
-        "description": "Morgan Stanley는 칩 주식의 강력한 복귀를 앞두고 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-names-10-stocks-183448848.html?.tsrc=rss",
+        "title": "Netlist, Nasdaq 상장 확보: 투자자에게 어떤 의미가 있습니까?",
+        "description": "NLST의 나스닥 상장은 라이센스 수익 증가와 AI 메모리 수요가 성장 전망을 뒷받침함에 따라 기관 투자자의 접근을 확대할 수 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/netlist-secures-nasdaq-listing-does-124000540.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:34",
+        "publishedAt": "12/01 21:40",
         "score": 6
       },
       {
-        "title": "업데이트: 통신 서비스, 기술은 미국 주식 지수를 상승시키는 데 도움이 되고 재무부는 달러화로 상승합니다.",
-        "description": "(첫 번째 단락의 지수/가격 변동, 거시 경제 데이터 및 회사 뉴스 업데이트)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-help-lift-182404104.html?.tsrc=rss",
+        "title": "공식적으로: S&P 500 지수는 2008년 이후 최악의 11월을 보냈습니다.",
+        "description": "기록적인 규모의 레이블은 낯선 이야기를 숨기고 있습니다. 구매자들은 조용히 물러나고 있고, 월요일의 랠리는 대부분의 주식을 뒤쳐져 있으며, 다가오는 연준 날짜가 언젠가는 끝날 수도 있습니다.",
+        "url": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:24",
-        "score": 4
+        "publishedAt": "12/02 06:42",
+        "score": 5
       },
       {
-        "title": "월스트리트에 따르면 Palantir 주식의 상승 여력은 40%입니다.",
-        "description": "Palantir는 공개 기업으로서 역사상 가장 빠른 성장을 기록했지만, 내부자들이 조용히 매수하는 동안 주가는 계속 하락하고 있습니다. 그 격차는 무엇입니까?",
-        "url": "https://247wallst.com/investing/2026/11/30/palantir-stock-has-40-upside-potential-according-to-wall-street/?.tsrc=rss",
+        "title": "D-Wave Quantum은 올해 거의 70% 하락했습니다. 이 월스트리트 전문가에 따르면 지금 참여하는 사람들은 280%의 수익을 기다리고 있습니다.",
+        "description": "17명의 분석가들은 D-Wave가 급등하는 반면 주가는 계속 하락하고 있다고 보고 동일한 분석가들은 조용히 자신의 수치를 줄였습니다. 5억 3백만 달러의 현금은 무엇입니까?",
+        "url": "https://247wallst.com/investing/2026/12/01/d-wave-quantum-shed-nearly-70-this-year-280-returns-await-those-who-get-in-now-according-to-this-wall-street-pro/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 02:33",
-        "score": 4
+        "publishedAt": "12/01 21:15",
+        "score": 3
       },
       {
-        "title": "기술 주식이 회복을 연장함에 따라 상장 거래 자금, 주식 선물이 벨 프리 월요일에 더 높아졌습니다.",
-        "description": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.3% 상승했고 적극적으로 거래되었습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
+        "title": "투자자가 주목해야 할 AI 하드웨어 노출이 있는 가전제품 주식 3개",
+        "description": "AI는 가전제품의 새로운 전쟁터가 되었으며, Apple과 OpenAI 간의 법적 싸움으로 이러한 투쟁이 더욱 첨예하게 쏠리고 있습니다. 평가",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-consumer-electronics-stocks-ai-121106099.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 23:08",
-        "score": 4
+        "publishedAt": "12/01 21:11",
+        "score": 2
       },
       {
-        "title": "Bill Ackman은 주식 시장이 2026년을 마무리할 \"강세장 위치에 있다\"고 말했습니다.",
-        "description": "Bill Ackman은 인덱스 펀드, 레버리지 퀀트, 매파적으로 들리지 않는 연준을 기반으로 하는 연말 랠리를 보고 있습니다. 국채수익률 4.94%와 2개 예정",
-        "url": "https://247wallst.com/investing/2026/11/30/bill-ackman-says-the-stock-market-is-positioned-for-a-bull-run-to-finish-2026/?.tsrc=rss",
+        "title": "트럼프 행정부가 회사 지분을 고려하고 있다는 보고로 Nvidia가 이익을 얻음에 따라 AI 거래로 주가 상승",
+        "description": "Nvidia의 집회는 CEO Jensen Huang이 의회에서 회사를 변호하고 분석가가 새로운 수출 제한이 장기적으로 영향을 미칠 수 있다고 경고하면서 이루어졌습니다.",
+        "url": "https://www.ibtimes.com/stocks-rise-ai-trade-nvidia-us-stake-report-3810381?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 22:22",
-        "score": 4
+        "publishedAt": "12/02 06:28",
+        "score": 1
       }
     ],
     "kr_market": [
       {
-        "title": "코스피 6% 급등에 삼성전자 주가 7.04% 급등",
-        "description": "한국이 시장안정기금을 확대하자 외국인 투자자들은 서울에 2조8790억 원을 쏟아 부었다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-jump-7-174033861.html?.tsrc=rss",
+        "title": "SK 하이닉스, 기록적인 한국 칩 수출 및 HBM 가격으로 5% 상승, 마이크론 6% 상승",
+        "description": "핵심 요약SK하이닉스는 한국의 칩 수출이 11월 264.9% 증가한 63달러를 기록한 후 5% 상승했습니다.",
+        "url": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing?ref=yahoofinance&tlnk=yf-261201-jv3vhwxp&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 02:40",
-        "score": 10
+        "publishedAt": "12/02 06:51",
+        "score": 7
       },
       {
-        "title": "SK하이닉스는 서울에서 11% 상승했다. 이 한국 ETF의 약 5분의 1이 주식에 편입되어 있습니다.",
-        "description": "정부 구제 기금과 AI 메모리 베팅으로 한국 주식이 급등했지만, 인기 있는 국가 ETF는 은퇴 계좌에 훨씬 더 많은 노출을 제공할 수 있습니다.",
-        "url": "https://247wallst.com/investing/etf/2026/11/30/sk-hynix-jumped-11-in-seoul-roughly-one-fifth-of-this-south-korea-etf-is-riding-on-the-stock/?.tsrc=rss",
+        "title": "삼성과 SK 하이닉스도 매진: 마이크론 구매를 멈출 수 없는 이유",
+        "description": "AI의 가장 중요한 메모리를 생산하는 세 제조업체 모두 판매할 칩이 남아 있지 않지만 시장은 그 중 하나의 가격을 마치 상품처럼 책정하고 있습니다. 한 투자자는 설명한다.",
+        "url": "https://247wallst.com/investing/2026/12/01/samsung-and-sk-hynix-are-sold-out-too-heres-why-i-cant-stop-buying-micron/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 02:57",
-        "score": 9
+        "publishedAt": "12/02 00:45",
+        "score": 5
+      },
+      {
+        "title": "Wi-Fi 칩셋 시장 분석 및 전략 전망 보고서 2026~2034년(Qualcomm Technologies, Broadcom, MediaTek, Intel, Texas Instruments, STMicroelectronics, Samsung Electronics, NXP Semiconductors, ON Semiconductor, Espressif Systems 포함)",
+        "description": "더블린, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"밴드, MIMO 구성, 표준, 애플리케이션, 국가 및 회사별 Wi-Fi 칩셋 글로벌 시장 보고서",
+        "url": "https://finance.yahoo.com/technology/articles/wi-fi-chipset-market-analysis-150700196.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/02 00:07",
+        "score": 5
+      },
+      {
+        "title": "한국 연금 기금이 쌓이면서 삼성 주가 상승",
+        "description": "연기금은 칩 수출이 사상 최대치를 기록하면서 SK하이닉스를 줄이면서 6회에 걸쳐 삼성 주식 2999억원을 순매수했다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-edge-higher-korean-183449519.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/02 03:34",
+        "score": 2
       }
     ],
     "macro": [],
-    "bonds": [
-      {
-        "title": "업데이트: 통신 서비스, 기술은 미국 주식 지수를 상승시키는 데 도움이 되고 재무부는 달러화로 상승합니다.",
-        "description": "(첫 번째 단락의 지수/가격 변동, 거시 경제 데이터 및 회사 뉴스 업데이트)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-help-lift-182404104.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:24",
-        "score": 8
-      },
-      {
-        "title": "미국 달러는 재무부 수익률이 상승함에 따라 Loonie에 대해 더 높이 움직입니다.",
-        "description": "미국 달러는 월요일 오후 10년 만기 국채 수익률이 상승함에 따라 캐나다 달러 대비 상승했습니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182238952.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:22",
-        "score": 8
-      }
-    ],
+    "bonds": [],
     "commodities": [
       {
-        "title": "옥수수와 콩 강세는 생명의 조짐을 보이고 있지만 가격 상승을 유지하려면 더 많은 힘이 필요합니다",
-        "description": "지금까지 죽어가던 곡물 선물 시장의 강세장은 금요일 옥수수와 대두를 중심으로 다시 살아났습니다.",
-        "url": "https://www.barchart.com/story/news/9062860/corn-and-bean-bulls-are-showing-signs-of-life-but-they-need-more-strength-to-keep-prices-climbing?.tsrc=rss",
+        "title": "부문 업데이트: 에너지 주식이 화요일 프리 벨을 앞당깁니다.",
+        "description": "에너지 주식은 화요일 State Street Energy Select Sector SPDR ETF(",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 05:00",
-        "score": 3
-      },
-      {
-        "title": "부문 업데이트: 에너지 주식이 벨 월요일 이전에 상승했습니다.",
-        "description": "에너지 주식은 월요일 State Street Energy Select Sector SPDR ET를 통해 더 높은 벨 프리 벨을 기록했습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142506442.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/30 23:25",
+        "publishedAt": "12/01 23:23",
         "score": 3
       }
     ],
-    "fx": [
-      {
-        "title": "긴축적인 연준 정책 전망에 따른 달러 상승",
-        "description": "달러 지수(DXY00)는 월요일에 +0.36% 상승했습니다. 월요일 달러화는 연준이 연방기금 금리를 25bp 인상할 것이라는 기대감으로 상승했습니다.",
-        "url": "https://www.barchart.com/story/news/9063326/dollar-gains-on-the-outlook-for-tighter-fed-policy?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/01 05:34",
-        "score": 1
-      },
-      {
-        "title": "업데이트: 통신 서비스, 기술은 미국 주식 지수를 상승시키는 데 도움이 되고 재무부는 달러화로 상승합니다.",
-        "description": "(첫 번째 단락의 지수/가격 변동, 거시 경제 데이터 및 회사 뉴스 업데이트)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-help-lift-182404104.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:24",
-        "score": 1
-      },
-      {
-        "title": "미국 달러는 재무부 수익률이 상승함에 따라 Loonie에 대해 더 높이 움직입니다.",
-        "description": "미국 달러는 월요일 오후 10년 만기 국채 수익률이 상승함에 따라 캐나다 달러 대비 상승했습니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-nudges-higher-against-182238952.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:22",
-        "score": 1
-      }
-    ],
+    "fx": [],
     "geopolitics": [
+      {
+        "title": "트럼프 행정부가 회사 지분을 고려하고 있다는 보고로 Nvidia가 이익을 얻음에 따라 AI 거래로 주가 상승",
+        "description": "Nvidia의 집회는 CEO Jensen Huang이 의회에서 회사를 변호하고 분석가가 새로운 수출 제한이 장기적으로 영향을 미칠 수 있다고 경고하면서 이루어졌습니다.",
+        "url": "https://www.ibtimes.com/stocks-rise-ai-trade-nvidia-us-stake-report-3810381?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/02 06:28",
+        "score": 1
+      },
+      {
+        "title": "억만장자 피터 틸은 워렌 버핏을 암호화폐를 싫어하는 이유로 '오마하 출신의 사회병적 할아버지', 비트코인의 '적 1호'라고 불렀습니다.",
+        "description": "2022년 연설에서 Peter Thiel은 전 Berkshire Hathaway CEO에 대해 어떻게 생각하는지 공개했습니다.",
+        "url": "https://www.barchart.com/story/news/9085274/billionaire-peter-thiel-called-warren-buffett-the-sociopathic-grandpa-from-omaha-and-bitcoins-enemy-number-1-for-disliking-crypto?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/02 04:21",
+        "score": 1
+      },
       {
         "title": "상장지수펀드, 미국 주식은 정오 이후 상승",
         "description": "광범위한 시장 지표 광범위한 시장 상장지수펀드 IWM 및 IVV가 상승했습니다. 적극적으로 거래됨 I",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-182717670.html?.tsrc=rss",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181159593.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 03:27",
+        "publishedAt": "12/02 03:11",
         "score": 1
       },
       {
-        "title": "도이체방크가 2030년 SpaceX의 \"발사 적자\"를 경고하면서 Rocket Lab은 6% 급등",
-        "description": "주요 사항Rocket Lab 주가는 Deutsche Bank가 SpaceX가 계속 유지하면 2030년까지 최대 100개의 Falcon 9와 동등한 발사가 발생할 적자에 대해 경고한 후 6% 상승했습니다.",
-        "url": "https://www.tikr.com/blog/rocket-lab-soars-6-as-deutsche-bank-warns-of-a-2030-spacex-launch-deficit?ref=yahoofinance&tlnk=yf-261130-vmqhw6f3&.tsrc=rss",
+        "title": "트레이더들은 이제 연준의 12월 금리 인상과 1월 금리 인상을 확인합니다.",
+        "description": "선물 거래자들은 장기 국채가 계속 상승하는 동안 금리 인상에 베팅하고 있으며, 이러한 분할은 은퇴 투자자들에게 연준이 나아갈 길을 알려줍니다.",
+        "url": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 01:41",
+        "publishedAt": "12/02 00:08",
         "score": 1
       },
       {
-        "title": "재구성 가능한 지능형 표면(RIS) 하드웨어 시장 보고서 2026 | Samsung, Huawei, ZTE 및 Greenerwave가 6G 도입을 가속화함에 따라 CAGR 21.4%를 활용하세요.",
-        "description": "플레이어: 삼성, 화웨이, 소니, 시스코, 브로드컴. 프로필은 RIS 하드웨어, 혁신, 연결 드라이버, 애플리케이션, 지역 및 추세를 다룹니다.Dubl",
-        "url": "https://finance.yahoo.com/technology/articles/reconfigurable-intelligent-surfaces-ris-hardware-153800685.html?.tsrc=rss",
+        "title": "투자자가 주목해야 할 AI 하드웨어 노출이 있는 가전제품 주식 3개",
+        "description": "AI는 가전제품의 새로운 전쟁터가 되었으며, Apple과 OpenAI 간의 법적 싸움으로 이러한 투쟁이 더욱 첨예하게 쏠리고 있습니다. 평가",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-consumer-electronics-stocks-ai-121106099.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 00:38",
-        "score": 1
-      },
-      {
-        "title": "기술 주식이 회복을 연장함에 따라 상장 거래 자금, 주식 선물이 벨 프리 월요일에 더 높아졌습니다.",
-        "description": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.3% 상승했고 적극적으로 거래되었습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/30 23:08",
-        "score": 1
-      },
-      {
-        "title": "SpaceX의 Falcon 9 이동으로 위성이 좌초될 수 있다고 Deutsche Bank는 경고합니다. RKLB와 FLY는 3년 간격으로 돈을 벌 수 있습니다.",
-        "description": "Falcon 9는 Starlink를 넘어 연간 약 50회 이상의 임무를 수행합니다. 중개회사는 Rocket Lab, Firefly, Stoke Space 및 PLD Space에 대한 채용을 확인했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-falcon-9-strand-satellites-deutsche-bank-rklb-fly-cash-in-3-year-gap/cNR4eTrR9FI?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "11/30 17:16",
+        "publishedAt": "12/01 21:11",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "ARM(Advanced RISC Machine) 마이크로프로세서 글로벌 시장 보고서 2026 | Arm, NVIDIA, Qualcomm 및 Apple이 2030년까지 198억 9천만 달러를 목표로 AI, 엣지 및 데이터 센터를 활용합니다.",
-        "description": "플레이어: Amazon, Apple, Google, Microsoft 및 Samsung. 프로필에는 모바일, 임베디드, 자동차, 엣지, 데이터 통신을 제공하는 ARM 마이크로프로세서 회사가 포함됩니다.",
-        "url": "https://finance.yahoo.com/technology/articles/advanced-risc-machine-arm-microprocessor-153600641.html?.tsrc=rss",
+        "title": "Waymo 자율주행 계약으로 AMD 주가 상승",
+        "description": "AMD는 Waymo의 자율주행차에 전력을 공급하는 데 도움이 되는 칩과 기타 기술을 제공할 것입니다.",
+        "url": "https://finance.yahoo.com/technology/article/amd-stock-climbs-on-waymo-self-driving-deal-164401500.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 00:36",
+        "publishedAt": "12/02 01:43",
         "score": 13
       },
       {
-        "title": "Amazon의 새로운 AI 칩 계획은 Nvidia 주식을 조만간 탈선시키지 않을 것입니다.",
-        "description": "실제 위협은 훨씬 나중에 나타날 수 있습니다.",
-        "url": "https://www.thestreet.com/investing/stocks/nvidia-amazon-trainium-2027?.tsrc=rss",
+        "title": "반도체 붕괴: 엔비디아 대신 사고 싶은 AI 칩 주식 3개",
+        "description": "Nvidia 외에 매도 중인 다른 주식도 있습니다.",
+        "url": "https://www.fool.com/investing/2026/12/01/semiconductor-crash-3-ai-chip-stocks-i-d-buy-instead-of-nvidia/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 06:23",
-        "score": 10
+        "publishedAt": "12/02 05:40",
+        "score": 11
       },
       {
-        "title": "글로벌 엣지 인공 지능(AI) 프로세서 시장 보고서 2026 | NVIDIA, Intel, Qualcomm 및 NXP의 저전력 온디바이스 AI 가속화로 2030년까지 CAGR 18.3% 활용",
-        "description": "첨단 AI 프로세서, IoT 수요, 제품 혁신, M&A, 동향 및 지역 활동을 다루는 Google, Samsung, NVIDIA, Intel 및 Qualcomm의 프로필입니다.D",
-        "url": "https://finance.yahoo.com/technology/ai/articles/global-edge-artificial-intelligence-ai-154400480.html?.tsrc=rss",
+        "title": "Nvidia와 AMD는 뉴딜로 양자 컴퓨팅 주식을 더 높게 보냅니다.",
+        "description": "Nvidia와 AMD가 수십억 달러 규모의 산업 투자를 지원함에 따라 양자 컴퓨팅 주식이 반등했습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-send-quantum-computing-163606726.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 00:44",
-        "score": 10
+        "publishedAt": "12/02 01:36",
+        "score": 11
       },
       {
-        "title": "Jeff Bezos는 Amazon의 AI 칩이 네 번째 기둥이 될 것으로 보고 있습니다. Andy Jassy는 Nvidia를 괴롭히는 논란이 계속됨에 따라 Trainium 약속에서 2,250억 달러 이상을 보유하고 있다고 말합니다.",
-        "description": "Amazon은 비용 절감을 위해 자체 AI 칩을 만들었고 Jeff Bezos는 이제 이를 회사의 차세대 비즈니스로 보고 있습니다. re:Invent와 Nvidia und를 만나보세요",
-        "url": "https://247wallst.com/investing/2026/11/30/jeff-bezos-reportedly-sees-amazons-ai-chips-becoming-its-fourth-pillar-andy-jassy-says-it-has-over-225-billion-in-trainium-commitments-as-controversy-continues-to-plague-nvidia/?.tsrc=rss",
+        "title": "SK 하이닉스, 기록적인 한국 칩 수출 및 HBM 가격으로 5% 상승, 마이크론 6% 상승",
+        "description": "핵심 요약SK하이닉스는 한국의 칩 수출이 11월 264.9% 증가한 63달러를 기록한 후 5% 상승했습니다.",
+        "url": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing?ref=yahoofinance&tlnk=yf-261201-jv3vhwxp&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/01 00:10",
-        "score": 10
+        "publishedAt": "12/02 06:51",
+        "score": 9
       },
       {
-        "title": "Amazon, 자체 Trainium AI 칩으로 Nvidia 고객을 위해 출시",
-        "description": "Amazon은 자신이 짓지 않은 데이터 센터에서 Trainium 칩을 조용히 테스트하고 있으며 대규모 판매 홍보가 구체화되고 있습니다. 저렴한 실리콘, 공급 제한,",
-        "url": "https://247wallst.com/investing/2026/11/30/amazon-is-coming-for-nvidias-customers-with-its-own-trainium-ai-chips/?.tsrc=rss",
+        "title": "Wi-Fi 칩셋 시장 분석 및 전략 전망 보고서 2026~2034년(Qualcomm Technologies, Broadcom, MediaTek, Intel, Texas Instruments, STMicroelectronics, Samsung Electronics, NXP Semiconductors, ON Semiconductor, Espressif Systems 포함)",
+        "description": "더블린, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"밴드, MIMO 구성, 표준, 애플리케이션, 국가 및 회사별 Wi-Fi 칩셋 글로벌 시장 보고서",
+        "url": "https://finance.yahoo.com/technology/articles/wi-fi-chipset-market-analysis-150700196.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "11/30 21:22",
-        "score": 10
+        "publishedAt": "12/02 00:07",
+        "score": 9
       }
     ]
   }
