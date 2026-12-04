@@ -1,131 +1,203 @@
 {
-  "generated_at_kst": "2026-12-04 06:40 KST",
-  "period": "12/02 07:00 ~ 12/03 07:00 KST",
+  "generated_at_kst": "2026-12-04 20:09 KST",
+  "period": "12/03 07:00 ~ 12/04 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "36년 만에 보기 드문 속도로 주식 시장에서 두려움이 빠져나가고 있습니다.",
-        "description": "월스트리트의 공포 지수는 일주일도 안 되어 폭락했지만, 그 평온함은 속일 수도 있습니다. 일자리 보고서와 연준의 결정이 다가오면서 SPY 보유자들은 두 가지 문제에 직면하게 됩니다.",
-        "url": "https://247wallst.com/investing/2026/12/02/fear-is-draining-out-of-the-stock-market-at-a-pace-rarely-seen-in-36-years/?.tsrc=rss",
+        "title": "오늘의 S&P 500: 주식 시장 개장 후 투자자들이 알아야 할 사항",
+        "description": "S&P 500은 하락세로 출발했지만 작은 하락으로 인해 시장이 둘로 나뉘는 모습이 숨겨졌습니다. 상원 청문회, 암호화 공포, 그리고 갑자기 차분해진 VIX가 하나를 남겼습니다.",
+        "url": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/03 04:22",
+        "publishedAt": "12/04 00:01",
+        "score": 10
+      },
+      {
+        "title": "QQQ는 '나스닥'이 아닙니다. 귀하가 실제로 소유하고 있는 자산과 포트폴리오에 적합한 위치는 다음과 같습니다.",
+        "description": "티커는 시장의 넓은 부분을 암시하지만 펀드는 대부분의 구매자가 가정하는 것보다 다양성이 훨씬 적습니다. 은퇴가 가까워지는 위치를 결정하기 전에",
+        "url": "https://247wallst.com/investing/etf/2026/12/03/qqq-isnt-the-nasdaq-heres-what-you-actually-own-and-where-it-fits-in-a-portfolio/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/03 23:31",
+        "score": 6
+      },
+      {
+        "title": "PagerDuty는 수익을 상회하고 FY27 전망을 높였습니다.",
+        "description": "Investing.com -- Pagerduty Inc (NYSE:PD)는 목요일 2027 회계연도 3분기 실적을 발표했는데, 이는 수익과 매출 모두에서 애널리스트 추정치를 뛰어넘는 수치였습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/pagerduty-surges-earnings-beat-raised-215248444.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 06:52",
+        "score": 5
+      },
+      {
+        "title": "오늘, 12월 3일 주식 시장: NSA 사이버 보안 경고가 Quantum Stock을 해제한 후 D-Wave Quantum이 13% 상승",
+        "description": "2026년 12월 3일, 거래량이 정상을 훨씬 웃도는 암호화폐에 대한 우려가 업계 전체에 파문을 일으키면서 양자 주식은 강하게 반등했습니다.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-d-wave-quantum-jumps-13-after-nsa-cybersecurity-warning-lifts-quantum-stocks/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 06:56",
         "score": 4
       },
       {
-        "title": "AI 파트너십으로 Palantir Stock(PLTR)에 대한 투자 사례가 변경됩니까?",
-        "description": "Palantir Technologies는 제약 제조업체 F.I.S.와 다년간의 AI 소프트웨어 파트너십을 확보했습니다. Fabbrica Italiana Sintetici 배포 예정",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html?.tsrc=rss",
+        "title": "Palantir Stock은 여러 구매 포인트를 모니터링합니다. 월스트리트 시계.",
+        "description": "AI 거물 Palantir 주식은 주요 자금 관리자가 주식을 퍼올리면서 두 가지 잠재적 구매 영역을 목표로 합니다.",
+        "url": "https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/03 04:15",
-        "score": 2
-      },
-      {
-        "title": "Ayar Labs와 MediaTek, TSMC의 COUPE 플랫폼에서 광학 엔진 포트폴리오를 테이프 아웃하기 위해 협력",
-        "description": "캘리포니아 산호세 및 대만 신추, 2026년 12월 2일 -- Ayar Labs와 MediaTek은 공동 개발한 op 포트폴리오의 성공적인 테이프아웃을 발표했습니다.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ayar-labs-mediatek-collaborate-tape-210000205.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/03 06:00",
-        "score": 1
-      },
-      {
-        "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: 2027년에는 어느 칩 주식이 더 나은 매수인가요?",
-        "description": "Qualcomm의 자동차 및 산업용 컴퓨팅 분야 진출은 세계 최고의 칩 설계 공장으로서의 Taiwan Semiconductor의 역할과 대조됩니다.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/03 05:50",
-        "score": 1
-      },
-      {
-        "title": "10년 만기 국채 수익률이 다시 5%를 넘었고 이는 주식에 대한 경고 신호입니다.",
-        "description": "강력한 일자리와 공장 데이터로 인해 전체 수익률 곡선에 걸쳐 차입 비용이 증가했고, 주식은 어깨를 으쓱하고 반등했습니다. 연준의 결정이 내려진 날",
-        "url": "https://247wallst.com/investing/2026/12/02/the-10-year-treasury-yield-is-back-above-5-and-thats-a-warning-sign-for-stocks/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/03 05:42",
-        "score": 1
+        "publishedAt": "12/04 06:13",
+        "score": 4
       }
     ],
     "kr_market": [
       {
-        "title": "삼성전자(KOSE:A005930) ITC 수입 금지는 이제 무엇을 의미하나요?",
-        "description": "미국 국제무역위원회(International Trade Commission)는 삼성전자(KOSE:A005930)가 특정 모바일 기기에 대한 Maxell 특허를 침해한 것으로 판결했습니다. 티",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/does-samsung-electronics-kose-a005930-151725452.html?.tsrc=rss",
+        "title": "코스피 5,500 회복에 삼성전자 주가 2.81% 상승",
+        "description": "외국인들이 한국 주식 약 1조 1500억 원을 매입함에 따라 삼성은 GF 가치와 거의 정확히 일치하는 201,000원으로 마감했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/03 00:17",
+        "publishedAt": "12/04 01:50",
+        "score": 10
+      },
+      {
+        "title": "11월 한국 칩 수출 265% 급증 SK하이닉스와 마이크론의 메모리 베어들에게는 나쁜 소식이다",
+        "description": "주요 내용한국의 칩 수출은 264.9% 증가한 63달러를 기록했습니다.",
+        "url": "https://www.tikr.com/blog/south-koreas-chip-exports-jumped-265-in-november-thats-bad-news-for-memory-bears-on-sk-hynix-and-micron?ref=yahoofinance&tlnk=yf-261203-vc6rm8c9&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/03 13:31",
+        "score": 6
+      },
+      {
+        "title": "삼성전자(KOSE:A005930)는 수출 억제 후 할인 거래되고 있나요?",
+        "description": "삼성전자는 최근 몇 년간 매우 높은 주가 상승세를 보여왔으며, 이는 현재 가격이 여전히 수준을 유지하는지에 새로운 관심을 불러일으킵니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-trading-171457827.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 02:14",
         "score": 5
+      },
+      {
+        "title": "한국 칩 반등: 주요 위험과 랠리를 탈선시킬 수 있는 요소",
+        "description": "Investing.com -- 한국의 반도체 제조사 SK하이닉스와 삼성전자는 12월 초 급격한 하락세에서 반등하며 반등했습니다.",
+        "url": "https://finance.yahoo.com/technology/articles/south-korean-chip-rebound-key-045852687.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/03 13:58",
+        "score": 2
       }
     ],
     "macro": [],
-    "bonds": [
-      {
-        "title": "10년 만기 국채 수익률이 다시 5%를 넘었고 이는 주식에 대한 경고 신호입니다.",
-        "description": "강력한 일자리와 공장 데이터로 인해 전체 수익률 곡선에 걸쳐 차입 비용이 증가했고, 주식은 어깨를 으쓱하고 반등했습니다. 연준의 결정이 내려진 날",
-        "url": "https://247wallst.com/investing/2026/12/02/the-10-year-treasury-yield-is-back-above-5-and-thats-a-warning-sign-for-stocks/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/03 05:42",
-        "score": 8
-      }
-    ],
+    "bonds": [],
     "commodities": [
       {
-        "title": "부문 업데이트: 에너지 주식, 수요일 프리 벨 진행",
-        "description": "에너지 주식은 수요일 State Street Energy Select Sector SPDR ETF를 통해 사전 벨로 상승했습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html?.tsrc=rss",
+        "title": "위험 회피에 대한 달러와 금 랠리",
+        "description": "달러 지수(DXY00)는 목요일에 1.75년 최고치를 기록하고 +0.22% 상승을 마감했습니다. 목요일 비트코인이 2.25년 최저치로 급락했습니다.",
+        "url": "https://www.barchart.com/story/news/9128065/dollar-and-gold-rally-on-risk-aversion?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/02 23:22",
+        "publishedAt": "12/04 05:33",
+        "score": 5
+      },
+      {
+        "title": "부문 업데이트: 에너지 주식, 목요일 시판 전 하락",
+        "description": "에너지 주식은 목요일 State Street Energy Select Sector SPDR ETF로 인해 시장 전 하락세를 보였습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/03 23:20",
         "score": 3
       }
     ],
-    "fx": [],
+    "fx": [
+      {
+        "title": "위험 회피에 대한 달러와 금 랠리",
+        "description": "달러 지수(DXY00)는 목요일에 1.75년 최고치를 기록하고 +0.22% 상승을 마감했습니다. 목요일 비트코인이 2.25년 최저치로 급락했습니다.",
+        "url": "https://www.barchart.com/story/news/9128065/dollar-and-gold-rally-on-risk-aversion?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 05:33",
+        "score": 1
+      },
+      {
+        "title": "BIS 연구원들은 Stablecoins가 T-Bill 수익률을 낮추고 달러를 상승시키는 것을 발견했습니다.",
+        "description": "대부분의 달러 스테이블코인은 해외에 있으며 그 성장은 미국 지폐로 외국 자본이 유입되는 것처럼 행동한다고 ​​새로운 BIS 게시판이 밝혀졌습니다.",
+        "url": "https://www.bankless.com/read/news/bis-researchers-find-stablecoins-lower-t-bill-yields-and-lift-the-dollar?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 04:55",
+        "score": 1
+      }
+    ],
     "geopolitics": [
       {
-        "title": "10년 만기 국채 수익률이 다시 5%를 넘었고 이는 주식에 대한 경고 신호입니다.",
-        "description": "강력한 일자리와 공장 데이터로 인해 전체 수익률 곡선에 걸쳐 차입 비용이 증가했고, 주식은 어깨를 으쓱하고 반등했습니다. 연준의 결정이 내려진 날",
-        "url": "https://247wallst.com/investing/2026/12/02/the-10-year-treasury-yield-is-back-above-5-and-thats-a-warning-sign-for-stocks/?.tsrc=rss",
+        "title": "오늘, 12월 3일 주식 시장: NSA 사이버 보안 경고가 Quantum Stock을 해제한 후 D-Wave Quantum이 13% 상승",
+        "description": "2026년 12월 3일, 거래량이 정상을 훨씬 웃도는 암호화폐에 대한 우려가 업계 전체에 파문을 일으키면서 양자 주식은 강하게 반등했습니다.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-d-wave-quantum-jumps-13-after-nsa-cybersecurity-warning-lifts-quantum-stocks/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/03 05:42",
+        "publishedAt": "12/04 06:56",
+        "score": 1
+      },
+      {
+        "title": "Lattice Semiconductor, NSA 암호화 경고로 16% 급등: Cloudflare CEO, \"이것을 무시하지 마십시오\" 경고",
+        "description": "주요 내용Lattice Semiconductor는 Quantinuum, IonQ 및 Netskope를 해제하고 Strategy를 침몰시킨 NSA 암호화 경고로 16% 상승했습니다. 격자 a",
+        "url": "https://www.tikr.com/blog/lattice-semiconductor-soars-16-on-nsa-encryption-warning-cloudflare-ceo-warns-do-not-ignore-this?ref=yahoofinance&tlnk=yf-261203-j6vq4j63&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 04:36",
+        "score": 1
+      },
+      {
+        "title": "암호화 경고 여파에서 몇몇 기술주가 승리하고 있습니다",
+        "description": "이는 주식 선택자의 시장이며 미국 정부가 암호화 위험에 대해 경고한 후 투자자들은 승자를 찾고 있습니다.",
+        "url": "https://finance.yahoo.com/m/b0fe184e-ce39-3578-80fb-5f33532c96af/a-few-tech-stocks-are-winning.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 03:12",
+        "score": 1
+      },
+      {
+        "title": "암호화에 대한 AI 위협 경고 후 사이버 보안 주식 급등",
+        "description": "CrowdStrike Holdings Inc(NASDAQ:CRWD) 주가는 미국 당국이 조직들에게 거래 가속화를 촉구함에 따라 목요일에 16% 상승한 277.21달러를 기록했습니다.",
+        "url": "https://www.proactiveinvestors.com/companies/news/1102931/cybersecurity-stocks-surge-after-warning-over-ai-threats-to-encryption-1102931.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 02:49",
+        "score": 1
+      },
+      {
+        "title": "Ondas, Palantir 기반 Regna AI로 국방 AI 추진 강화 - 이 전략가는 고마진 소프트웨어 수익에서 더 큰 기회를 보고 있습니다.",
+        "description": "온다스(Ondas)가 레그나 AI(Regna AI)의 첨단 AI 모델을 활용해 군사 계획 플랫폼의 업그레이드 버전을 공개했다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ondas-deepens-defense-ai-push-with-palantir-powered-regna-ai-this-strategist-sees-bigger-opportunity-in-high-margin-software-revenue/cN55vGIR9AX?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 01:35",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "반전: Tesla는 Musk의 Terafab이 실패함에 따라 AI 칩을 만들기 위해 Intel의 무게를 측정합니다.",
-        "description": "주요 내용Tesla는 SpaceX와의 칩 제조 벤처인 Terafab이 일정에 뒤처질 경우 AI 칩 제조에 대해 Intel과 협의한 것으로 알려졌습니다.",
-        "url": "https://www.tikr.com/blog/plot-twist-tesla-weighs-intel-to-make-its-ai-chips-as-musks-terafab-slips?ref=yahoofinance&tlnk=yf-261202-5wqg6qx3&.tsrc=rss",
+        "title": "UBS는 Nvidia AI 칩 조사 속에서 완전한 미국-중국 기술 분리가 불가능할 것으로 보고 일부 기술 리더를 선호합니다.",
+        "description": "UBS는 기술주의 반등이 과도한 단일주 및 기술 부문 집중을 줄일 수 있는 기회를 제공할 수 있다고 말했다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/03 05:22",
+        "publishedAt": "12/04 00:15",
+        "score": 11
+      },
+      {
+        "title": "칩 트레이더가 승자를 선택함에 따라 AMD는 6% 상승하고 Intel은 4% 상승합니다. Jensen Huang이 상원 청문회에 직면하면서 NVIDIA 하락",
+        "description": "칩 거래자들은 반도체 그룹을 승자와 패자로 분류하고 있으며, 한 AI 거대 기업은 워싱턴의 주목을 받고 있습니다. 이거 지속되는 로인가요?",
+        "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/04 01:05",
         "score": 10
       },
       {
-        "title": "Elon Musk는 SpaceX 주식을 어린이의 트럼프 계정에 넣고 있으며 부모는 서둘러 이를 청구하고 있습니다. 오늘의 신생아가 65세가 되었을 때 트럼프 계정의 가치는 다음과 같습니다.",
-        "description": "모든 신생아에게는 무료 돈이 기다리고 있지만 자동으로 SpaceX 지분을 받는 어린이는 없습니다. 네 부분으로 구성된 과정에서 한 단계를 놓치면 부모가 떠날 수 있습니다.",
-        "url": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
+        "title": "로켓 연구소는 5% 상승, AST SpaceMobile은 우주 주식이 일주일 동안 랠리를 연장함에 따라 4% 상승합니다. SpaceX 딥",
+        "description": "우주 주식이 강세를 보이고 있으며 소규모 회사들이 대부분의 상승세를 보이고 있습니다. Rocket Lab(NASDAQ:RKLB) 주가는 $61.37로 지난 한 달 동안 5% 상승했습니다.",
+        "url": "https://247wallst.com/investing/2026/12/03/rocket-lab-and-ast-spacemobile-advance-4-as-space-stocks-extend-a-weeklong-rally-spacex-dips/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/03 01:24",
+        "publishedAt": "12/04 02:54",
         "score": 7
       },
       {
-        "title": "SpaceX의 240억 달러 규모 AI 슈퍼컴퓨터 계획으로 우주 주가 상승",
-        "description": "SpaceX AI 데이터 센터 뉴스에서 우주 주식 ​​랠리. 로켓 연구소가 책임을 주도합니다",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html?.tsrc=rss",
+        "title": "SpaceX는 3분기에 44억 달러의 이익을 기록하고 Rocket Lab은 Neutron을 2027년까지 추진합니다. 입증된 규모 또는 도전자 상승을 선택하세요",
+        "description": "한 거대 우주 기업은 계산에 현금을 소모하면서 수십억 달러의 이익을 기록하고 있습니다. 다른 하나는 주력 로켓을 연기하면서도 첫 번째 발사를 미리 매진했습니다.",
+        "url": "https://247wallst.com/investing/2026/12/03/spacex-prints-4-4b-in-q3-profit-while-rocket-lab-pushes-neutron-to-2027-choose-proven-scale-or-challenger-upside/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/02 20:37",
+        "publishedAt": "12/04 00:45",
         "score": 7
       },
       {
-        "title": "Tesla, SpaceX 및 Rocket Lab 주식: 단 1개만 구매해야 합니다.",
-        "description": "이 주식 중 두 개는 최신 결과가 아직 표시되지 않은 미래에 대한 가격이 책정되어 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss",
+        "title": "TSMC 주식은 중국의 규제와 Nvidia의 정밀 조사 래틀 칩으로 인해 2.62% 하락했습니다.",
+        "description": "미국의 새로운 규정은 중국 디자이너의 TSMC 접근을 제한하는 반면, 중국의 거대 클라우드 기업은 AI 예산을 국내 칩에 집중하고 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/02 12:33",
+        "publishedAt": "12/03 20:21",
         "score": 7
-      },
-      {
-        "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: 2027년에는 어느 칩 주식이 더 나은 매수인가요?",
-        "description": "Qualcomm의 자동차 및 산업용 컴퓨팅 분야 진출은 세계 최고의 칩 설계 공장으로서의 Taiwan Semiconductor의 역할과 대조됩니다.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/03 05:50",
-        "score": 6
       }
     ]
   }
