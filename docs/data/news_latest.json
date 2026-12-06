@@ -1,317 +1,229 @@
 {
-  "generated_at_kst": "2026-12-05 12:43 KST",
-  "period": "12/04 07:00 ~ 12/05 07:00 KST",
+  "generated_at_kst": "2026-12-06 12:22 KST",
+  "period": "12/05 07:00 ~ 12/06 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "오늘의 주식 시장: S&P 500이 주요 수준을 돌파하면서 나스닥이 하락했습니다. 엔비디아, 대만 세미 텀블",
-        "description": "OpenAI 및 Nvidia 보고서에서 AI 주식이 매도되면서 Dow 지수는 하락하고 Nasdaq은 급락했습니다. 11월에 일자리가 예상치 않게 하락했습니다.",
-        "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+        "title": "주식시장이 무너지면 나는 이 간단한 투자 전략을 고수할 것이다.",
+        "description": "주가가 급락할 때 그 비결은 시장을 압도하는 것이 아닙니다. 일관성을 유지하고 있습니다.",
+        "url": "https://www.fool.com/investing/2026/12/05/if-the-stock-market-crashes-im-sticking-with-this-simple-investing-strategy/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 06:28",
-        "score": 14
+        "publishedAt": "12/06 04:05",
+        "score": 10
       },
       {
-        "title": "투자자들이 Jensen Huang의 공개 증언을 소화함에 따라 S&P 500, Nasdaq이 상승 마감 — NVDA, COIN, AI, TSLA In Focus",
-        "description": "엔비디아 CEO 젠슨 황(Jensen Huang)은 목요일 회사 칩이 포함된 컴퓨터가 밀수입되고 있음을 인정했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
+        "title": "S&P 500, Nasdaq은 Nvidia 약점으로 인해 하락 마감하고 Quantum 보안 위험은 Bitcoin을 압박합니다 — NVDA, TSLA, IBM, ANT In Focus",
+        "description": "미국 정부와 기술 기업들이 사이버 방어 시스템을 업그레이드해 달라는 호소가 업계를 뒤흔들면서 비트코인 ​​가격이 2년 만에 최저치를 기록했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 08:08",
-        "score": 11
+        "publishedAt": "12/05 07:58",
+        "score": 10
       },
       {
-        "title": "12월 4일 정오 주식 시장: Nvidia와 AMD가 AI 매각을 주도하면서 Nasdaq은 거의 2% 급락했습니다.",
-        "description": "나스닥은 급격한 반도체 매도세로 인해 폭락했고, AI 수익성에 대한 우려가 다시 부각되고 고용 보고서가 놀라울 정도로 부진했습니다.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 02:40",
-        "score": 9
-      },
-      {
-        "title": "주식시장: 오늘 S&P 500이 상승할 것인가, 하락할 것인가?",
-        "description": "월스트리트가 11월 비농업 고용 보고서와 발굴에 대비하면서 미국 주식 선물은 급격한 기술 매도세로 인해 금요일 초반 급락하고 있습니다.",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/04 14:58",
-        "score": 9
-      },
-      {
-        "title": "엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]",
+        "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
         "description": "",
-        "url": "https://www.hankyung.com/article/202612040894i",
+        "url": "https://www.hankyung.com/article/2026120509717",
         "source": "hankyung.com",
-        "publishedAt": "12/04 23:54",
+        "publishedAt": "12/05 07:08",
         "score": 8
+      },
+      {
+        "title": "PepsiCo 주식은 2026년에 S&P 500보다 뒤처졌습니다. 올해가 가기 전에 주식을 매수하려는 이유는 다음과 같습니다.",
+        "description": "두툼한 배당금도 하나의 매력이고, 주식의 가치평가도 또 하나의 매력이다.",
+        "url": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 04:50",
+        "score": 6
+      },
+      {
+        "title": "2027년 조정 전에 매도해야 합니까? '빅쇼트' 투자자 스티브 아이즈만 \"계속 매수하라\"",
+        "description": "Quick Read \"Big Short\" 투자자인 Steve Eisman은 2027년에 주식 시장 조정이 있을 것으로 예상하지만 투자자들은 경기 침체 시간을 맞추려고 노력해서는 안 된다고 말했습니다. 그의",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sell-2027-correction-big-short-180006321.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 03:00",
+        "score": 6
       }
     ],
     "kr_market": [
       {
-        "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120405841",
-        "source": "hankyung.com",
-        "publishedAt": "12/04 17:43",
-        "score": 15
-      },
-      {
-        "title": "OpenAI 보고서에 대한 코스피의 반전으로 삼성전자 주가는 6.07% 하락",
-        "description": "아마존이 Trainium4에 대한 HBM4 공급을 협상하고 있는 것으로 알려졌음에도 불구하고 삼성은 서울에서 하락세를 마감하기 위해 초기 랠리를 포기했습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-fall-6-185644463.html?.tsrc=rss",
+        "title": "삼성전자(KOSE:A005930)가 150억 달러 규모의 AI 인프라 거래에 무게를 두고 있나요?",
+        "description": "삼성전자(KOSE:A005930)는 약 150억 달러 규모의 거래로 미국 소재 Modexus Solutions를 인수하기 위한 사전 협상을 진행 중입니다. 잠재적 인수",
+        "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-weighing-161237176.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 03:56",
-        "score": 10
-      },
-      {
-        "title": "억만장자 폴 튜더 존스(Paul Tudor Jones)의 회사가 마이크로소프트 주식을 93.9% 줄이고 SK하이닉스와 이리듐 포지션을 새로 열었습니다.",
-        "description": "Tudor의 최신 13F는 거대 거대 기업이 메모리 칩 타이탄과 위성에 대한 지분을 조용히 열면서 거의 모든 Big Tech 보유 지분을 버리는 것을 보여줍니다.",
-        "url": "https://247wallst.com/investing/2026/12/04/billionaire-paul-tudor-jones-firm-cut-its-microsoft-shares-93-9-and-opened-new-sk-hynix-and-iridium-positions/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 03:37",
+        "publishedAt": "12/06 01:12",
         "score": 5
       },
       {
-        "title": "[속보] \"SK하이닉스, 美 450억달러 '낸드 공장 계획' 철회\"",
+        "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026120408677",
+        "url": "https://www.hankyung.com/article/2026120510407",
         "source": "hankyung.com",
-        "publishedAt": "12/04 22:33",
+        "publishedAt": "12/05 08:15",
         "score": 5
       },
       {
-        "title": "\"이 돈이면 차라리 테슬라 사죠\"…현대차 안방서 벌어진 일",
+        "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026120405761",
+        "url": "https://www.hankyung.com/article/2026120510077",
         "source": "hankyung.com",
-        "publishedAt": "12/05 06:00",
-        "score": 3
+        "publishedAt": "12/05 08:01",
+        "score": 5
       }
     ],
     "macro": [
       {
-        "title": "연준은 채권 시장에서 새로운 문제를 일으키고 있습니다.",
-        "description": "연준이 또 다른 금리 결정을 준비하는 동안 채권 시장의 움직임으로 인해 연준의 계획이 복잡해질 위험이 있습니다.",
-        "url": "https://www.thestreet.com/fed/the-federal-reserve-has-a-new-problem-brewing-in-the-bond-market?.tsrc=rss",
+        "title": "정부 폐쇄는 연준의 결정 및 CPI와 같은 주인 12월 11일에 발생할 수 있습니다.",
+        "description": "요금 인상, CPI 보고서 및 자금 조달 기한이 모두 72시간 이내에 도착하지만 그 중 하나만이 항공사 수익을 직접적으로 위협합니다. 왜 그런지 알아보세요.",
+        "url": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 03:47",
+        "publishedAt": "12/06 00:47",
         "score": 5
       },
       {
-        "title": "주간 상승에도 불구하고 연방 준비 은행 금리 기대가 가격에 부담을 주면서 금은 1.8 % 하락",
-        "description": "금요일 아시아 거래에서 금 가격은 미국의 추가 금리 인상에 대한 기대가 안전자산 디먼의 지지를 상쇄하면서 급락했습니다.",
-        "url": "https://investorshub.advfn.com/market-news/article/41257/gold-falls-1-8-as-federal-reserve-rate-expectations-weigh-on-prices-despite-weekly-gains?.tsrc=rss",
+        "title": "로버트 기요사키는 '약한 손'이 30% 폭락 이후 금을 팔고 있지만 그와 중앙은행은 사고 있다고 말했습니다. 그래야 할까요?",
+        "description": "금의 극적인 폭락으로 투자자들은 동요했지만 부자 아빠 가난한 아빠의 저자는 기회를 봅니다. 다른 사람들이 파는 동안 그가 사는 이유는 다음과 같습니다.",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/robert-kiyosaki-says-weak-hands-104500481.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 18:50",
-        "score": 5
-      },
-      {
-        "title": "미국 11월 급여가 예기치 않게 떨어지면서 달러 하락",
-        "description": "달러 지수(DXY00)는 금요일 1.75년 최고치에서 하락해 -0.13% 하락으로 마감했습니다. 달러는 밤새 상승세를 소거하고 금요일 이후 하락했습니다.",
-        "url": "https://www.barchart.com/story/news/9146934/dollar-drops-as-us-nov-payrolls-unexpectedly-fall?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 05:32",
+        "publishedAt": "12/05 19:45",
         "score": 3
       },
       {
-        "title": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
+        "title": "\"못생기면 어때요\"…고물가에 인기 폭발한 '1만원 삼겹살'",
         "description": "",
-        "url": "https://www.hankyung.com/article/202612050928i",
+        "url": "https://www.hankyung.com/article/2026120511077",
         "source": "hankyung.com",
-        "publishedAt": "12/05 04:54",
-        "score": 3
-      },
-      {
-        "title": "美 11월 고용 예상밖 '급랭'…금리인상 압력 누그러지나",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120408851",
-        "source": "hankyung.com",
-        "publishedAt": "12/05 02:03",
+        "publishedAt": "12/05 09:24",
         "score": 3
       }
     ],
     "bonds": [
       {
-        "title": "주식 시장의 다음 단계가 걱정되나요? TLT ETF는 훌륭한 '충격 흡수재'입니다.",
-        "description": "우리는 이러한 금융 시장이 얼마나 혼란스러울 수 있는지 알아보려고 합니다. 우리는 위기의 시간에 있습니다.",
-        "url": "https://www.barchart.com/story/news/9138416/worried-about-what-comes-next-for-the-stock-market-the-tlt-etf-is-a-great-shock-absorber?.tsrc=rss",
+        "title": "주간 스프레드: 이번 주 미국 국채 수익률과 달러의 형성 원인",
+        "description": "약한 고용 보고서로 인해 트레이더들이 연준의 긴축 베팅을 줄이면서 국채 수익률이 주말에 하락했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-3/cN5JmuXR9sn?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 21:30",
-        "score": 3
+        "publishedAt": "12/05 09:41",
+        "score": 8
       },
       {
-        "title": "UBS, 8개의 ETRACS Exchange Traded Notes에 대한 쿠폰 지급 선언",
-        "description": "뉴욕, 2026년 12월 4일 -- UBS 투자 은행은 오늘 NYSE Arca에서 거래되는 5개의 ETRACS Exchange Traded Notes에 대한 쿠폰 지급을 발표했습니다.",
-        "url": "https://finance.yahoo.com/markets/options/articles/ubs-declares-coupon-payments-8-213000417.html?.tsrc=rss",
+        "title": "'백만 달러가 아니라 천만 달러와 같습니다': 데이브 램지(Dave Ramsey)가 85,000달러의 부채를 가진 신혼부부에게",
+        "description": "데이브 램지(Dave Ramsey)는 신혼부부에게 투자를 중단하고 85,000달러의 빚을 청산하라고 말하면서, 스릴 넘치는 복합 청구로 이를 뒷받침했습니다. 우리는 그를 실행",
+        "url": "https://247wallst.com/personal-finance/2026/12/05/its-not-a-million-its-like-10-million-dave-ramsey-to-newlyweds-with-85000-in-debt/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 06:30",
+        "publishedAt": "12/05 18:46",
         "score": 1
       }
     ],
     "commodities": [
       {
-        "title": "오늘날의 원유 가격: WTI의 원동력과 투자자가 다음에 주목해야 할 사항",
-        "description": "걸프만 에너지 시설은 공격을 받고 있지만 원유는 계속 하락하고 있습니다. 거래자들은 오늘의 정전보다 더 큰 일을 보고 있는 것 같습니다.",
-        "url": "https://247wallst.com/investing/2026/12/04/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next/?.tsrc=rss",
+        "title": "UBS, 단기 금 가격 예측을 낮추지만 2027년 말 목표 $5,000 유지",
+        "description": "UBS는 실질이자율 상승과 미국 달러화를 이유로 2026년 예상보다 부진한 실적에 따라 단기 금 가격 전망을 낮췄습니다.",
+        "url": "https://investorshub.advfn.com/market-news/article/41241/ubs-lowers-near-term-gold-price-forecasts-but-maintains-5000-target-for-end-of-2027?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 23:24",
-        "score": 15
+        "publishedAt": "12/06 00:53",
+        "score": 5
       },
       {
-        "title": "TSX 마감: 기술, 비금속, 에너지 관련 주가 하락으로 지수가 7회 연속 랠리를 펼쳤습니다.",
-        "description": "S&P/TSX 종합지수는 금요일 하락세를 보이며 정보 손실로 인해 7회 연속 랠리를 펼쳤습니다.",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-snaps-seven-212117641.html?.tsrc=rss",
+        "title": "사우스웨스트 항공(LUV)은 유가 하락으로 인해 적정 가치보다 6% 낮을 수 있습니다.",
+        "description": "사우스웨스트 항공(LUV)은 유가가 하락하면서 주가가 상승하여 주요 입력 비용을 완화하고 거래 방식을 재편하면서 새로운 관심을 받았습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/southwest-airlines-luv-could-6-121324974.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 06:21",
-        "score": 3
+        "publishedAt": "12/05 21:13",
+        "score": 5
       },
       {
-        "title": "부문 업데이트: 늦은 오후 에너지 주식 혼합",
-        "description": "에너지 주식은 금요일 오후 늦게 NYSE 에너지 부문 지수가 거의 변하지 않은 가운데 혼조세를 보였습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html?.tsrc=rss",
+        "title": "사우디아라비아, 공급 회복 압박으로 아시아 지역 1월 유가 인하",
+        "description": "Investing.com -- 사우디아라비아는 페르시아만 수출이 회복되고 가격이 하락함에 따라 3개월 연속 아시아 구매자들을 위한 원유 가격을 인하했습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 05:52",
-        "score": 3
+        "publishedAt": "12/05 18:54",
+        "score": 5
       },
       {
-        "title": "EOG Resources, Devon Energy 또는 ConocoPhillips의 몇 주가 배당금으로 한 달에 1,000달러를 지불합니까?",
-        "description": "주요 내용현재 가격으로 월 $1,000의 배당금에는 EOG 자원 약 $409,400, Devon Energy 약 $436,300 또는 약 $444,300가 소요됩니다.",
-        "url": "https://www.tikr.com/blog/how-many-shares-of-eog-resources-devon-energy-or-conocophillips-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261204-4j4h5379&.tsrc=rss",
+        "title": "헤지펀드, 8월 이후 가장 빠른 속도로 브렌트유 강세 베팅 증가",
+        "description": "Investing.com -- 중동 지역의 폭력사태가 다시 발생하면서 헤지펀드는 브렌트유에 대한 강세 베팅을 8월 이후 가장 빠른 속도로 늘렸습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 05:22",
-        "score": 3
+        "publishedAt": "12/05 07:15",
+        "score": 5
       },
       {
-        "title": "부문 업데이트: 금요일 오후 에너지주 하락폭",
-        "description": "에너지 주식은 금요일 오후 NYSE 에너지 부문 지수가 0.1% 하락하고 State S가 하락하면서 완화되었습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-185248597.html?.tsrc=rss",
+        "title": "이번주 블룸에너지 주가 급등한 이유",
+        "description": "만약 이 잠재적인 파트너십이 성사된다면 Bloom의 60억 달러 잔고는 더 높아질 수 있습니다.",
+        "url": "https://www.fool.com/coverage/market-movers/2026/12/05/why-bloom-energy-stock-surged-this-week/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 03:52",
+        "publishedAt": "12/06 00:45",
         "score": 3
       }
     ],
     "fx": [
       {
-        "title": "미국 달러 가격 예측: DXY가 NFP 이전에 EUR/USD, GBP/USD 슬라이드로 104.81을 보유할 수 있습니까?",
-        "description": "미국 달러 가격 예측: DXY는 미국 급여 전 104.81 피벗을 유지하는 반면 EUR/USD는 20개월 최저치 근처에서 1.0825 미만, GBP/USD는 1.2992 미만으로 유지됩니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500313.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/04 15:45",
-        "score": 7
-      },
-      {
-        "title": "미국 11월 급여가 예기치 않게 떨어지면서 달러 하락",
-        "description": "달러 지수(DXY00)는 금요일 1.75년 최고치에서 하락해 -0.13% 하락으로 마감했습니다. 달러는 밤새 상승세를 소거하고 금요일 이후 하락했습니다.",
-        "url": "https://www.barchart.com/story/news/9146934/dollar-drops-as-us-nov-payrolls-unexpectedly-fall?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 05:32",
-        "score": 6
-      },
-      {
-        "title": "엔화 상승은 국채에 좋은 소식입니다",
-        "description": "예상보다 부진한 고용 보고서로 인해 미국 정부 부채가 급증했지만 채권 거래자들은 엔화의 행운에 감사해야 합니다.",
-        "url": "https://finance.yahoo.com/m/62c19dfd-d1cf-33ff-a72b-b918947f98e7/yen-boost-is-good-news-for.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 02:22",
-        "score": 3
-      },
-      {
-        "title": "\"솔리다임, 450억달러 규모 美뉴욕 낸드공장 계획 철회\"",
+        "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026120408861",
+        "url": "https://www.hankyung.com/article/202612037353i",
         "source": "hankyung.com",
-        "publishedAt": "12/05 01:58",
+        "publishedAt": "12/05 15:00",
         "score": 3
       },
       {
-        "title": "[속보] \"SK하이닉스, 美 450억달러 '낸드 공장 계획' 철회\"",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120408677",
-        "source": "hankyung.com",
-        "publishedAt": "12/04 22:33",
-        "score": 3
+        "title": "주간 스프레드: 이번 주 미국 국채 수익률과 달러의 형성 원인",
+        "description": "약한 고용 보고서로 인해 트레이더들이 연준의 긴축 베팅을 줄이면서 국채 수익률이 주말에 하락했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-3/cN5JmuXR9sn?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/05 09:41",
+        "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "UBS, 8개의 ETRACS Exchange Traded Notes에 대한 쿠폰 지급 선언",
-        "description": "뉴욕, 2026년 12월 4일 -- UBS 투자 은행은 오늘 NYSE Arca에서 거래되는 5개의 ETRACS Exchange Traded Notes에 대한 쿠폰 지급을 발표했습니다.",
-        "url": "https://finance.yahoo.com/markets/options/articles/ubs-declares-coupon-payments-8-213000417.html?.tsrc=rss",
+        "title": "Scott Galloway조차도 Nvidia의 \"기본 비즈니스는 그 어느 때보다 강력합니다\"라고 말합니다. 거의 10배의 수익으로 거래됩니다",
+        "description": "Nvidia 이사회의 가장 가혹한 비판자 중 한 명인 Scott Galloway는 Nvidia의 기본 사업이 그 어느 때보다 강력하다고 말했습니다. Nvidia는 다음에서 거래됩니다.",
+        "url": "https://www.tikr.com/blog/even-scott-galloway-says-nvidias-underlying-business-is-as-strong-as-its-ever-been-it-trades-near-10x-earnings?ref=yahoofinance&tlnk=yf-261205-4827rm28&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 06:30",
-        "score": 1
-      },
-      {
-        "title": "상장지수펀드, 미국 주식은 정오 이후 하락",
-        "description": "광범위한 시장 지표 광범위한 시장 상장지수펀드 IWM 및 IVV가 하락했습니다. 적극적으로 tr",
-        "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-us-equities-181348197.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 03:13",
-        "score": 1
-      },
-      {
-        "title": "예측: 2030년이 끝나면 Rocket Lab 주식이 거래될 것이라고 생각하는 곳은 다음과 같습니다.",
-        "description": "로켓 연구소는 여전히 돈을 잃습니다. 내 추정은 투자자들이 지불하지 않을 때 지불할 금액에 달려 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/04/prediction-here-s-where-i-think-rocket-lab-stock-will-trade-when-2030-ends/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 00:43",
-        "score": 1
-      },
-      {
-        "title": "트럼프는 케빈 워시 연준 의장이 금리 인상이 예상되기 며칠 전에 자신에게 전화했다고 말했습니다.",
-        "description": "트럼프 대통령은 연준 의장이 경제에 대한 긍정적인 견해를 가지고 자신에게 전화를 걸었지만 바로 그 힘이 금리를 올리는 것일 수도 있다고 말했습니다. 하나의 채권시장이 3개",
-        "url": "https://247wallst.com/investing/2026/12/04/trump-says-fed-chair-kevin-warsh-called-him-days-before-an-expected-rate-hike/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/04 23:52",
-        "score": 1
-      },
-      {
-        "title": "OpenAI 수익에 대한 우려로 인해 Exchange-Traded Funds가 하락하고 주식 선물이 Pre-Bell Friday와 혼합되었습니다.",
-        "description": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.3% 하락했고 활발한 거래가 이루어졌습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/04 23:09",
+        "publishedAt": "12/05 22:07",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "국방부 관계자는 전투원이 Anthropic보다 \"Grok 및 OpenAI를 더 좋아한다\"고 말합니다. SpaceX에 좋은 소식",
-        "description": "주요 내용 미 국방부 관계자는 전투원들이 Anthropic 모델보다 SpaceX의 Grok 및 OpenAI 모델을 선호한다고 말했습니다. 며칠 후 SpaceX에 대한 진정한 지지입니다.",
-        "url": "https://www.tikr.com/blog/pentagon-official-says-warfighters-like-grok-and-openai-better-than-anthropic-good-news-for-spacex?ref=yahoofinance&tlnk=yf-261204-h9hrpg4w&.tsrc=rss",
+        "title": "2030년까지 SpaceX, Rocket Lab 및 AST SpaceMobile에 균등하게 분배된 10,000달러의 가치는 다음과 같습니다.",
+        "description": "세 개의 우주 주식은 최근 투자자들에게 성장 계획을 업데이트했습니다. 2030년까지 각각의 동등한 지분이 어떻게 보일지, 그리고 무엇이 올바르게 진행되어야 하는지 알아보세요.",
+        "url": "https://www.fool.com/investing/2026/12/05/heres-what-10000-split-evenly-across-spacex-rocket-lab-and-ast-spacemobile-could-be-worth-by-2030/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 16:14",
-        "score": 17
+        "publishedAt": "12/06 06:50",
+        "score": 7
       },
       {
-        "title": "OpenAI 보고서가 아시아 및 미국 칩 제조업체를 끌어들이면서 TSMC 주식은 3.53% 하락했습니다.",
-        "description": "세계 최대의 계약 칩 제조업체인 이 회사는 투자자들이 AI 지출 속도에 의문을 제기하면서 10월 매출이 59.7% 증가했음에도 불구하고 하락세를 보였습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-3-53-190251787.html?.tsrc=rss",
+        "title": "Musk는 Tesla의 차세대 AI 칩에 대해 \"메모리 대역폭은 제약 조건\"이라고 말합니다. 마이크론에게는 좋은 소식입니다",
+        "description": "주요 시사점Elon Musk는 11월 22일에 메모리 대역폭이 Tesla의 차세대 AI 칩인 AI5를 제한한다고 말했습니다.",
+        "url": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 04:02",
-        "score": 10
+        "publishedAt": "12/05 21:44",
+        "score": 7
       },
       {
-        "title": "현재 S&P 500: NVIDIA가 워싱턴 조사에서 OpenAI 미스로 타격을 받음",
-        "description": "OpenAI의 수익 목표에 대한 단일 보고서는 시장의 가장 큰 AI 승자를 동요시키고 있으며 Fed 성명은 오늘 오후 Treasury yie와 함께 도착합니다.",
-        "url": "https://247wallst.com/investing/2026/12/04/sp-500-today-nvidia-getting-hit-by-openai-miss-washington-scrutiny/?.tsrc=rss",
+        "title": "ASML 보유(ENXTAM:ASML) 기계 지연으로 인해 주요 고객의 AI 칩 램프 속도가 느려짐",
+        "description": "ASML Holding(ENXTAM:ASML)은 Terafab에 대한 주요 제조 기계 납품이 2026년 말 연기된 후 조사를 받고 있습니다. Terafab, Tesla 및 S",
+        "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 23:20",
-        "score": 9
+        "publishedAt": "12/05 09:19",
+        "score": 7
       },
       {
-        "title": "SpaceX의 이번 주에는 Nvidia 궤도 컴퓨터와 Tesla 합병 회담이 열리지만 RKLB, FLY 및 ASTS는 이를 무시합니다.",
-        "description": "Rocket Lab은 데뷔 전에 16개의 Neutron 항공편을 예약했습니다. Deutsche Bank는 SpaceX가 Starship으로 전환함에 따라 RKLB 및 FLY의 출시 기회를 보고 있습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss",
+        "title": "Micron의 사장은 2000년에 \"10~15개\"의 DRAM 경쟁사가 있었다고 말했습니다. 이제 2개가 되었습니다.",
+        "description": "주요 시사점Micron의 Scott DeBoer 사장은 Micron이 2000년에 10~15개의 DRAM 경쟁업체를 보유했고 이제는 3개 제조업체 중 하나가 되었다고 말했습니다. 분석가들은 마이크론을 기대한다",
+        "url": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 14:23",
-        "score": 9
+        "publishedAt": "12/06 00:06",
+        "score": 5
       },
       {
-        "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic 및 오늘날 시장을 설명하는 기타 주식",
-        "description": "Nvidia CEO Jensen Huang이 암호화 기술 경고로 인해 의회와 사이버 보안 주가가 급등하기 전에 증언합니다.",
-        "url": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/nvidia%2C-palo-alto%2C-strategy%2C.html?.tsrc=rss",
+        "title": "IonQ는 영국의 ProQure National Quantum Computing Program에 선정되었습니다. 여러 영국 및 미국 국가 양자 프로그램의 검증을 받은 유일한 회사가 되었습니다.",
+        "description": "칼리지파크, 메릴랜드, 옥스퍼드, 2026년 12월 5일 - 세계 최고의 풀스택 양자 플랫폼이자 파운드리인 IonQ(NYSE: IONQ)가 오늘 발표했습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ionq-selected-uk-proqure-national-090000084.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/04 07:13",
-        "score": 9
+        "publishedAt": "12/05 18:00",
+        "score": 5
       }
     ]
   }
