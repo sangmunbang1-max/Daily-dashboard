@@ -1,229 +1,203 @@
 {
-  "generated_at_kst": "2026-12-06 12:22 KST",
-  "period": "12/05 07:00 ~ 12/06 07:00 KST",
+  "generated_at_kst": "2026-12-07 12:41 KST",
+  "period": "12/06 07:00 ~ 12/07 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "주식시장이 무너지면 나는 이 간단한 투자 전략을 고수할 것이다.",
-        "description": "주가가 급락할 때 그 비결은 시장을 압도하는 것이 아닙니다. 일관성을 유지하고 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/05/if-the-stock-market-crashes-im-sticking-with-this-simple-investing-strategy/?.tsrc=rss",
+        "title": "이 반도체 주식은 S&P 500을 무너뜨리는 조용한 AI 승자입니다",
+        "description": "Texas Instruments의 아날로그 칩은 전기가 데이터 센터 전체에 최적으로 전달되도록 보장하며 자본 지출 요구 사항이 낮습니다.",
+        "url": "https://www.fool.com/investing/2026/12/06/this-semiconductor-stock-is-a-silent-ai-winner-that-s-crushing-the-s-and-p-500/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/06 04:05",
-        "score": 10
-      },
-      {
-        "title": "S&P 500, Nasdaq은 Nvidia 약점으로 인해 하락 마감하고 Quantum 보안 위험은 Bitcoin을 압박합니다 — NVDA, TSLA, IBM, ANT In Focus",
-        "description": "미국 정부와 기술 기업들이 사이버 방어 시스템을 업그레이드해 달라는 호소가 업계를 뒤흔들면서 비트코인 ​​가격이 2년 만에 최저치를 기록했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 07:58",
-        "score": 10
-      },
-      {
-        "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120509717",
-        "source": "hankyung.com",
-        "publishedAt": "12/05 07:08",
-        "score": 8
-      },
-      {
-        "title": "PepsiCo 주식은 2026년에 S&P 500보다 뒤처졌습니다. 올해가 가기 전에 주식을 매수하려는 이유는 다음과 같습니다.",
-        "description": "두툼한 배당금도 하나의 매력이고, 주식의 가치평가도 또 하나의 매력이다.",
-        "url": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/06 04:50",
+        "publishedAt": "12/07 05:20",
         "score": 6
       },
       {
-        "title": "2027년 조정 전에 매도해야 합니까? '빅쇼트' 투자자 스티브 아이즈만 \"계속 매수하라\"",
-        "description": "Quick Read \"Big Short\" 투자자인 Steve Eisman은 2027년에 주식 시장 조정이 있을 것으로 예상하지만 투자자들은 경기 침체 시간을 맞추려고 노력해서는 안 된다고 말했습니다. 그의",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sell-2027-correction-big-short-180006321.html?.tsrc=rss",
+        "title": "S&P 500 투자자들이 배당금과 현금을 원하는 이유",
+        "description": "QI 리서치의 CEO인 다니엘 디마티노 부스(Danielle DiMartino Booth)는 기술 집중과 차입 위험이 주식 시장을 위협함에 따라 방어적인 조합을 선호합니다.",
+        "url": "https://www.thestreet.com/investing/why-sp-500-investors-may-want-dividends-and-cash?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/06 03:00",
+        "publishedAt": "12/07 04:55",
         "score": 6
-      }
-    ],
-    "kr_market": [
+      },
       {
-        "title": "삼성전자(KOSE:A005930)가 150억 달러 규모의 AI 인프라 거래에 무게를 두고 있나요?",
-        "description": "삼성전자(KOSE:A005930)는 약 150억 달러 규모의 거래로 미국 소재 Modexus Solutions를 인수하기 위한 사전 협상을 진행 중입니다. 잠재적 인수",
-        "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-weighing-161237176.html?.tsrc=rss",
+        "title": "버핏의 내기: 역사는 전문 주식 선정자가 S&P 500을 이기는 것이 왜 그렇게 어려운지를 보여줍니다",
+        "description": "워렌 버핏(Warren Buffett)은 역사상 가장 위대한 주식 선택자 중 한 명이었지만, 그는 그것이 얼마나 힘든 일인지 알고 있었습니다. 그가 S&P 500 인덱스 펀드를 추천한 이유를 알아보세요.",
+        "url": "https://www.fool.com/investing/2026/12/06/buffett-s-bet-history-shows-why-it-s-so-hard-for-professional-stock-pickers-to-beat-the-s-and-p-500/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/06 01:12",
-        "score": 5
+        "publishedAt": "12/07 02:43",
+        "score": 6
       },
       {
-        "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120510407",
-        "source": "hankyung.com",
-        "publishedAt": "12/05 08:15",
-        "score": 5
+        "title": "주식시장은 76년 만에 8번째로 뭔가를 하고 있으며, 역사를 보면 주식의 다음 단계는 분명합니다.",
+        "description": "대규모 주간 하락은 일반적으로 약세장에서만 발생합니다.",
+        "url": "https://www.fool.com/investing/2026/12/06/the-stock-market-is-doing-something-for-only-the-8th-time-in-76-years-and-history-says-it-s-clear-what-comes-next-for-stocks/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/07 04:20",
+        "score": 4
       },
       {
-        "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120510077",
-        "source": "hankyung.com",
-        "publishedAt": "12/05 08:01",
-        "score": 5
+        "title": "3명의 호주 창업자는 최대 40%의 자기자본수익률로 주식을 주도했습니다.",
+        "description": "호주 투자자들은 Anthony Albanese 총리가 생활비 지원이 도움이 된다고 인정한 후 완고한 인플레이션으로 인해 어려움을 겪고 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-australian-founder-led-stocks-121205606.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 21:12",
+        "score": 4
       }
     ],
+    "kr_market": [],
     "macro": [
       {
-        "title": "정부 폐쇄는 연준의 결정 및 CPI와 같은 주인 12월 11일에 발생할 수 있습니다.",
-        "description": "요금 인상, CPI 보고서 및 자금 조달 기한이 모두 72시간 이내에 도착하지만 그 중 하나만이 항공사 수익을 직접적으로 위협합니다. 왜 그런지 알아보세요.",
-        "url": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss",
+        "title": "주요 중앙은행 총재가 미국 투자자들에게 보기 드문 경고를 내렸습니다. 귀하의 은퇴는 '수정'될 것입니다.",
+        "description": "수백만 명의 미국인이 은퇴를 위해 신뢰하는 자금 안에 위험이 이미 숨어 있을 수도 있습니다.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/major-central-bank-chief-issues-111500540.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/06 00:47",
-        "score": 5
-      },
-      {
-        "title": "로버트 기요사키는 '약한 손'이 30% 폭락 이후 금을 팔고 있지만 그와 중앙은행은 사고 있다고 말했습니다. 그래야 할까요?",
-        "description": "금의 극적인 폭락으로 투자자들은 동요했지만 부자 아빠 가난한 아빠의 저자는 기회를 봅니다. 다른 사람들이 파는 동안 그가 사는 이유는 다음과 같습니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/robert-kiyosaki-says-weak-hands-104500481.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 19:45",
-        "score": 3
-      },
-      {
-        "title": "\"못생기면 어때요\"…고물가에 인기 폭발한 '1만원 삼겹살'",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026120511077",
-        "source": "hankyung.com",
-        "publishedAt": "12/05 09:24",
+        "publishedAt": "12/06 20:15",
         "score": 3
       }
     ],
-    "bonds": [
-      {
-        "title": "주간 스프레드: 이번 주 미국 국채 수익률과 달러의 형성 원인",
-        "description": "약한 고용 보고서로 인해 트레이더들이 연준의 긴축 베팅을 줄이면서 국채 수익률이 주말에 하락했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-3/cN5JmuXR9sn?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 09:41",
-        "score": 8
-      },
-      {
-        "title": "'백만 달러가 아니라 천만 달러와 같습니다': 데이브 램지(Dave Ramsey)가 85,000달러의 부채를 가진 신혼부부에게",
-        "description": "데이브 램지(Dave Ramsey)는 신혼부부에게 투자를 중단하고 85,000달러의 빚을 청산하라고 말하면서, 스릴 넘치는 복합 청구로 이를 뒷받침했습니다. 우리는 그를 실행",
-        "url": "https://247wallst.com/personal-finance/2026/12/05/its-not-a-million-its-like-10-million-dave-ramsey-to-newlyweds-with-85000-in-debt/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 18:46",
-        "score": 1
-      }
-    ],
+    "bonds": [],
     "commodities": [
       {
-        "title": "UBS, 단기 금 가격 예측을 낮추지만 2027년 말 목표 $5,000 유지",
-        "description": "UBS는 실질이자율 상승과 미국 달러화를 이유로 2026년 예상보다 부진한 실적에 따라 단기 금 가격 전망을 낮췄습니다.",
-        "url": "https://investorshub.advfn.com/market-news/article/41241/ubs-lowers-near-term-gold-price-forecasts-but-maintains-5000-target-for-end-of-2027?.tsrc=rss",
+        "title": "이번 주 FuelCell 에너지 주가가 28.6% 급등한 이유",
+        "description": "동료 연료전지 주식이 헤드라인을 장식했고 FuelCell Energy의 주식이 이익을 얻었습니다.",
+        "url": "https://www.fool.com/coverage/market-movers/2026/12/06/why-fuelcell-energy-stock-surged-28-6-this-week/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/06 00:53",
-        "score": 5
+        "publishedAt": "12/07 04:01",
+        "score": 4
       },
       {
-        "title": "사우스웨스트 항공(LUV)은 유가 하락으로 인해 적정 가치보다 6% 낮을 수 있습니다.",
-        "description": "사우스웨스트 항공(LUV)은 유가가 하락하면서 주가가 상승하여 주요 입력 비용을 완화하고 거래 방식을 재편하면서 새로운 관심을 받았습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/southwest-airlines-luv-could-6-121324974.html?.tsrc=rss",
+        "title": "미국 장난감 가격은 에너지 비용 상승과 공급망 압박이 휴일 쇼핑에 영향을 미쳐 13.2% 상승",
+        "description": "미국 소비자들은 유가 상승, 운송 비용 및 제조 비용 상승으로 인해 이번 연휴 쇼핑 시즌에 장난감 가격이 비정상적으로 가파르게 상승하는 상황에 직면해 있습니다.",
+        "url": "https://investorshub.advfn.com/market-news/article/41245/us-toy-prices-rise-13-2-as-higher-energy-costs-and-supply-chain-pressures-affect-holiday-shopping?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 21:13",
-        "score": 5
-      },
-      {
-        "title": "사우디아라비아, 공급 회복 압박으로 아시아 지역 1월 유가 인하",
-        "description": "Investing.com -- 사우디아라비아는 페르시아만 수출이 회복되고 가격이 하락함에 따라 3개월 연속 아시아 구매자들을 위한 원유 가격을 인하했습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 18:54",
-        "score": 5
-      },
-      {
-        "title": "헤지펀드, 8월 이후 가장 빠른 속도로 브렌트유 강세 베팅 증가",
-        "description": "Investing.com -- 중동 지역의 폭력사태가 다시 발생하면서 헤지펀드는 브렌트유에 대한 강세 베팅을 8월 이후 가장 빠른 속도로 늘렸습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 07:15",
-        "score": 5
-      },
-      {
-        "title": "이번주 블룸에너지 주가 급등한 이유",
-        "description": "만약 이 잠재적인 파트너십이 성사된다면 Bloom의 60억 달러 잔고는 더 높아질 수 있습니다.",
-        "url": "https://www.fool.com/coverage/market-movers/2026/12/05/why-bloom-energy-stock-surged-this-week/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/06 00:45",
+        "publishedAt": "12/07 00:58",
         "score": 3
+      },
+      {
+        "title": "북쪽에 있는 가스 탱크 뒤에 있는 오일샌드: 캐나다 에너지 주식 3개에 걸쳐 $90,000, 연간 $2,500 이상 지불",
+        "description": "앨버타의 오일샌드 거대 기업 세 곳은 매 분기마다 미국 주주들에게 급여를 지급하지만 환율 변동, 원유 할인폭 확대, 한 번의 지급 누락 등의 문제가 발생했습니다.",
+        "url": "https://247wallst.com/investing/2026/12/06/the-oil-sands-behind-your-gas-tank-up-north-90000-across-these-3-canadian-energy-stocks-pays-more-than-2500-a-year/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 23:34",
+        "score": 3
+      },
+      {
+        "title": "Exxon 또는 National Fuel Gas의 주식 중 몇 주가 배당금으로 한 달에 1,000달러를 지불합니까?",
+        "description": "주요 시사점 현재 가격으로 월 1,000달러의 배당금은 ExxonMobil의 약 2,804주, 즉 약 $455,100 또는 Nation의 약 5,406주에 해당합니다.",
+        "url": "https://www.tikr.com/blog/how-many-shares-of-exxon-or-national-fuel-gas-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261206-v48ggm7p&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 23:05",
+        "score": 1
       }
     ],
     "fx": [
       {
-        "title": "엔화는 약한데, 왜 지금 엔 캐리를 봐야 하나 [이주영의 시장을 꿰뚫는 기술]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612037353i",
-        "source": "hankyung.com",
-        "publishedAt": "12/05 15:00",
-        "score": 3
+        "title": "테더의 안전 버퍼가 68% 감소했습니다. USDT가 이제 위험에 처해 있나요?",
+        "description": "테더의 금융 안전 완충액은 68% 감소한 25억 달러로 알려졌습니다. USDT가 심각한 재정적 위험에 직면하기 전에 비트코인은 얼마나 더 하락할 수 있습니까?",
+        "url": "https://beincrypto.com/tether-safety-buffer-drops-68-percent-usdt-risk/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/07 05:06",
+        "score": 1
       },
       {
-        "title": "주간 스프레드: 이번 주 미국 국채 수익률과 달러의 형성 원인",
-        "description": "약한 고용 보고서로 인해 트레이더들이 연준의 긴축 베팅을 줄이면서 국채 수익률이 주말에 하락했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-3/cN5JmuXR9sn?.tsrc=rss",
+        "title": "신흥 시장 투자자들은 달러를 덜 두려워하고 있습니다.",
+        "description": "달러 가치 상승과 연준의 추가 금리 인상에 대한 기대는 일반적으로 투자자들이 신흥 시장을 떠나게 만듭니다. 이 t",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/emerging-market-investors-getting-less-133000098.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 09:41",
+        "publishedAt": "12/06 22:30",
+        "score": 1
+      },
+      {
+        "title": "워렌 버핏의 CEO로서의 마지막 경고: '우리가 가장 걱정하는 것'은 미국 달러가 '지옥에 갈 것'입니다. 자신을 보호하십시오.",
+        "description": "전설적인 투자자인 그는 사망하기 전에 미국의 재정 문제 증가가 달러의 장기적인 가치를 위협할 수 있다고 경고했습니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/warren-buffett-final-warning-ceo-115500089.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 20:55",
+        "score": 1
+      },
+      {
+        "title": "달러 트리(DLTR)는 수익 및 가이던스 이후 공정 가치보다 6% 높습니다.",
+        "description": "Dollar Tree(DLTR)는 2026년 11월 24일 3분기 및 9개월 간의 수익 발표 이후 다시 초점을 맞추고 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-tree-dltr-sits-6-080746550.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 17:07",
         "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "Scott Galloway조차도 Nvidia의 \"기본 비즈니스는 그 어느 때보다 강력합니다\"라고 말합니다. 거의 10배의 수익으로 거래됩니다",
-        "description": "Nvidia 이사회의 가장 가혹한 비판자 중 한 명인 Scott Galloway는 Nvidia의 기본 사업이 그 어느 때보다 강력하다고 말했습니다. Nvidia는 다음에서 거래됩니다.",
-        "url": "https://www.tikr.com/blog/even-scott-galloway-says-nvidias-underlying-business-is-as-strong-as-its-ever-been-it-trades-near-10x-earnings?ref=yahoofinance&tlnk=yf-261205-4827rm28&.tsrc=rss",
+        "title": "BP 주식 및 기타 석유 메이저들은 새로운 호르무즈 해협 공급 테스트에 직면해 있습니다.",
+        "description": "미국의 해군 봉쇄로 이란의 수출이 사실상 0으로 줄어들고 상트페테르부르크에 위험이 집중되면서 석유 시장은 다시 스트레스 테스트를 받고 있습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/bp-stock-other-oil-majors-190604135.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 22:07",
+        "publishedAt": "12/07 04:06",
+        "score": 5
+      },
+      {
+        "title": "NSA의 암호화 경고는 IonQ 주식에 정말 좋은 소식인가요?",
+        "description": "NSA가 포스트퀀텀 암호화로의 더 빠른 전환을 촉구한 이후 IonQ 주가가 급등했습니다. 작은 글씨는 양자 회사에 대한 더 복잡한 이야기를 말해줍니다",
+        "url": "https://www.fool.com/investing/2026/12/06/is-the-nsa-s-encryption-warning-really-good-news-for-ionq-stock/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/07 05:33",
+        "score": 1
+      },
+      {
+        "title": "워렌 버핏의 CEO로서의 마지막 경고: '우리가 가장 걱정하는 것'은 미국 달러가 '지옥에 갈 것'입니다. 자신을 보호하십시오.",
+        "description": "전설적인 투자자인 그는 사망하기 전에 미국의 재정 문제 증가가 달러의 장기적인 가치를 위협할 수 있다고 경고했습니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/warren-buffett-final-warning-ceo-115500089.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 20:55",
+        "score": 1
+      },
+      {
+        "title": "주요 중앙은행 총재가 미국 투자자들에게 보기 드문 경고를 내렸습니다. 귀하의 은퇴는 '수정'될 것입니다.",
+        "description": "수백만 명의 미국인이 은퇴를 위해 신뢰하는 자금 안에 위험이 이미 숨어 있을 수도 있습니다.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/major-central-bank-chief-issues-111500540.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 20:15",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "2030년까지 SpaceX, Rocket Lab 및 AST SpaceMobile에 균등하게 분배된 10,000달러의 가치는 다음과 같습니다.",
-        "description": "세 개의 우주 주식은 최근 투자자들에게 성장 계획을 업데이트했습니다. 2030년까지 각각의 동등한 지분이 어떻게 보일지, 그리고 무엇이 올바르게 진행되어야 하는지 알아보세요.",
-        "url": "https://www.fool.com/investing/2026/12/05/heres-what-10000-split-evenly-across-spacex-rocket-lab-and-ast-spacemobile-could-be-worth-by-2030/?.tsrc=rss",
+        "title": "머스크는 SpaceX의 궤도 질량 리드를 \"SI 곡선\"이라고 부릅니다. 로켓 연구소가 그것을 쫓고 있습니다",
+        "description": "주요 내용Elon Musk는 SpaceX가 1957년 이후 20년 동안 미국의 나머지 지역보다 더 많은 페이로드 질량을 궤도에 올렸다고 주장하는 차트가 \"S처럼 보인다\"고 말했습니다.",
+        "url": "https://www.tikr.com/blog/musk-calls-spacexs-lead-in-mass-to-orbit-an-si-curve-rocket-lab-is-chasing-it?ref=yahoofinance&tlnk=yf-261206-7cq28m8p&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/06 06:50",
+        "publishedAt": "12/06 13:49",
         "score": 7
       },
       {
-        "title": "Musk는 Tesla의 차세대 AI 칩에 대해 \"메모리 대역폭은 제약 조건\"이라고 말합니다. 마이크론에게는 좋은 소식입니다",
-        "description": "주요 시사점Elon Musk는 11월 22일에 메모리 대역폭이 Tesla의 차세대 AI 칩인 AI5를 제한한다고 말했습니다.",
-        "url": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss",
+        "title": "SemiAnalytics에 따르면 ASML의 Low-NA EUV 주문 중 절반 이상이 \"이제 DRAM에서 나옵니다\". ASML을 메모리에 연결하는 방법",
+        "description": "Key TakeawaysSemiAnalytics는 한국 메모리 제조사들이 기록적인 속도로 리소그래피를 구매함에 따라 ASML의 낮은 NA EUV 주문 중 절반 이상이 DRAM에서 나온다고 밝혔습니다. 고마워",
+        "url": "https://www.tikr.com/blog/over-half-of-asmls-low-na-euv-orders-now-come-from-dram-per-semianalysis-that-ties-asml-to-memory?ref=yahoofinance&tlnk=yf-261206-33g2q24g&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 21:44",
-        "score": 7
-      },
-      {
-        "title": "ASML 보유(ENXTAM:ASML) 기계 지연으로 인해 주요 고객의 AI 칩 램프 속도가 느려짐",
-        "description": "ASML Holding(ENXTAM:ASML)은 Terafab에 대한 주요 제조 기계 납품이 2026년 말 연기된 후 조사를 받고 있습니다. Terafab, Tesla 및 S",
-        "url": "https://finance.yahoo.com/technology/ai/articles/asml-holding-enxtam-asml-machine-001935739.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/05 09:19",
-        "score": 7
-      },
-      {
-        "title": "Micron의 사장은 2000년에 \"10~15개\"의 DRAM 경쟁사가 있었다고 말했습니다. 이제 2개가 되었습니다.",
-        "description": "주요 시사점Micron의 Scott DeBoer 사장은 Micron이 2000년에 10~15개의 DRAM 경쟁업체를 보유했고 이제는 3개 제조업체 중 하나가 되었다고 말했습니다. 분석가들은 마이크론을 기대한다",
-        "url": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/06 00:06",
+        "publishedAt": "12/07 01:36",
         "score": 5
       },
       {
-        "title": "IonQ는 영국의 ProQure National Quantum Computing Program에 선정되었습니다. 여러 영국 및 미국 국가 양자 프로그램의 검증을 받은 유일한 회사가 되었습니다.",
-        "description": "칼리지파크, 메릴랜드, 옥스퍼드, 2026년 12월 5일 - 세계 최고의 풀스택 양자 플랫폼이자 파운드리인 IonQ(NYSE: IONQ)가 오늘 발표했습니다.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ionq-selected-uk-proqure-national-090000084.html?.tsrc=rss",
+        "title": "좋지 않음: TSMC의 C.C. Wei는 Broadcom의 Hock Tan에게 \"다른 좋은 친구\"가 있다고 말했습니다. Broadcom에는 더 많은 웨이퍼가 필요합니다",
+        "description": "핵심 내용TSMC의 애리조나 착공에서 CEO C. C.",
+        "url": "https://www.tikr.com/blog/not-good-tsmcs-c-c-wei-told-broadcoms-hock-tan-he-has-other-good-friends-broadcom-needs-more-wafers?ref=yahoofinance&tlnk=yf-261206-cjv5vcxp&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/05 18:00",
-        "score": 5
+        "publishedAt": "12/06 23:17",
+        "score": 3
+      },
+      {
+        "title": "Palantir 주식에서 나를 벗어나게 해주는 방법은 다음과 같습니다.",
+        "description": "Anthropic의 IPO 신청은 AI 소프트웨어 전문가의 주장과 매우 ​​흡사합니다.",
+        "url": "https://www.fool.com/investing/2026/12/05/here-s-what-would-get-me-off-the-sidelines-on-palantir-stock/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/06 10:01",
+        "score": 3
+      },
+      {
+        "title": "이 반도체 주식은 S&P 500을 무너뜨리는 조용한 AI 승자입니다",
+        "description": "Texas Instruments의 아날로그 칩은 전기가 데이터 센터 전체에 최적으로 전달되도록 보장하며 자본 지출 요구 사항이 낮습니다.",
+        "url": "https://www.fool.com/investing/2026/12/06/this-semiconductor-stock-is-a-silent-ai-winner-that-s-crushing-the-s-and-p-500/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/07 05:20",
+        "score": 2
       }
     ]
   }
