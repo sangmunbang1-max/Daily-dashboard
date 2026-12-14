@@ -1,251 +1,185 @@
 {
-  "generated_at_kst": "2026-12-13 18:43 KST",
-  "period": "12/12 07:00 ~ 12/13 07:00 KST",
+  "generated_at_kst": "2026-12-14 19:05 KST",
+  "period": "12/13 07:00 ~ 12/14 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "월스트리트에서는 약세장 우려가 커지고 있다. 다음은 지금 당장 핵심이라고 말하는 포트폴리오 이동 내역 1가지입니다.",
-        "description": "약세장이 오든 말든 지금 해야 할 일은 한 가지입니다.",
-        "url": "https://www.fool.com/investing/2026/12/12/bear-market-worries-are-growing-on-wall-street-here-s-the-1-portfolio-move-history-says-is-key-right-now/?.tsrc=rss",
+        "title": "이 S&P 500 주식은 최고치보다 10% 이상 하락했습니다. 2027년 이전에 구매해야 하는 이유는 다음과 같습니다.",
+        "description": "Palantir는 더 이상 단순한 방산업체가 아닙니다. AI 소프트웨어는 상용 고객을 확보하고 있으며 분석가들은 202년에 54%의 매출 성장을 예측합니다.",
+        "url": "https://www.fool.com/investing/2026/12/13/this-s-and-p-500-stock-is-down-more-than-10-from-its-high-here-s-why-it-s-worth-buying-before-2027/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 01:20",
-        "score": 9
-      },
-      {
-        "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026121255377",
-        "source": "hankyung.com",
-        "publishedAt": "12/12 07:53",
-        "score": 8
-      },
-      {
-        "title": "다우존스 선물: Oracle, Micron Due로 인해 시장이 손상됨; Anthropic, Meta Lead 7 강세 주식",
-        "description": "기술주는 금요일에 반등했지만 추악한 시장 주였습니다. Anthropic과 Meta가 7개 강세 종목을 이끌고 있습니다. 오라클과 마이크론의 실적이 불투명하다.",
-        "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/13 03:34",
+        "publishedAt": "12/14 00:50",
         "score": 6
       },
       {
-        "title": "Bank of America는 올해 전체적으로 23% 상승한 'Cloud 9 천국' 주식을 선정했습니다. 이는 S&P 500의 거의 8배에 해당합니다.",
-        "description": "AI 매도가 올해 주식 시장의 이익을 상당 부분 침식함에 따라 9개 회사로 구성된 그룹은 대체로 혼란에서 벗어났습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+        "title": "Palantir 억만장자 Peter Thiel, 2027년(및 그 이후)에 S&P 500을 무너뜨릴 수 있는 AI 인덱스 펀드 구입",
+        "description": "Thiel Macro는 3분기에 반도체 펀드를 최대 규모로 보유했습니다.",
+        "url": "https://www.fool.com/investing/2026/12/13/billionaire-peter-thiel-buys-index-fund-crush-sp-500/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 01:00",
+        "publishedAt": "12/13 19:32",
         "score": 6
       },
       {
-        "title": "이번 크리스마스 시즌은 2018년과 많이 비슷해 보입니다. 산타가 주식으로 불쾌한 약세장을 선사할 것을 준비하세요.",
-        "description": "이것은 일반적인 약세 설정이 아닙니다. 훨씬 더 위험합니다.",
-        "url": "https://www.barchart.com/story/news/9256850/this-christmas-season-is-looking-a-lot-like-2018-prepare-for-santa-to-deliver-a-nasty-bear-market-in-stocks?.tsrc=rss",
+        "title": "Citi의 FOMC 이후 FX 플레이북: 달러 대비 2가지 통화 매도",
+        "description": "Investing.com -- 연준 회의 이후 약세를 보인 Citi, 특히 호주 달러 대비 미국 달러 매수를 권장",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/citi-post-fomc-fx-playbook-105351362.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 00:00",
-        "score": 6
-      }
-    ],
-    "kr_market": [
-      {
-        "title": "삼성전자(KOSE:A005930)는 새로운 특허와 수입 규제에 직면해 있다",
-        "description": "삼성전자(KOSE:A005930)는 독일에서 Network-1 Technologies로부터 eSIM 및 IoT 기능에 대한 새로운 특허 침해 소송을 제기했습니다. 회로망-",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-facing-191811655.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/13 04:18",
+        "publishedAt": "12/13 19:53",
         "score": 5
       },
       {
-        "title": "삼성전자(KOSE:A005930)는 150억 달러 규모의 Modexus 협상에서 61% 저평가될 수 있습니다.",
-        "description": "삼성전자(KOSE:A005930)가 미국 데이터센터 냉각 전문기업 모덱서스(Modexus) 인수를 위한 진전된 협상이 보도된 후 다시 주목을 받고 있다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-could-160703186.html?.tsrc=rss",
+        "title": "더 엄격한 AI 안전 규칙을 위해 구축된 IBM 주식 및 2개의 AI 소프트웨어 리더",
+        "description": "Microsoft의 최근 경고 이후 AI 안전은 전문가 토론에서 첫 페이지 기사로 옮겨졌으며, 이러한 관심의 변화는 이미 마크 방식을 재편하고 있습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-stock-2-ai-software-190545243.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 01:07",
-        "score": 5
+        "publishedAt": "12/14 04:05",
+        "score": 1
       },
       {
-        "title": "선진국, 바이오시밀러 시장 육성…삼성에피스·셀트리온 '기대'",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612114013i",
-        "source": "hankyung.com",
-        "publishedAt": "12/12 08:00",
-        "score": 3
-      },
-      {
-        "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612115131i",
-        "source": "hankyung.com",
-        "publishedAt": "12/12 08:00",
-        "score": 3
+        "title": "Rigetti 컴퓨팅은 잊어버리세요: 이 2가지 양자 주식은 현재 훨씬 더 나은 위험 보상 프로필을 제공합니다.",
+        "description": "IonQ와 Quantinuum은 Rigetti보다 더 나은 구매처럼 보입니다.",
+        "url": "https://www.fool.com/investing/2026/12/13/forget-rigetti-computing-these-2-quantum-stocks-offer-far-better-risk-reward-profiles-right-now/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/14 03:55",
+        "score": 1
       }
     ],
+    "kr_market": [],
     "macro": [
       {
-        "title": "Rand Paul은 '우리는 연준을 감사해야 합니다'라고 말했습니다. Mohamed El-Erian은 금리 인상을 '합의적 기대보다 더 매파적'이라고 부릅니다.",
-        "description": "빠른 읽기 연준은 만장일치로 기준 금리를 0.25%포인트 올려 4.00~4.25% 범위에서 세코(seco)를 기록했습니다.",
-        "url": "https://finance.yahoo.com/economy/policy/articles/audit-fed-says-rand-paul-114506040.html?.tsrc=rss",
+        "title": "'연방준비제도(Fed)를 감사하는 것이 어때요?': 텍사스는 '부진한' 달러에 대비하기 위해 5억 달러의 금을 매입합니다. 준비됐나요?",
+        "description": "“텍사스는 보험이 필요하며, 이 금은 텍사스 주민들을 보호하는 데 도움이 될 것입니다.”라고 텍사스 감사관 Don Huffines가 말했습니다.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/why-don-t-audit-federal-123000273.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/12 20:45",
+        "publishedAt": "12/13 21:30",
         "score": 5
       },
       {
-        "title": "은행주 급락은 시장과 경제에 위험한 신호입니다",
-        "description": "은행은 금융 시스템에서 독특한 위치에 있으며 소비자, 기업 및 워싱턴 정책 기관에 접근합니다. 그래서 주식이 폭락하면",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/plunging-bank-stocks-dangerous-sign-143000946.html?.tsrc=rss",
+        "title": "Citi의 FOMC 이후 FX 플레이북: 달러 대비 2가지 통화 매도",
+        "description": "Investing.com -- 연준 회의 이후 약세를 보인 Citi, 특히 호주 달러 대비 미국 달러 매수를 권장",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/citi-post-fomc-fx-playbook-105351362.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/12 23:30",
-        "score": 1
-      },
-      {
-        "title": "\"입사 후 처음으로 지각했어요\"…맥도날드 오픈런 터진 이유 [덕질경제학]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612114041H",
-        "source": "hankyung.com",
-        "publishedAt": "12/12 22:00",
-        "score": 1
-      },
-      {
-        "title": "한국 수도권 경제집중 OECD 1위…지방 낙후에 GDP 8% 삭제",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612114928i",
-        "source": "hankyung.com",
-        "publishedAt": "12/12 07:00",
-        "score": 1
+        "publishedAt": "12/13 19:53",
+        "score": 5
       }
     ],
     "bonds": [],
-    "commodities": [
-      {
-        "title": "유가 폭락에 나스닥 1% 반등…월가 \"두 번 인상, 침체 없다\" [김현석의 월스트리트나우]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612125609i",
-        "source": "hankyung.com",
-        "publishedAt": "12/12 09:02",
-        "score": 5
-      },
-      {
-        "title": "UBS가 중립으로 전환된 후 코드 에너지(CHRD)가 저평가되어 있습니까?",
-        "description": "UBS가 등급을 중립으로 전환한 후 Chord Energy(CHRD)가 초점을 맞췄으며, 지난 해 강세에도 불구하고 보다 균형 잡힌 위험 보상 프로필을 지적했습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/chord-energy-chrd-undervalued-ubs-141151025.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/12 23:11",
-        "score": 3
-      },
-      {
-        "title": "주목해야 할 염소자리 금속과 호주 성장주 2개",
-        "description": "미국 연방준비제도(Fed)가 2027년까지 추가 금리 인상을 시사한 후 금리가 다시 오르고 있으며, 그러한 압력으로 인해 종종 균형이 약해집니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/capricorn-metals-2-australian-growth-130841474.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/12 22:08",
-        "score": 3
-      },
-      {
-        "title": "Refined Energy Corp., Golden Goose 자산에 대한 독립적인 NI 43-101 기술 보고서 ​​제출 발표",
-        "description": "독립적인 데이터 검증을 통해 3.47~15.4g/t의 검증 샘플로 금 광물이 확인됨 AuVANCOUVER, 브리티시 컬럼비아, 2026년 12월 11일",
-        "url": "https://finance.yahoo.com/energy/articles/refined-energy-corp-announces-filing-002600997.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/12 09:26",
-        "score": 3
-      }
-    ],
+    "commodities": [],
     "fx": [
       {
-        "title": "'나는 미국 법정화폐를 믿지 않는다' - 퇴임하는 텍사스 감사원장은 달러 가치 하락에 대한 보험으로 5억 달러 상당의 금괴를 구입",
-        "description": "133,000트로이 온스 이상의 순금이 334개의 바를 운반하는 5개의 배송물을 통해 도착했습니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/don-t-trust-u-fiat-190153881.html?.tsrc=rss",
+        "title": "Citi의 FOMC 이후 FX 플레이북: 달러 대비 2가지 통화 매도",
+        "description": "Investing.com -- 연준 회의 이후 약세를 보인 Citi, 특히 호주 달러 대비 미국 달러 매수를 권장",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/citi-post-fomc-fx-playbook-105351362.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 04:01",
-        "score": 4
+        "publishedAt": "12/13 19:53",
+        "score": 2
       },
       {
-        "title": "예금에서 투자까지: 유럽은 지속적인 변화를 목격하고 있습니까?",
-        "description": "Investing.com - 유로존 소매 주식 투자자들은 미국 PE보다 훨씬 높은 평균 약 16%의 예상 포트폴리오 수익률로 2026년 눈에 띄는 성과를 거두었습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/deposits-investments-europe-witnessing-lasting-205131282.html?.tsrc=rss",
+        "title": "'미국을 팔아라' 요구가 달러화로의 글로벌 돌진에 길을 내준다",
+        "description": "\"Sell America\" ​​거래가 글로벌 시장을 휩쓸고 달러 헤게모니의 종말에 대한 무서운 경고를 촉발한 지 1년 후, 달러 가치는 치솟았습니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/calls-sell-america-way-global-200000459.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 05:51",
-        "score": 3
+        "publishedAt": "12/14 05:00",
+        "score": 1
+      },
+      {
+        "title": "그는 $400,000 IRA로 텍사스를 따라 금괴로 들어갑니다. 텍사스는 막대를 금고에 보관하고 그의 집 금고는 모든 달러에 과세 대상이 됩니다.",
+        "description": "텍사스는 방금 5억 달러 상당의 금괴를 구입했으며 많은 은퇴자들이 IRA로 그 움직임을 따라하고 싶어합니다. 스토리지 결정 하나로 구매 전환 가능",
+        "url": "https://247wallst.com/personal-finance/2026/12/13/he-follows-texas-into-gold-bars-with-his-400000-ira-texas-keeps-its-bars-in-a-vault-and-his-home-safe-makes-every-dollar-taxable/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/14 03:28",
+        "score": 1
+      },
+      {
+        "title": "'연방준비제도(Fed)를 감사하는 것이 어때요?': 텍사스는 '부진한' 달러에 대비하기 위해 5억 달러의 금을 매입합니다. 준비됐나요?",
+        "description": "“텍사스는 보험이 필요하며, 이 금은 텍사스 주민들을 보호하는 데 도움이 될 것입니다.”라고 텍사스 감사관 Don Huffines가 말했습니다.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/why-don-t-audit-federal-123000273.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/13 21:30",
+        "score": 1
+      },
+      {
+        "title": "Goldman은 더 빈번한 성장 충격에 대비하여 FX에서 포지셔닝하는 방법을 설명합니다.",
+        "description": "Investing.com -- 골드만삭스는 경제성장 전망 약화가 2027년에는 위험자산에 더 큰 위협이 될 것으로 예상하고 있다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/goldman-explains-position-fx-more-113000019.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/13 20:30",
+        "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "엑슨(Exxon)과 셰브론(Chevron) 주식은 관세 붕괴 이후 최악의 날을 보냈다",
-        "description": "원유는 단 한 번의 거래로 전쟁 프리미엄을 잃었고, 미국 최대 석유 메이저 두 곳이 타격을 입었습니다. 이제 소득 투자자들은 배당금을 지급할지 여부를 결정해야 합니다.",
-        "url": "https://247wallst.com/investing/2026/12/12/exxon-and-chevron-stock-just-had-their-worst-day-since-the-tariff-crash/?.tsrc=rss",
+        "title": "더 엄격한 AI 안전 규칙을 위해 구축된 IBM 주식 및 2개의 AI 소프트웨어 리더",
+        "description": "Microsoft의 최근 경고 이후 AI 안전은 전문가 토론에서 첫 페이지 기사로 옮겨졌으며, 이러한 관심의 변화는 이미 마크 방식을 재편하고 있습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ibm-stock-2-ai-software-190545243.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 00:27",
-        "score": 3
-      },
-      {
-        "title": "워렌 버핏은 유가가 0 이하로 떨어졌을 때 처음으로 쉐브론을 샀습니다. 투자한 5,000달러의 가치는 다음과 같습니다.",
-        "description": "세계가 영하의 유가로 인해 당황하고 있는 동안, 버크셔 해서웨이는 조용히 에너지 대기업을 인수하기 시작했습니다. 몇 년 후, 음반 제작이 시작되었습니다.",
-        "url": "https://247wallst.com/investing/2026/12/12/warren-buffett-first-bought-chevron-when-oil-fell-below-zero-heres-what-5000-invested-then-is-worth/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/13 04:49",
+        "publishedAt": "12/14 04:05",
         "score": 1
       },
       {
-        "title": "억만장자 Alan Howard의 Brevan Howard는 136억 달러 규모의 13F 포트폴리오를 보고했으며 옵션이 그 중 절반 이상을 차지합니다.",
-        "description": "Brevan Howard는 동일한 칩 제조업체에 대해 풋과 콜을 보유하고 정크 채권과 투자 등급 채권 모두에 베팅합니다. 13F는 펀드가 어느 쪽인지 밝힐 수 없습니다.",
-        "url": "https://247wallst.com/investing/2026/12/12/billionaire-alan-howards-brevan-howard-reported-a-13-6-billion-13f-portfolio-and-options-make-up-more-than-half-of-it/?.tsrc=rss",
+        "title": "Rigetti 컴퓨팅은 잊어버리세요: 이 2가지 양자 주식은 현재 훨씬 더 나은 위험 보상 프로필을 제공합니다.",
+        "description": "IonQ와 Quantinuum은 Rigetti보다 더 나은 구매처럼 보입니다.",
+        "url": "https://www.fool.com/investing/2026/12/13/forget-rigetti-computing-these-2-quantum-stocks-offer-far-better-risk-reward-profiles-right-now/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 02:36",
+        "publishedAt": "12/14 03:55",
         "score": 1
       },
       {
-        "title": "BofA는 약세장 경고 신호 10개 중 4개가 빨간색으로 깜박이고 있다고 말합니다: 오늘의 차트",
-        "description": "월스트리트의 낙관주의, 메인스트리트의 분위기, 채권시장이 주목해야 할 세 가지 신호입니다.",
-        "url": "https://finance.yahoo.com/markets/article/bofa-says-4-of-10-bear-market-warning-signs-are-flashing-red-chart-of-the-day-140000241.html?.tsrc=rss",
+        "title": "Broadcom의 미스터리 AI 칩 고객: Susquehanna에 따르면 \"아마 다섯 번째는 xAI일 것입니다.\" 이는 Nvidia에 대한 경고입니다.",
+        "description": "핵심 사항Broadcom은 미국 최고의 AI 연구소 5개 모두와 협력한다고 밝혔으며, Susquehanna 분석가는 이름이 지정되지 않은 연구소가 SpaceX의 xAI일 것이라고 추측했습니다. SpaceX는 단지",
+        "url": "https://www.tikr.com/blog/broadcoms-mystery-ai-chip-customer-perhaps-the-fifth-is-xai-per-susquehanna-thats-a-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jp738c27&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/12 23:00",
+        "publishedAt": "12/13 22:35",
         "score": 1
       },
       {
-        "title": "주요 은행 붕괴 경고: 하나의 저축 계좌에 이 금액 이상의 현금을 보관하지 마십시오. 지금 자신을 보호하세요",
-        "description": "United Fidelity Bank의 붕괴는 전국의 예금자와 투자자에게 경고의 역할을 합니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/major-bank-collapse-warning-never-111500454.html?.tsrc=rss",
+        "title": "Bessent는 연준이 금리를 너무 높게 인상하면 '정책 실수'가 발생할 수 있다고 경고했는데, 금리는 4.25%에 그쳤습니다. 준비됐나요?",
+        "description": "준비하는 방법은 다음과 같습니다.",
+        "url": "https://finance.yahoo.com/economy/policy/articles/bessent-warns-policy-mistake-fed-124500277.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/12 20:15",
+        "publishedAt": "12/13 21:45",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "엔비디아가 아닙니다. 마이크론이 아닙니다. 2027년으로 향하는 하락장에서 내가 사고 있는 AI 칩 주식.",
-        "description": "이 AI 주식은 비즈니스와 관련된 물음표가 훨씬 적습니다.",
-        "url": "https://www.fool.com/investing/2026/12/12/not-nvidia-not-micron-the-ai-chip-stock-i-m-buying-on-the-dip-heading-into-2027/?.tsrc=rss",
+        "title": "FCC는 방금 1백만 개의 SpaceX AI 위성을 승인했습니다. Rocket Lab과 AST SpaceMobile의 의미는 다음과 같습니다.",
+        "description": "Elon Musk의 100만 개 위성 Starmind 프로젝트는 AST SpaceMobile 주식에는 나쁜 소식이 될 수 있지만 Rocket Lab에는 좋은 소식이 될 수 있습니다.",
+        "url": "https://www.fool.com/investing/2026/12/13/the-fcc-just-approved-1-million-spacex-ai-satellites-heres-what-it-means-for-rocket-lab-and-ast-spacemobile/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 03:59",
+        "publishedAt": "12/13 21:43",
+        "score": 11
+      },
+      {
+        "title": "Broadcom의 미스터리 AI 칩 고객: Susquehanna에 따르면 \"아마 다섯 번째는 xAI일 것입니다.\" 이는 Nvidia에 대한 경고입니다.",
+        "description": "핵심 사항Broadcom은 미국 최고의 AI 연구소 5개 모두와 협력한다고 밝혔으며, Susquehanna 분석가는 이름이 지정되지 않은 연구소가 SpaceX의 xAI일 것이라고 추측했습니다. SpaceX는 단지",
+        "url": "https://www.tikr.com/blog/broadcoms-mystery-ai-chip-customer-perhaps-the-fifth-is-xai-per-susquehanna-thats-a-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jp738c27&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/13 22:35",
         "score": 10
       },
       {
-        "title": "NVIDIA 대 대만 반도체 제조: 2027년에는 어느 인공지능 주식이 더 나은 매수인가요?",
-        "description": "NVIDIA는 AI 모델을 훈련시키는 칩을 설계하고 Taiwan Semiconductor는 이를 제작하며, 두 회사는 이 분야를 플레이하는 매우 다른 방식을 제공합니다.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/12/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "미국이 3개의 중국 AI 칩 허점을 해결함에 따라 NVDA, AMD, AVGO 주식에 집중 — IO 펀드가 주요 위험 표시",
+        "description": "IO Fund의 분석가들은 이러한 새로운 규칙이 Nvidia, AMD 및 고급 컴퓨팅을 판매하는 기타 회사에 추가적인 규정 준수 장애물을 만들 수 있다고 지적했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/13 06:35",
-        "score": 8
+        "publishedAt": "12/13 17:30",
+        "score": 10
       },
       {
-        "title": "Palantir CEO는 Nvidia 주가 하락에 따라 가장 강력한 AI 주식 두 개를 지명합니다.",
-        "description": "드문 거버넌스 우위 중 하나가 실제 승자를 구분합니다.",
-        "url": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles?.tsrc=rss",
+        "title": "'믿을 수 없을 정도로 강력한 리더': Palantir CEO Alex Karp, Jensen Huang 스캔들에 대해 침묵을 깨고 'Nvidia를 대체할 수는 없다'고 말함",
+        "description": "Quick Read Palantir CEO Alex Karp는 국가 안보 조사 중에 Nvidia CEO Jensen Huang을 \"놀라울 정도로 강력한 리더\"라고 옹호하며 다음과 같이 말했습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/incredibly-strong-leader-palantir-ceo-190010046.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/12 13:33",
-        "score": 7
-      },
-      {
-        "title": "Palantir의 Alex Karp는 \"Nvidia가 작동하는 것이 정말 중요합니다.\"라고 말했습니다. Nvidia의 개방형 모델이 큰 이유입니다.",
-        "description": "주요 사항Palantir CEO Alex Karp는 12월 10일 CNBC에서 자사의 개방형 AI 모델뿐만 아니라 Nvidia가 작동하는 것이 매우 중요하다고 말했습니다.",
-        "url": "https://www.tikr.com/blog/its-crazy-important-that-nvidia-works-says-palantirs-alex-karp-nvidias-open-models-are-a-big-reason-why?ref=yahoofinance&tlnk=yf-261212-2j4h7pr7&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/12 21:20",
+        "publishedAt": "12/14 04:00",
         "score": 6
       },
       {
-        "title": "오늘, 12월 11일 주식 시장: Tesla 합병 협상이 종료되고 출시 야망이 가속화됨에 따라 SpaceX 주가는 4% 상승",
-        "description": "발사 작업의 진전으로 회사의 장기적인 성장 전망에 대한 투자자들의 낙관론이 강화되면서 SpaceX 주가는 금요일 상승했습니다.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
+        "title": "Jefferies는 SpaceX의 목표 금액을 210달러로 평가했습니다. SpaceX의 매도는 지나쳤습니까?",
+        "description": "주요 시사점Jefferies는 SpaceX를 12월 11일 종가보다 45% 높은 목표 금액인 210달러로 매수 평가했습니다.",
+        "url": "https://www.tikr.com/blog/jefferies-rates-spacex-a-buy-with-a-210-target-is-spacexs-selloff-overdone?ref=yahoofinance&tlnk=yf-261213-gw97qwj9&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/12 07:03",
+        "publishedAt": "12/14 01:05",
         "score": 6
       }
     ]
