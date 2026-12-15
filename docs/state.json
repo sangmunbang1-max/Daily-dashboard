@@ -1,5 +1,5 @@
 {
-  "updated_kst": "2026-12-15 12:56 KST",
+  "updated_kst": "2026-12-16 00:56 KST",
   "macro": {
     "us10y": 4.88,
     "us10y_1d_bp": -4.999999999999982,
@@ -8,13 +8,13 @@
     "curve_2s10s": 0.13999999999999968,
     "curve_2s10s_1d_bp": -0.9999999999999787,
     "curve_2s10s_5d_bp": -8.000000000000007,
-    "dxy": 105.9729995727539,
-    "dxy_1d": 0.4388185263475064,
-    "dxy_5d": 1.2738916197254202,
-    "dxy_ma20": 104.47464981079102,
-    "gold": 3714.10009765625,
-    "gold_1d": -0.7906577423855587,
-    "gold_5d": -1.8679969948152353,
+    "dxy": 105.93599700927734,
+    "dxy_1d": 0.015104645589691934,
+    "dxy_5d": 1.1418743268100773,
+    "dxy_ma20": 104.59129943847657,
+    "gold": 3714.5,
+    "gold_1d": 0.6748672399365718,
+    "gold_5d": -2.175346857651572,
     "hy_oas": 3.8,
     "hy_oas_1d_bp": 4.0000000000000036,
     "hy_oas_5d_bp": 25.0
@@ -23,50 +23,50 @@
     "meeting_date": "2026-12-16",
     "current_range": "400-425",
     "probabilities": {
-      "400-425": 18.0,
-      "425-450": 82.0
+      "400-425": 14.0,
+      "425-450": 86.0
     },
     "ease_prob": 0.0,
-    "hold_prob": 18.0,
-    "hike_prob": 82.0,
+    "hold_prob": 14.0,
+    "hike_prob": 86.0,
     "zq_ticker": "ZQ=F",
-    "zq_price": 95.655,
-    "implied_rate": 4.345,
+    "zq_price": 95.645,
+    "implied_rate": 4.355,
     "dff": 4.14,
-    "as_of": "2026-12-15 12:56 KST",
+    "as_of": "2026-12-16 00:56 KST",
     "source": "ZQ Futures + FRED DFF"
   },
   "us_results": {
     "SPY": {
       "asset": "SPY",
-      "total_score": 43,
+      "total_score": 33,
       "signal": "매도",
-      "original_signal": "보유",
+      "original_signal": "매도",
       "module_scores": {
         "trend": 0,
-        "vix": 15,
+        "vix": 5,
         "tactical": 5,
         "breadth": 15,
         "rates": 8
       },
       "module_meta": {
         "trend": {
-          "close": 697.4299926757812,
-          "ma50": 747.474794921875,
-          "ma200": 733.3246347045898,
-          "ret20": -7.548020574779213,
+          "close": 694.25,
+          "ma50": 745.8631945800781,
+          "ma200": 733.390581665039,
+          "ret20": -6.176094527077969,
           "max_score": 35
         },
         "vix": {
-          "vix": 24.610000610351562,
-          "vix_5d_chg": 5.80395687096098,
-          "vix_ratio20": 1.013028207588985,
-          "off_10d_high": -6.176130233156107,
+          "vix": 25.190000534057617,
+          "vix_5d_chg": 15.391665699012691,
+          "vix_ratio20": 1.037479432175083,
+          "off_10d_high": -3.9649219455916263,
           "max_score": 25
         },
         "tactical": {
-          "dist20": -3.462681847406579,
-          "ret10": -4.842273517152207,
+          "dist20": -3.59794526333147,
+          "ret10": -6.06183458939703,
           "above_5dma": 0,
           "two_of_three_up": 0,
           "max_score": 15
@@ -74,9 +74,9 @@
         "breadth": {
           "bucket": "strong",
           "approx_pct": 65.0,
-          "ratio": 0.3014352665289949,
-          "ratio_ma20": 0.29859249777163865,
-          "ret20": 2.818645674757958,
+          "ratio": 0.30107310662219794,
+          "ratio_ma20": 0.2988525867087983,
+          "ret20": 1.7581219445903518,
           "max_score": 15
         },
         "rates": {
@@ -91,44 +91,44 @@
     },
     "QQQ": {
       "asset": "QQQ",
-      "total_score": 42,
+      "total_score": 34,
       "signal": "매도",
-      "original_signal": "보유",
+      "original_signal": "매도",
       "module_scores": {
         "trend": 0,
-        "vix": 15,
-        "tactical": 5,
+        "vix": 5,
+        "tactical": 7,
         "breadth": 10,
         "rates": 12
       },
       "module_meta": {
         "trend": {
-          "close": 631.7999877929688,
-          "ma50": 686.3411987304687,
-          "ma200": 685.402437133789,
-          "ret20": -7.073206815713496,
+          "close": 632.0999755859375,
+          "ma50": 683.8591979980469,
+          "ma200": 685.5328070068359,
+          "ret20": -4.4805477014072554,
           "max_score": 30
         },
         "vix": {
-          "vix": 24.610000610351562,
-          "vix_5d_chg": 5.80395687096098,
-          "vix_ratio20": 1.013028207588985,
-          "off_10d_high": -6.176130233156107,
+          "vix": 25.190000534057617,
+          "vix_5d_chg": 15.391665699012691,
+          "vix_ratio20": 1.037479432175083,
+          "off_10d_high": -3.9649219455916263,
           "max_score": 25
         },
         "tactical": {
-          "dist20": -2.6449071045357098,
-          "ret10": -4.003652000856894,
+          "dist20": -2.3756674580247883,
+          "ret10": -5.658129524504973,
           "above_5dma": 0,
-          "two_of_three_up": 0,
+          "two_of_three_up": 1,
           "max_score": 15
         },
         "breadth": {
           "bucket": "strong",
           "approx_pct": 65.0,
-          "ratio": 0.22355176989880896,
-          "ratio_ma20": 0.2196534105489123,
-          "ret20": 2.0443692690793602,
+          "ratio": 0.22318462647854076,
+          "ratio_ma20": 0.21985183691159196,
+          "ret20": 1.8103265533980784,
           "max_score": 10
         },
         "rates": {
@@ -145,13 +145,13 @@
   "kr_results": {
     "KOSPI": {
       "asset": "KOSPI",
-      "total_score": 50,
+      "total_score": 66,
       "signal": "보유",
       "original_signal": "보유",
       "module_scores": {
-        "trend": 0,
+        "trend": 8,
         "vkospi": 8,
-        "tactical": 6,
+        "tactical": 14,
         "leadership": 3,
         "turnover": 10,
         "flow": 0,
@@ -160,10 +160,10 @@
       },
       "module_meta": {
         "trend": {
-          "close": 4942.0,
-          "ma50": 5459.046591796875,
-          "ma200": 6505.294772949219,
-          "ret20": -0.5329593874352612,
+          "close": 5131.240234375,
+          "ma50": 5500.281396484375,
+          "ma200": 6509.815222167968,
+          "ret20": 0.6026906063131054,
           "max_score": 40
         },
         "vkospi": {
@@ -174,18 +174,18 @@
           "max_score": 27
         },
         "tactical": {
-          "dist20": -3.1270719713740847,
-          "ret10": -6.482635764061495,
+          "dist20": 0.5563117637602311,
+          "ret10": -1.7224049177795187,
           "above_5dma": 0,
-          "two_of_three_up": 0,
+          "two_of_three_up": 1,
           "max_score": 17
         },
         "leadership": {
           "bucket": "neutral",
           "approx_pct": 50.0,
-          "rel": 0.14645285704800687,
-          "rel_ma20": 0.13761024671410482,
-          "rel_ret20": 11.93552765256667,
+          "rel": 0.14307846629199583,
+          "rel_ma20": 0.13682944362068508,
+          "rel_ret20": 9.632943822800154,
           "max_score": 6
         },
         "turnover": {
@@ -195,20 +195,20 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": -18675.6,
-          "foreign_5d_bil": -69540.2,
-          "foreign_20d_bil": -59973.8,
-          "foreign_5d_ratio": -4.09,
+          "foreign_1d_bil": -28081.6,
+          "foreign_5d_bil": -78946.2,
+          "foreign_20d_bil": -69379.8,
+          "foreign_5d_ratio": -4.64,
           "max_score": 20
         },
         "fx": {
-          "usdkrw": 1336.239990234375,
-          "usdkrw_ret20": 0.042671189014531485,
+          "usdkrw": 1339.72998046875,
+          "usdkrw_ret20": 0.30396253489710645,
           "max_score": 20
         },
         "oil": {
-          "wti": 77.44000244140625,
-          "wti_ret20": -12.556453730512128,
+          "wti": 76.18000030517578,
+          "wti_ret20": -11.129258959020216,
           "max_score": 10
         }
       },
@@ -219,13 +219,13 @@
     },
     "KOSDAQ": {
       "asset": "KOSDAQ",
-      "total_score": 71,
+      "total_score": 76,
       "signal": "매수",
       "original_signal": "매수",
       "module_scores": {
         "trend": 8,
         "vkospi": 8,
-        "tactical": 12,
+        "tactical": 17,
         "leadership": 12,
         "turnover": 8,
         "flow": 0,
@@ -234,10 +234,10 @@
       },
       "module_meta": {
         "trend": {
-          "close": 723.77001953125,
-          "ma50": 732.6922033691407,
-          "ma200": 915.8309014892578,
-          "ret20": 11.338956750067108,
+          "close": 734.1699829101562,
+          "ma50": 736.0826025390625,
+          "ma200": 917.9720013427734,
+          "ret20": 10.293691276644722,
           "max_score": 36
         },
         "vkospi": {
@@ -248,18 +248,18 @@
           "max_score": 27
         },
         "tactical": {
-          "dist20": 3.108558912209891,
-          "ret10": -1.0864745380990137,
-          "above_5dma": 0,
-          "two_of_three_up": 0,
+          "dist20": 5.142178053186619,
+          "ret10": -0.32312876549547287,
+          "above_5dma": 1,
+          "two_of_three_up": 1,
           "max_score": 17
         },
         "leadership": {
           "bucket": "strong",
           "approx_pct": 65.0,
-          "rel": 0.14645285704800687,
-          "rel_ma20": 0.13761024671410482,
-          "rel_ret20": 11.93552765256667,
+          "rel": 0.14307846629199583,
+          "rel_ma20": 0.13682944362068508,
+          "rel_ret20": 9.632943822800154,
           "max_score": 12
         },
         "turnover": {
@@ -269,20 +269,20 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": -1708.3,
-          "foreign_5d_bil": -3131.8,
-          "foreign_20d_bil": -668.7,
-          "foreign_5d_ratio": -0.44,
+          "foreign_1d_bil": -1340.1,
+          "foreign_5d_bil": -2763.6,
+          "foreign_20d_bil": -300.5,
+          "foreign_5d_ratio": -0.39,
           "max_score": 18
         },
         "fx": {
-          "usdkrw": 1336.239990234375,
-          "usdkrw_ret20": 0.042671189014531485,
+          "usdkrw": 1339.72998046875,
+          "usdkrw_ret20": 0.30396253489710645,
           "max_score": 20
         },
         "oil": {
-          "wti": 77.44000244140625,
-          "wti_ret20": -12.556453730512128,
+          "wti": 76.18000030517578,
+          "wti_ret20": -11.129258959020216,
           "max_score": 10
         }
       },
