@@ -1,276 +1,285 @@
 {
-  "generated_at_kst": "2026-12-18 10:37 KST",
-  "period": "12/17 07:00 ~ 12/18 07:00 KST",
+  "generated_at_kst": "2026-12-19 10:29 KST",
+  "period": "12/18 07:00 ~ 12/19 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "Nasdaq이 3% 상승하면서 Nvidia, AMD 및 Dell이 광범위한 시장 랠리를 주도합니다.",
-        "description": "나스닥은 칩 주식 시장 급등으로 Dow 및 S&P 500을 능가했습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html?.tsrc=rss",
+        "title": "오늘의 주식 시장: 오프닝 벨에서 다우, S&P 500, 나스닥에 초점을 맞췄습니다.",
+        "description": "마이크론은 역사상 가장 큰 분기를 기록했지만 주가는 여전히 하락했다. 매도 뒤에는 저녁 이후 칩 제조업체를 강타한 패턴이 있습니다.",
+        "url": "https://247wallst.com/investing/2026/12/18/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-11/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 01:30",
+        "publishedAt": "12/19 00:08",
+        "score": 14
+      },
+      {
+        "title": "오늘의 주식 시장: 다우, S&P 500, 나스닥은 사흘간 상승세를 이어가며 12월 손실을 완화했습니다.",
+        "description": "투자자들이 약간의 이익을 얻었을 가능성이 높기 때문에 주식은 격렬한 랠리 이후 금요일에 하락세를 보였습니다.",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/18 18:15",
+        "score": 14
+      },
+      {
+        "title": "S&P 500과 Nasdaq-100에 합류하는 새로운 주식에서 기대할 수 있는 것",
+        "description": "나스닥 100과 S&P 500은 금요일에 분기별 재조정을 실시할 예정입니다. 신입사원의 전망은 이렇습니다.",
+        "url": "https://finance.yahoo.com/m/3a79c399-b6ea-3dfa-97e5-aab0bafe9ede/what-to-expect-from-the-new.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/19 06:56",
+        "score": 11
+      },
+      {
+        "title": "오늘의 S&P 500: 주식 시장 개장 시 투자자들이 알아야 할 사항",
+        "description": "마이크론은 월스트리트의 수치를 앞질렀지만 S&P 500은 여전히 ​​주춤했습니다. 한 칩 제조업체의 마진 문제는 지수의 가장 큰 이름을 뒤흔드는 반면 다른 칩 제조업체는 그렇지 않습니다.",
+        "url": "https://247wallst.com/investing/2026/12/18/sp-500-today-what-investors-need-to-know-at-the-stock-markets-open/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/19 00:09",
         "score": 10
       },
       {
-        "title": "CarMax는 실적 하락 후 14% 급등했습니다. 해당 주식은 SPDR S&P Retail ETF의 약 1%를 구성합니다.",
-        "description": "두 자릿수 수익 팝은 소매 펀드를 보유하고 있는 누구에게나 횡재처럼 들립니다. 펀드의 설계에 따라 해당 랠리가 실제로 도달할 정도가 결정됩니다.",
-        "url": "https://247wallst.com/investing/etf/2026/12/17/carmax-surged-14-after-an-earnings-beat-the-stock-makes-up-about-1-of-the-spdr-sp-retail-etf/?.tsrc=rss",
+        "title": "오늘의 주식 시장: 다우지수는 600으로 상승하고 나스닥은 랠리를 확장합니다. 블랙베리, 카니발 서지",
+        "description": "다우존스 지수는 주요 인플레이션 조사 발표 후 금요일 상승했습니다. 마이크론 주식은 개장 직후 수익이 급락했습니다.",
+        "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 06:43",
-        "score": 6
-      },
-      {
-        "title": "2026년에도 SPY ETF가 유지되는 데 도움이 된 S&P 500 주식 6개",
-        "description": "AI 관련 시장 혼란에도 불구하고 MRNA, OKTA, PANW, SNDK, MU 및 DELL은 2026년에 100% 이상 급등하여 S&P 500이 유지되는 데 도움이 되었습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/6-p-500-stocks-helped-130000823.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 22:00",
-        "score": 6
-      },
-      {
-        "title": "Coinbase, 11개의 iShares ETF에 토큰을 묶어 S&P 500, 금 및 비트코인 ​​ETF 노출을 기본으로 설정",
-        "description": "적격 구매자는 언제든지 Base의 분산형 앱에서 토큰을 거래할 수 있으며 코인베이스는 신탁 보유 ETF 주식으로 각 토큰을 지원한다고 말합니다.",
-        "url": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 19:11",
-        "score": 6
-      },
-      {
-        "title": "S&P 500은 1941년 이후 한 번도 볼 수 없었던 하락세에 가까워졌습니다.",
-        "description": "오늘의 주요 이야기는 Google의 1조 2천억 달러 부외 청구서입니다.",
-        "url": "https://www.trefis.com/stock/spy/articles/635644/sell-stocks-before-january-a-slide-not-seen-since-1941/2026-12-17?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/18 04:29",
-        "score": 5
+        "publishedAt": "12/19 06:49",
+        "score": 9
       }
     ],
     "kr_market": [
       {
-        "title": "시장 잡담: 알리바바, 바이트댄스, 텐센트, 삼성, SK하이닉스로부터 메모리 칩 주문 축소 모색",
-        "description": "Alibaba(BABA), ByteDance 및 Tencent Holdings는 각각 그들이 약속한 규모를 줄이려고 노력하고 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-alibaba-bytedance-tencent-143250907.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 23:32",
+        "title": "마이크론 70조 벌고도 주가 '뚝'…삼성전자도 발목 잡혔다",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026121894751",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 17:29",
         "score": 5
       },
       {
-        "title": "미국이 삼성 지분 15%를 요구해 한국 대통령의 분노를 샀다고 한다. 두 정부 모두 이를 부인하고 있다.",
-        "description": "하워드 루트닉 상무장관이 삼성 지분 인수 요청으로 대통령이 탈선할 뻔했다는 주장에 대해 파이낸셜타임스의 철회를 요구했다.",
-        "url": "https://www.ibtimes.com/lutnick-exige-retratacao-financial-times-samsung-3810994?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 23:29",
-        "score": 1
+        "title": "[마감시황] 힘빠진 반도체에 코스피 약보합...조선·건설·바이오 강세 마감",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612189220i",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 16:32",
+        "score": 5
+      },
+      {
+        "title": "미 증시 반등에도 힘 못받은 코스피…마이크론 '셀 온'에 상승 탄력 꺾였다",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612189199i",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 16:03",
+        "score": 5
+      },
+      {
+        "title": "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026121891926",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 15:51",
+        "score": 5
+      },
+      {
+        "title": "美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기 [오후시황]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612188899i",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 14:44",
+        "score": 5
       }
     ],
     "macro": [
       {
-        "title": "전 시스코 CEO인 존 챔버스(John Chambers)는 2027년 경기 침체 가능성을 최대 40%로 보고 있습니다.",
-        "description": "유명한 AI 낙관론자는 방금 처음으로 경기 침체에 대한 예측을 한 후 자신이 옳다면 비싸 보이는 세 가지 선호 주식을 지명했습니다. 선택할 수 있습니까?",
-        "url": "https://247wallst.com/investing/2026/12/17/ex-cisco-ceo-john-chambers-sees-up-to-40-odds-of-a-2027-recession/?.tsrc=rss",
+        "title": "5번의 불황 뒤따름: 글로벌 상승 후 S&P 500",
+        "description": "오늘의 큰 이야기: 의회는 방금 중국 자동차를 금지하기로 투표했습니다. Tesla는 중국의 대답에 210억 달러를 투자하고 있습니다.",
+        "url": "https://www.trefis.com/stock/spy/articles/635659/all-four-big-central-banks-raised-rates-within-six-months-a-recession-followed-all-5-times/2026-12-18?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 06:32",
+        "publishedAt": "12/18 22:38",
         "score": 5
       },
       {
-        "title": "SPY의 Flat 2026은 경고가 아닙니다. 불황 위험은",
-        "description": "오늘의 주요 이야기는 Google의 1조 2천억 달러 부외 청구서입니다.",
-        "url": "https://www.trefis.com/stock/spy/articles/635593/your-s-p-500-fund-is-up-2-in-2026-stocks-rose-after-9-of-11-flat-years/2026-12-17?.tsrc=rss",
+        "title": "이란 경제는 전쟁과 봉쇄로 석유 수출이 중단되면서 상반기 10.8% 위축됐다.",
+        "description": "전쟁과 미국 해군 봉쇄로 인해 석유 생산이 중단되면서 이란 경제는 9월 22일까지 이란 상반기에 전년 동기 대비 10.8% 감소했습니다.",
+        "url": "http://www.intellinews.com/irans-economy-shrinks-10-8-in-first-half-as-war-and-blockade-cut-oil-exports/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/17 22:45",
-        "score": 5
-      },
-      {
-        "title": "유럽중앙은행(ECB)은 이란 전쟁으로 인한 인플레이션 억제를 위해 금리를 4분의 1포인트 인상했다.",
-        "description": "독일 프랑크푸르트(AP) - 유럽중앙은행(ECB)이 목요일 기준금리를 0.4%포인트 인상했다.",
-        "url": "https://finance.yahoo.com/economy/policy/articles/european-central-bank-raises-key-131719958.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 22:17",
-        "score": 3
-      },
-      {
-        "title": "글로벌 경제 및 외환 전망에는 미국 GDP, 인플레이션, 연준 정책 및 달러, 유로, 엔, 위안 및 기타 주요 통화에 대한 예측이 포함됩니다.",
-        "description": "오스틴에 본사를 둔 독립 조사 회사의 보고서는 미국 경제 및 연방준비제도(Fed) 분석과 10대 주요 및 신흥 경제에 대한 예측을 결합합니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/global-economic-foreign-exchange-outlook-164400416.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/18 01:44",
-        "score": 1
-      },
-      {
-        "title": "과다한 경제 데이터 속에서 사전 시장 상승",
-        "description": "실업수당 청구 건수는 사상 최저 수준이지만 수입 가격과 주택 착공은 계속해서 어려움을 겪고 있습니다.",
-        "url": "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 23:40",
+        "publishedAt": "12/19 06:21",
         "score": 1
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "title": "미국 주식 지수는 거대 기술 기업의 산타 랠리가 더 높은 국채 수익률, 달러의 21개월 최고치를 무시하면서 이번 주 상승했습니다.",
+        "description": "대규모 기술 발표로 인해 투자 심리가 높아지면서 이번 주 미국 주가 지수가 상승했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/19 06:16",
+        "score": 8
+      }
+    ],
     "commodities": [
       {
-        "title": "미국 글로벌 투자자(Global Investors)의 프랭크 홈즈(Frank Holmes)는 유가 완화로 인해 2027년 여행 산업 기회가 있을 것으로 보고 있습니다.",
-        "description": "US Global Investors의 CEO인 Frank Holmes는 Proactive의 Steve Darling과 함께 2027년 여행 산업 전망에 대해 논의하고 잠재력을 강조했습니다.",
-        "url": "https://finance.yahoo.com/video/2026-12-17-us-global-183546369.html?.tsrc=rss",
+        "title": "TSX 클로저: 에너지, 통신, 기술주 상승으로 지수가 249포인트 상승",
+        "description": "S&P/TSX 종합지수는 에너지, 통신, INF 부문의 강세를 바탕으로 금요일 상승폭을 확대했습니다.",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-jumps-249-211821698.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 03:55",
-        "score": 5
-      },
-      {
-        "title": "오늘의 금 가격: 금의 최신 움직임에 대해 투자자들이 알아야 할 사항",
-        "description": "금은 달러 가치가 하락하면서 2주 최저치를 기록했지만, 국채 수익률 하락은 평소처럼 금을 끌어올리지 못했습니다. 뭔가 다른 게 스티리야",
-        "url": "https://247wallst.com/investing/2026/12/17/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-3/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 23:25",
-        "score": 5
-      },
-      {
-        "title": "오늘, 2026년 12월 17일 목요일 금 가격: 다양한 경제적 압박으로 인해 금 가격이 하락합니다.",
-        "description": "2월 금 선물은 2026년 12월 17일 목요일에 트로이 온스당 $3,675.70에 개장했는데, 이는 수요일 개장보다 1.3% 하락한 가격입니다. 금 가격이 귀에 들렸다",
-        "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-december-17-2026-gold-prices-move-lower-on-a-host-of-economic-pressures-123256062.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 21:32",
-        "score": 5
-      },
-      {
-        "title": "업종 업데이트: 오후 늦게 에너지주 상승세",
-        "description": "에너지주는 목요일 오후 늦게 상승했으며 NYSE 에너지 부문 지수는 2.7% 상승했습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-205941576.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/18 05:59",
+        "publishedAt": "12/19 06:18",
         "score": 3
       },
       {
-        "title": "부문 업데이트: 목요일 오후 에너지주 상승",
-        "description": "뉴욕주 에너지 부문 지수가 2.5% 상승하고 뉴욕주 에너지 주가가 목요일 오후 상승했습니다.",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-thursday-185434451.html?.tsrc=rss",
+        "title": "업종 업데이트: 늦은 오후 에너지주 상승",
+        "description": "에너지 주식은 금요일 오후 늦게 NYSE 에너지 부문 지수가 2% 상승하고 통계가 상승하면서 상승했습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-210154951.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 03:54",
+        "publishedAt": "12/19 06:01",
         "score": 3
+      },
+      {
+        "title": "업종 업데이트: 금요일 오후 에너지주 상승",
+        "description": "금요일 오후 에너지 주식은 NYSE 에너지 부문 지수가 2% 상승하고 State Str이 상승하면서 상승했습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-friday-185235342.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/19 03:52",
+        "score": 3
+      },
+      {
+        "title": "부문 업데이트: 금요일 에너지 주식 시판 전 상승",
+        "description": "에너지 주식은 금요일 State Street Energy Select Sector SPDR ETF(XLE)로 인해 시판 전 상승세를 보였습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-premarket-142603592.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/18 23:26",
+        "score": 3
+      },
+      {
+        "title": "전기 만드는 기술 넘어 파는 기술로…日 재생에너지 산업의 새 경쟁력",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612189412i",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 17:27",
+        "score": 1
       }
     ],
     "fx": [
       {
-        "title": "글로벌 경제 및 외환 전망에는 미국 GDP, 인플레이션, 연준 정책 및 달러, 유로, 엔, 위안 및 기타 주요 통화에 대한 예측이 포함됩니다.",
-        "description": "오스틴에 본사를 둔 독립 조사 회사의 보고서는 미국 경제 및 연방준비제도(Fed) 분석과 10대 주요 및 신흥 경제에 대한 예측을 결합합니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/global-economic-foreign-exchange-outlook-164400416.html?.tsrc=rss",
+        "title": "2027년 미국 달러 지수는 어디로 향하고 있나요?",
+        "description": "미국 달러 지수는 2026년 강세 추세로 거래되어 일년 내내 저점과 고점이 높아졌습니다. 이 지수는 1월에 2026년 최저치를 기록했습니다.",
+        "url": "https://www.barchart.com/story/news/9350351/where-is-the-u-s-dollar-index-heading-in-2027?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 01:44",
-        "score": 10
+        "publishedAt": "12/19 00:00",
+        "score": 6
       },
       {
-        "title": "연준은 금리 인상을 유지할 준비가 되어 있습니다. 지금 유로를 매도하세요.",
-        "description": "3월 유로화 선물은 가격 약세에 따른 매도 기회를 제공합니다.",
-        "url": "https://www.barchart.com/story/news/9331985/the-fed-is-ready-to-keep-hiking-rates-sell-the-euro-now?.tsrc=rss",
+        "title": "Citi는 어려운 2027년 전망 속에서 이러한 유럽 소매 주식을 지원합니다.",
+        "description": "Investing.com -- 씨티는 2027년이 어려울 것으로 예상되는 상황을 앞두고 유럽 소매 부문에서 최고 종목을 선정했습니다. 은행은 전망",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/citi-backs-european-retail-stocks-144412199.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 00:33",
+        "publishedAt": "12/18 23:44",
         "score": 3
       },
       {
-        "title": "유럽중앙은행(ECB)은 이란 전쟁으로 인한 인플레이션 억제를 위해 금리를 4분의 1포인트 인상했다.",
-        "description": "독일 프랑크푸르트(AP) - 유럽중앙은행(ECB)이 목요일 기준금리를 0.4%포인트 인상했다.",
-        "url": "https://finance.yahoo.com/economy/policy/articles/european-central-bank-raises-key-131719958.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/17 22:17",
+        "title": "정부, 대미투자 1호에 76억달러 추가 송금",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026121895491",
+        "source": "hankyung.com",
+        "publishedAt": "12/18 17:39",
         "score": 3
       },
       {
-        "title": "달러 가치 상승이 중단됨에 따라 캐나다 달러는 2주 만에 최고의 날을 맞이했습니다.",
-        "description": "Investing.com -- 미국 달러의 숨가쁜 랠리가 멈춘 가운데 목요일 루니는 2주 만에 최고의 날을 맞이했습니다. 시장가",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/canadian-dollar-set-best-day-201918509.html?.tsrc=rss",
+        "title": "미국 주식 지수는 거대 기술 기업의 산타 랠리가 더 높은 국채 수익률, 달러의 21개월 최고치를 무시하면서 이번 주 상승했습니다.",
+        "description": "대규모 기술 발표로 인해 투자 심리가 높아지면서 이번 주 미국 주가 지수가 상승했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 05:19",
+        "publishedAt": "12/19 06:16",
         "score": 1
       },
       {
-        "title": "USDGO, 연중무휴 상환을 위한 준비금에 WisdomTree 기금 추가",
-        "description": "USDGO는 Anchorage Digital을 통해 WisdomTree의 WTGXX 펀드를 준비금에 추가하여 연중무휴 거의 즉각적인 환매를 지원했습니다.",
-        "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/usdgo-adds-wisdomtree-fund-to-reserves-for-247-redemptions?.tsrc=rss",
+        "title": "바이낸스, 연중무휴 전통 자산 계약에 USDC 허용",
+        "description": "금, 은, SanDisk 및 칩 주식 ETF에 대한 Binance의 첫 USDC 정산 계약이 12월 21일에 시작됩니다.",
+        "url": "https://www.thestreet.com/crypto/markets/binance-to-accept-usdc-for-its-24-7-traditional-asset-contracts?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 01:38",
+        "publishedAt": "12/19 06:06",
         "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "Lutnick은 수출 통제 보고서를 '엉터리, 가짜 뉴스'라고 부릅니다.",
-        "description": "하워드 루트닉 미 상무장관은 엘리자베스 상원의원과의 대화에서 자신이 수출통제를 차단했다는 보도는 \"거짓이고 잘못된 것\"이라고 말했습니다.",
-        "url": "https://finance.yahoo.com/video/lutnick-calls-export-controls-report-145418165.html?.tsrc=rss",
+        "title": "이란 경제는 전쟁과 봉쇄로 석유 수출이 중단되면서 상반기 10.8% 위축됐다.",
+        "description": "전쟁과 미국 해군 봉쇄로 인해 석유 생산이 중단되면서 이란 경제는 9월 22일까지 이란 상반기에 전년 동기 대비 10.8% 감소했습니다.",
+        "url": "http://www.intellinews.com/irans-economy-shrinks-10-8-in-first-half-as-war-and-blockade-cut-oil-exports/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/17 23:54",
-        "score": 3
-      },
-      {
-        "title": "트레이더들이 채권을 버리고 주식으로 몰려들면서 캐나다 수익률이 급등했습니다.",
-        "description": "Investing.com -- 트레이더들이 채권을 버리고 주식으로 몰려들면서 미국의 움직임을 반영하면서 목요일 캐나다 수익률이 급등했습니다. 캐나다의 벤치마크 주식",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/18 05:33",
+        "publishedAt": "12/19 06:21",
         "score": 1
       },
       {
-        "title": "중국 무역 우려 완화로 칩 랠리가 확대되면서 어플라이드 머티어리얼즈 주가 6% 급등, 램리서치 7% 급등",
-        "description": "주요 시사점어플라이드 머티어리얼즈 주가는 오늘 6% 상승해 두 번째 연속 상승세를 기록했습니다. 칩 무역을 둘러싼 미-중 긴장이 고조되고 있다는 징후로 칩 주가가 상승했기 때문입니다.",
-        "url": "https://www.tikr.com/blog/applied-materials-soars-6-lam-research-up-7-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-chv5r4pj&.tsrc=rss",
+        "title": "캐나다 수익률 상승, 거래자들이 채권에서 주식으로 이동함에 따라 주간 상승세 예상",
+        "description": "Investing.com -- 거래자들이 계속해서 채권보다 주식을 선호함에 따라 캐나다 채권수익률은 금요일 상승했습니다. 이러한 움직임은 artif의 부활에 의해 주도되었습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-rise-set-weekly-210240654.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 04:16",
+        "publishedAt": "12/19 06:02",
         "score": 1
       },
       {
-        "title": "AI 서밋 이후 Citi가 선호하는 소프트웨어 선정",
-        "description": "Investing.com -- Citi 애널리스트들은 뉴욕 AI Summit에서 대화를 나눈 후 가장 선호하는 소프트웨어와 기업 AI 주식을 확인했습니다.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/citi-names-preferred-software-picks-181530414.html?.tsrc=rss",
+        "title": "Anthropic 대 Palantir: 어느 AI 소프트웨어 주식이 더 나은 구매인가?",
+        "description": "Anthropic의 IPO는 낙관적인 분석가들의 물결을 불러일으켰고 Palantir의 미국 상업 비즈니스 성장은 가속화되고 있습니다.",
+        "url": "https://www.fool.com/investing/2026/12/18/anthropic-vs-palantir-which-ai-software-stock-is-the-better-buy/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 03:15",
+        "publishedAt": "12/19 03:56",
         "score": 1
       },
       {
-        "title": "미국 주식이 정오 이후 상승함에 따라 상장지수펀드가 상승함",
-        "description": "광범위한 시장 지표 광범위한 시장 상장지수펀드 IWM 및 IVV가 상승했습니다. 적극적으로 거래됨 I",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html?.tsrc=rss",
+        "title": "Ted Mortonson에 따르면 Nvidia는 \"이제 더 넓은 반무역에서 제거되었습니다.\" 문제는 Broadcom과 AMD를 침몰시키지 않을 것입니다",
+        "description": "주요 내용Baird의 Ted Mortonson은 Nvidia의 모델이 변경되었으며 현재 주식은 조사에 따라 나머지 칩 그룹과 별도로 거래되고 있다고 말했습니다.",
+        "url": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 03:14",
+        "publishedAt": "12/19 03:25",
+        "score": 1
+      },
+      {
+        "title": "당신이 놓쳤을 수도 있는 주식을 포함해 세 가지 주식이 매수 구역에서 거래됩니다",
+        "description": "유가 하락으로 항공주가 상승하고 있으며 Copa Holdings가 매수 범위에 있습니다.",
+        "url": "https://finance.yahoo.com/m/f3c613b4-5890-37e0-a773-256f8f5d12ec/three-stocks-trade-in-buy.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/19 03:09",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "IonQ vs. SoundHound AI: 2027년에는 양자 컴퓨팅 또는 인공 지능 주식이 더 나은 매수입니까?",
-        "description": "IonQ의 매출은 작년에 세 자릿수 증가한 반면 SoundHound의 순 손실은 줄어들면서 입증되지 않은 기술에 대한 두 가지 매우 다른 베팅을 남겼습니다.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/?.tsrc=rss",
+        "title": "오늘, 12월 17일 주식 시장: CEO Elon Musk가 AI 칩 보고서를 거부하면서 SpaceX 상승",
+        "description": "2026년 12월 17일 오늘, 머스크가 브로드컴의 사내 AI 칩을 거부하고 더 광범위한 AI 랠리가 주가를 끌어올렸습니다.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 05:38",
-        "score": 9
+        "publishedAt": "12/18 07:30",
+        "score": 13
       },
       {
-        "title": "시장 잡담: 알리바바, 바이트댄스, 텐센트, 삼성, SK하이닉스로부터 메모리 칩 주문 축소 모색",
-        "description": "Alibaba(BABA), ByteDance 및 Tencent Holdings는 각각 그들이 약속한 규모를 줄이려고 노력하고 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-alibaba-bytedance-tencent-143250907.html?.tsrc=rss",
+        "title": "SpaceX는 이번 주말에 최초의 Starship 이중 로켓 포획에 나섰습니다.",
+        "description": "SpaceX는 우주 산업에서 또 다른 전례 없는 업적을 향해 나아가고 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/17 23:32",
-        "score": 9
+        "publishedAt": "12/19 02:05",
+        "score": 12
       },
       {
-        "title": "Cathie Wood는 Nvidia 주식 140만 달러 매도; Meta, Palantir 및 Amazon을 다듬습니다.",
-        "description": "수요일 Cathie Wood의 ARK Invest는 Nvidia(NVDA), Meta Platforms(META), Palantir Technologies(PLTR) 및 Amazon.com(AMZN)의 주식을 매각했습니다. 라",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-1-4m-190000698.html?.tsrc=rss",
+        "title": "SpaceX의 사장은 SpaceX가 루이지애나에 10개의 우주선 발사대를 계획하고 있다고 말했습니다. 10개의 패드로 스타십의 비행 속도를 막을 수 있다",
+        "description": "주요 시사점SpaceX 사장 Gwynne Shotwell은 루이시주 Vermilion Parish에서 10개의 스타쉽 발사대와 최소 3,000개의 영구 일자리 계획을 세웠습니다.",
+        "url": "https://www.tikr.com/blog/spacex-plans-ten-starship-launch-pads-in-louisiana-says-spacexs-president-ten-pads-could-unclog-starships-flight-rate?ref=yahoofinance&tlnk=yf-261218-fcr24vv7&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 04:00",
-        "score": 6
+        "publishedAt": "12/19 02:26",
+        "score": 11
       },
       {
-        "title": "Nasdaq이 3% 상승하면서 Nvidia, AMD 및 Dell이 광범위한 시장 랠리를 주도합니다.",
-        "description": "나스닥은 칩 주식 시장 급등으로 Dow 및 S&P 500을 능가했습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html?.tsrc=rss",
+        "title": "Cathie Wood의 주력 펀드는 Tesla를 제외한 그 어떤 것보다 SpaceX를 더 많이 보유하고 있습니다. 스타쉽 더블캐치 앞두고 이번주 주가 9% 상승",
+        "description": "Starship은 SpaceX가 한 번도 성공하지 못한 일을 시도하려고 하고 있으며, 한 유명 펀드 매니저는 이미 그 결과에 엄청난 투자를 했습니다. 놓친",
+        "url": "https://247wallst.com/investing/2026/12/18/cathie-woods-flagship-fund-holds-more-spacex-than-anything-but-tesla-the-stock-is-up-9-this-week-ahead-of-starships-double-catch-attempt/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 01:30",
-        "score": 6
+        "publishedAt": "12/18 23:47",
+        "score": 11
       },
       {
-        "title": "SpaceX는 캘리포니아 기지 한 곳에서 6일 만에 3번의 국가 안보 임무를 수행했습니다. 다른 누구도 가까이 있지 않습니다.",
-        "description": "주요 내용SpaceX는 12월 11일부터 12월 11일까지 캘리포니아 반덴버그 우주군 기지에서 세 차례의 국가 안보 임무를 수행했습니다.",
-        "url": "https://www.tikr.com/blog/spacex-flew-three-national-security-missions-in-six-days-from-one-california-base-no-one-else-is-even-close?ref=yahoofinance&tlnk=yf-261217-h2cc6r6j&.tsrc=rss",
+        "title": "SoC(시스템 온 칩) - 2026년 글로벌 전략 비즈니스 보고서: Apple, NVIDIA, Qualcomm, Samsung 및 Intel과 함께 2032년까지 1,266억 달러 규모의 수익 급증 공유 확보",
+        "description": "더블린, Dec. 18, 2026 (GLOBE NEWSWIRE) -- \"SoC(System-on-a-Chip) - 2026년 글로벌 전략 비즈니스 보고서\"가 ResearchAndMarkets.com에 추가되었습니다.",
+        "url": "https://finance.yahoo.com/technology/articles/system-chip-soc-global-strategic-144000723.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/18 01:30",
-        "score": 6
+        "publishedAt": "12/18 23:40",
+        "score": 10
       }
     ]
   }
