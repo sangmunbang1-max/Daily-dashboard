@@ -1,30 +1,30 @@
 [
   {
-    "received_at_kst": "2026-12-22T03:42:02.364874+09:00",
+    "received_at_kst": "2026-12-23T01:31:04.823905+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "H0MFCNT0",
-    "raw": "{\"header\":{\"tr_id\":\"H0MFCNT0\",\"tr_key\":\"A01606\",\"encrypt\":\"N\"},\"body\":{\"rt_cd\":\"0\",\"msg_cd\":\"OPSP0000\",\"msg1\":\"SUBSCRIBE SUCCESS\",\"output\":{\"iv\":\"44d2d0d6a285a246\",\"key\":\"grueddtzlhiabuvjszdvssjwpdmphrjp\"}}}"
+    "raw": "{\"header\":{\"tr_id\":\"H0MFCNT0\",\"tr_key\":\"A01606\",\"encrypt\":\"N\"},\"body\":{\"rt_cd\":\"0\",\"msg_cd\":\"OPSP0000\",\"msg1\":\"SUBSCRIBE SUCCESS\",\"output\":{\"iv\":\"3a33e8bc1be012cf\",\"key\":\"pwvykjjbmjwwpbxkcfbirvsxbwbeluza\"}}}"
   },
   {
-    "received_at_kst": "2026-12-22T03:42:02.552502+09:00",
+    "received_at_kst": "2026-12-23T01:31:05.045091+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "H0MFCNT0",
-    "raw": "{\"header\":{\"tr_id\":\"H0MFCNT0\",\"tr_key\":\"A06606\",\"encrypt\":\"N\"},\"body\":{\"rt_cd\":\"0\",\"msg_cd\":\"OPSP0000\",\"msg1\":\"SUBSCRIBE SUCCESS\",\"output\":{\"iv\":\"44d2d0d6a285a246\",\"key\":\"grueddtzlhiabuvjszdvssjwpdmphrjp\"}}}"
+    "raw": "{\"header\":{\"tr_id\":\"H0MFCNT0\",\"tr_key\":\"A06606\",\"encrypt\":\"N\"},\"body\":{\"rt_cd\":\"0\",\"msg_cd\":\"OPSP0000\",\"msg1\":\"SUBSCRIBE SUCCESS\",\"output\":{\"iv\":\"3a33e8bc1be012cf\",\"key\":\"pwvykjjbmjwwpbxkcfbirvsxbwbeluza\"}}}"
   },
   {
-    "received_at_kst": "2026-12-22T03:42:02.552594+09:00",
+    "received_at_kst": "2026-12-23T01:31:05.045265+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "H0MFASP0",
-    "raw": "{\"header\":{\"tr_id\":\"H0MFASP0\",\"tr_key\":\"A06606\",\"encrypt\":\"N\"},\"body\":{\"rt_cd\":\"0\",\"msg_cd\":\"OPSP0000\",\"msg1\":\"SUBSCRIBE SUCCESS\",\"output\":{\"iv\":\"44d2d0d6a285a246\",\"key\":\"grueddtzlhiabuvjszdvssjwpdmphrjp\"}}}"
+    "raw": "{\"header\":{\"tr_id\":\"H0MFASP0\",\"tr_key\":\"A06606\",\"encrypt\":\"N\"},\"body\":{\"rt_cd\":\"0\",\"msg_cd\":\"OPSP0000\",\"msg1\":\"SUBSCRIBE SUCCESS\",\"output\":{\"iv\":\"3a33e8bc1be012cf\",\"key\":\"pwvykjjbmjwwpbxkcfbirvsxbwbeluza\"}}}"
   },
   {
-    "received_at_kst": "2026-12-22T03:42:12.358835+09:00",
+    "received_at_kst": "2026-12-23T01:31:14.854577+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "PINGPONG",
-    "raw": "{\"header\":{\"tr_id\":\"PINGPONG\",\"datetime\":\"20261222034212\"}}"
+    "raw": "{\"header\":{\"tr_id\":\"PINGPONG\",\"datetime\":\"20261223013114\"}}"
   }
 ]
