@@ -1,267 +1,308 @@
 {
-  "generated_at_kst": "2026-12-23 11:41 KST",
-  "period": "12/22 07:00 ~ 12/23 07:00 KST",
+  "generated_at_kst": "2026-12-24 11:50 KST",
+  "period": "12/23 07:00 ~ 12/24 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-        "description": "A unanimous vote in Congress just landed on the hottest corner of the market, and chip stocks that led this year's rally are bleeding before the bell.",
-        "url": "https://247wallst.com/investing/2026/12/22/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-12/?.tsrc=rss",
+        "title": "현재의 S&P 500: 금리 인상에 대한 우려가 커지면서 투자자들이 알아야 할 사항",
+        "description": "뜨거운 인플레이션 수치, 칩 하락, 차분한 가격의 시장이 산타클로스 랠리 기간이 열리자마자 충돌하고 있습니다. 또 하나의 놀라움",
+        "url": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 23:24",
-        "score": 14
+        "publishedAt": "12/23 23:59",
+        "score": 11
       },
       {
-        "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
-        "description": "Morgan Stanley’s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 targe",
-        "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+        "title": "S&P 500, Nasdaq 하락 온 칩 수출 불안, 선물이 PCE 데이터보다 앞서는 동안 — NVDA, SPCX, BAC, INFQ, COHR 초점",
+        "description": "S&P는 엔비디아의 신용 등급을 AA-로 강등했으며 향후 2년 동안 추가 등급 인하가 이어질 수 있다고 경고했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 07:17",
+        "publishedAt": "12/23 09:30",
         "score": 10
       },
       {
-        "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-        "description": "Semiconductor stocks are leading Wall Street lower as new restrictions on AI chip exports to China raise concerns about the industry's growth outlook.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
+        "title": "VIX 오늘: 월스트리트의 공포 지수가 오늘날 투자자들에게 말하는 것",
+        "description": "며칠 만에 시장에서 두려움이 사라졌지만 뜨거운 인플레이션, 오후 2시의 연준 성명, 흔들리는 칩 거대 기업이 상황을 빠르게 바꿀 수 있습니다.",
+        "url": "https://247wallst.com/investing/2026/12/23/vix-today-what-wall-streets-fear-gauge-is-telling-investors-today/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 03:24",
+        "publishedAt": "12/24 00:07",
         "score": 7
       },
       {
-        "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
-        "description": "Quick Read Investors are increasingly choosing Invesco’s QQQM over its larger sibling QQQ, with QQQM attracting $35.6 billion in inflows in 2026 compa",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/move-over-qqq-why-nasdaq-190006139.html?.tsrc=rss",
+        "title": "S&P 500 인덱스 펀드를 소유하고 계십니까? 12월 22일 엔비디아 주식만으로 손실의 절반 이상이 발생했습니다.",
+        "description": "귀하의 인덱스 펀드에는 수백 개의 회사가 포함되어 있지만 12월의 매도세는 거의 다각화되었다는 느낌이 들지 않았습니다. 대부분의 주식은 조용히 상승했지만 소수의 칩 이름은",
+        "url": "https://247wallst.com/investing/2026/12/23/own-an-sp-500-index-fund-nvidia-stock-alone-was-more-than-half-of-your-loss-on-dec-22/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 04:00",
-        "score": 6
+        "publishedAt": "12/23 21:07",
+        "score": 7
       },
       {
-        "title": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years?",
-        "description": "Bitcoin has crushed the stock market in most long stretches, yet today's holders are staring at a painful gap. One bad starting point in the past brok",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/22/how-often-has-bitcoin-outperformed-the-sp-500-over-5-years/?.tsrc=rss",
+        "title": "아래를 살펴보십시오: 일부 월스트리트 분석가에 따르면 주식 시장에서 가장 인기 있는 AI 애플리케이션 주식 중 2개가 새해에 최대 61% 급락할 수 있습니다.",
+        "description": "4년 만에 3,000% 이상 오른 인공지능(AI) 주식과 역대 최고 IPO가 월스트리트의 2027년 나쁜 목록에 올라 있다.",
+        "url": "https://www.fool.com/investing/2026/12/23/look-out-below-2-stock-market-hottest-ai-stocks-plunge-up-to-61-new-year-according-to-wall-street-analysts/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 02:07",
-        "score": 5
+        "publishedAt": "12/23 19:21",
+        "score": 7
       }
     ],
     "kr_market": [
       {
-        "title": "'공포에 던지지 마라'…코스피 7500 전망한 전문가의 조언 [2027 증시를 묻다]",
+        "title": "\"삼성전자서 빠진 돈 몰릴 곳은…\" 연말 증시 '깜짝 전망' [한경우의 돈 되는 데이터]",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026121506776",
+        "url": "https://www.hankyung.com/article/2026122385116",
         "source": "hankyung.com",
-        "publishedAt": "12/23 06:30",
+        "publishedAt": "12/24 06:30",
         "score": 5
       },
       {
-        "title": "코스피 잔치에 소외됐는데…증권가서 나온 '역발상 매수론' [종목+]",
+        "title": "카카오엔터, 웹툰·웹소설…日 계열사 픽코마에 판다",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026122257106",
+        "url": "https://www.hankyung.com/article/2026122387631",
         "source": "hankyung.com",
-        "publishedAt": "12/23 06:30",
-        "score": 5
+        "publishedAt": "12/23 17:36",
+        "score": 3
       },
       {
-        "title": "Semiconductor Market Forecast to Grow from $1.24 Trillion (2026) to $1.96 Trillion by 2032, Profiling TSMC, NVIDIA, Samsung Electronics & 33 Other Key Players",
-        "description": "AI workloads, electrification, connectivity and industrial digitization drive demand as governments and manufacturers prioritize supply-chain resilien",
-        "url": "https://finance.yahoo.com/technology/articles/semiconductor-market-forecast-grow-1-141500157.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/22 23:15",
-        "score": 5
-      },
-      {
-        "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
-        "description": "Chip stocks sold off before anyone read the bill, and its fine print may protect the very China plants investors fear for. The real threat to SK Hynix",
-        "url": "https://247wallst.com/investing/2026/12/22/sk-hynix-samsung-and-tsmc-stocks-slide-as-congress-sends-trump-the-china-chip-bill/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/22 21:43",
-        "score": 5
-      },
-      {
-        "title": "셀트리온, 4중 작용 비만약 내달 美 FDA에 임상 신청",
+        "title": "카카오 점자달력이 깨운 호기심…초등학생이 만든 '손끝의 발명'",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026122261581",
+        "url": "https://www.hankyung.com/article/202612238393i",
         "source": "hankyung.com",
-        "publishedAt": "12/22 18:20",
+        "publishedAt": "12/23 16:04",
+        "score": 3
+      },
+      {
+        "title": "\"K팝에 집중\" 카카오엔터 결단…스토리 사업만 뚝 떼낸다",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612237202g",
+        "source": "hankyung.com",
+        "publishedAt": "12/23 11:00",
+        "score": 3
+      },
+      {
+        "title": "카카오페이지, 日 픽코마로 넘긴다",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612237313i",
+        "source": "hankyung.com",
+        "publishedAt": "12/23 10:52",
         "score": 3
       }
     ],
     "macro": [
       {
-        "title": "Sterling today: Pound edges up before U.S. inflation data, shrugs off GDP revision",
-        "description": "Investing.com -- Sterling traded slightly firmer on Tuesday while the euro also rose, as the dollar stayed within reach of a 21-month high ahead of U.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-edges-u-105409555.html?.tsrc=rss",
+        "title": "새로운 인플레이션 데이터 발표 속에 상장지수펀드, 주식 선물, 수요일 프리 벨 상승",
+        "description": "광범위한 시장 상장지수펀드 SPDR S&P 500 ETF Trust(SPY)는 0.2% 상승했고 적극적으로 거래되었습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 19:54",
+        "publishedAt": "12/23 23:06",
+        "score": 5
+      },
+      {
+        "title": "주요 인플레이션 데이터에 앞서 혼합된 주식 선물 - NVDA, PLTR, ANT, CSCO에 초점",
+        "description": "도널드 트럼프 대통령이 이란 공격 계획을 배제한 이후 브렌트유와 WTI 선물은 3% 이상 하락해 중동에 대한 즉각적인 우려를 완화시켰습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-ahead-of-key-inflation-data-nvda-pltr-ant-csco-in-focus/cNdKle0Raef?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/23 20:08",
+        "score": 5
+      },
+      {
+        "title": "오늘 스털링: 미국 인플레이션 데이터 이전에 달러 기업으로 파운드가 하락했습니다.",
+        "description": "Investing.com -- 수요일 미국 인플레이션 데이터 발표를 앞두고 달러화가 강세를 보임에 따라 파운드화는 수요일 하락세로 거래되었고 유로화는 $1.07 미만을 유지했습니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-slips-dollar-103116379.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/23 19:31",
+        "score": 5
+      },
+      {
+        "title": "칩 수출 통제에 대한 트럼프; 앞서가는 PCE 데이터 - 시장을 움직이는 요인",
+        "description": "Investing.com - 휴일 단축 주의 마지막 거래일을 앞두고 미국 주식시장 선물이 잠잠하다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/23 18:28",
+        "score": 5
+      },
+      {
+        "title": "달러 G10의 장점을 강화하는 PCE: 시장 분석",
+        "description": "Anna Edwards, Tom Mackenzie 및 Adam Linton이 \"Bloomberg: The Open Trade\"에서 분석가 및 투자자를 위한 오늘의 주요 주제를 분석합니다.",
+        "url": "https://finance.yahoo.com/video/pce-reinforce-dollar-g10-advantage-083701129.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/23 17:37",
         "score": 5
       }
     ],
-    "bonds": [],
+    "bonds": [
+      {
+        "title": "채권의 '무료 연장'은 끝났습니다: 정크본드는 2027년 투자자들에게 주요 위험 신호를 흔들고 있습니다",
+        "description": "무료 확장 기능이 사라졌습니다. 이제 시간은 돈이 되고, 청구서는 2027년에 만기가 됩니다.",
+        "url": "https://www.barchart.com/story/news/9413334/the-free-extension-in-bonds-is-over-junk-bonds-are-waving-a-major-red-flag-for-investors-in-2027?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/24 00:00",
+        "score": 5
+      }
+    ],
     "commodities": [
       {
-        "title": "US Dollar Weakens Against Canada's Loonie as Oil Prices Jump",
-        "description": "The US dollar edged down against its Canadian counterpart on Tuesday as oil prices jumped on escalat",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-weakens-against-canada-185940260.html?.tsrc=rss",
+        "title": "중동 긴장 완화로 원유 가격 하락",
+        "description": "2월 WTI 원유(CLG27)는 수요일 -3.05(-3.62%) 하락세로 마감했고, 2월 RBOB 휘발유(RBG27)는 -0.0252(-1.01%) 하락세로 마감했습니다. 원유",
+        "url": "https://www.barchart.com/story/news/9417902/easing-middle-east-tensions-hammer-crude-oil-prices?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 03:59",
+        "publishedAt": "12/24 05:14",
+        "score": 10
+      },
+      {
+        "title": "미국 주가지수는 11월 인플레이션이 냉각되고 유가가 하락하면서 상승 마감했습니다.",
+        "description": "미국 주가지수는 11월 헤드라인 인플레이션이 하락하고 하락하면서 상승세로 마감했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-212032503.html?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/24 06:20",
         "score": 5
       },
       {
-        "title": "TSX Closer: The Index Edges Lower as Technology Losses Outweigh Energy Gains",
-        "description": "The S&P/TSX Composite Index edged lower on Tuesday as losses in information technology shares outwei",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/tsx-closer-index-edges-lower-212003995.html?.tsrc=rss",
+        "title": "업데이트: 11월 인플레이션 완화, 유가 하락으로 미국 주가지수 상승",
+        "description": "미국 주가지수는 11월 인플레이션이 완화되면서 수요일 마감을 앞두고 상승했습니다.",
+        "url": "https://finance.yahoo.com/economy/articles/us-equity-indexes-rise-november-205458924.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 06:20",
-        "score": 3
+        "publishedAt": "12/24 05:54",
+        "score": 5
       },
       {
-        "title": "Sector Update: Energy Stocks Gain Late Afternoon",
-        "description": "Energy stocks rose late Tuesday afternoon with the NYSE Energy Sector Index and the State Street Ene",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210006614.html?.tsrc=rss",
+        "title": "금 가격은 사상 최고치에서 온스당 2,000달러 이상 급락했습니다. 2027년에는 회복될 수 있을까요?",
+        "description": "금 투자자들은 힘든 한 해를 마무리하고 있으며, 또 다른 금리 인상은 2027년 초에 압력을 가할 수 있습니다. 현물 금은 0.3% 하락한 3달러를 기록했습니다.",
+        "url": "https://firstformoney.com/gold-prices-have-plunged-more-than-2000-an-ounce-from-record-high-could-they-recover-in-2027/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 06:00",
-        "score": 3
+        "publishedAt": "12/24 02:18",
+        "score": 5
       },
       {
-        "title": "Sector Update: Energy Stocks Rise Early Tuesday",
-        "description": "Energy stocks were rising in early trading Tuesday, with the State Street Energy Select Sector SPDR",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-early-143341445.html?.tsrc=rss",
+        "title": "투자자들은 금 가격이 반등하기를 바라고 있지만 몇 가지 분명한 과제가 앞에 놓여 있습니다.",
+        "description": "금 가격은 일반적으로 금리와 반대 방향으로 움직입니다.",
+        "url": "https://financialpost.com/economy/investors-gold-prices-rebound-clear-challenges-lie-ahead/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 23:33",
-        "score": 3
-      },
-      {
-        "title": "Carnival Rose 6.5% On Bookings; Fuel Is The Risk",
-        "description": "Carnival paid $668 million for fuel in September to November, up from $425 million, and its adjusted profit fell from $454 million to $320 million, ev",
-        "url": "https://www.trefis.com/stock/ccl/articles/636826/carnival-paid-57-more-for-fuel-and-its-stock-still-jumped-7-its-last-3-december-jumps-all/2026-12-21?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/22 21:10",
-        "score": 1
+        "publishedAt": "12/23 20:00",
+        "score": 5
       }
     ],
     "fx": [
       {
-        "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
-        "description": "While stocks hold steady and volatility stays tame, Bitcoin keeps bleeding, and Wall Street is trimming its targets. Institutional money is slipping a",
-        "url": "https://247wallst.com/investing/2026/12/22/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next-4/?.tsrc=rss",
+        "title": "미국 달러 가격 예측: DXY는 PCE 이전에 EUR/USD, GBP/USD 전표로 106.09를 보유합니다.",
+        "description": "미국 달러 가격 예측: EUR/USD가 1.0663 이중 바닥에 가까워지고 GBP/USD가 1.2742를 예상함에 따라 DXY는 PCE 인플레이션 데이터 이전에 106.09 피벗을 유지합니다.",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065900645.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 23:34",
-        "score": 4
+        "publishedAt": "12/23 15:59",
+        "score": 7
       },
       {
-        "title": "European stocks climb with gains broad-based despite ASML slide",
-        "description": "Investing.com - European stock markets rose on Tuesday, touching a two-week high despite a slide in shares of semiconductor manufacturing gear provide",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-tick-higher-gains-105523558.html?.tsrc=rss",
+        "title": "Raymond James는 유럽 항공사 가격이 개선되는 것을 보고 이 주식을 선호합니다.",
+        "description": "Investing.com -- 레이먼드 제임스(Raymond James)는 유럽 내 겨울 좌석 증가 둔화로 인해 앞으로 항공편 가격이 개선되었으며, 약간 더 나아질 것이라고 말했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/raymond-james-sees-improving-european-111357818.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 19:55",
+        "publishedAt": "12/23 20:13",
         "score": 3
       },
       {
-        "title": "와이바이오로직스, 7억8000만달러 기술수출 이끈 글로벌 BD 전문가 영입",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612224986i",
-        "source": "hankyung.com",
-        "publishedAt": "12/22 11:08",
+        "title": "PLTR 주가 사상 최고치에 근접 - Palantir의 유럽 AI 야망이 신뢰 테스트에 직면한 것으로 알려짐",
+        "description": "Palantir는 30개 이상의 군용 AI 소프트웨어 공급업체에 대한 독일의 최근 검토에 포함되지 않았다고 Bloomberg는 보도했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-nears-record-high-palantir-s-european-ai-ambitions-reportedly-face-a-trust-test/cNdKKKBRaee?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/23 18:26",
         "score": 3
       },
       {
-        "title": "Dollar Pressured by Trade Concerns and Weak US Consumer Confidence",
-        "description": "The dollar index (DXY00 ) fell by -0.03% on Tuesday. The dollar was under modest pressure Tuesday amid concerns that Congress's passage of US chip exp",
-        "url": "https://www.barchart.com/story/news/9400970/dollar-pressured-by-trade-concerns-and-weak-us-consumer-confidence?.tsrc=rss",
+        "title": "미국 경제력이 달러를 상승시킵니다",
+        "description": "달러지수(DXY00)는 수요일에 +0.25% 상승했습니다. 수요일 달러는 연준의 통화 긴축을 유지할 수 있는 강력한 미국 경제 뉴스로 인해 상승했습니다.",
+        "url": "https://www.barchart.com/story/news/9418121/us-economic-strength-lifts-the-dollar?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 05:31",
+        "publishedAt": "12/24 05:32",
         "score": 1
       },
       {
-        "title": "The U.S. Dollar Is Finally a Must-Watch Asset For Traders Again: 4 ETFs for 2027",
-        "description": "For most of the last decade, the U.S. dollar was the market equivalent of background music.",
-        "url": "https://www.barchart.com/story/news/9400426/the-u-s-dollar-is-finally-a-must-watch-asset-for-traders-again-4-etfs-for-2027?.tsrc=rss",
+        "title": "Crescent Energy 또는 Ingredion: 향후 10년 동안 단 한 곳만이 나의 배당금을 얻습니다.",
+        "description": "주요 내용Crescent Energy는 고정 $0에서 4.8%의 수익률을 냅니다.",
+        "url": "https://www.tikr.com/blog/crescent-energy-or-ingredion-only-one-gets-my-dividend-dollars-for-the-next-10-years?ref=yahoofinancedividend&tlnk=yf-261223-c4fqpxrf&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 04:42",
+        "publishedAt": "12/24 04:37",
         "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "Chip stocks tumble as Washington moves to tighten AI export controls",
-        "description": "Global chip stocks tumbled on Tuesday after Congress approved sweeping restrictions on advanced semiconductor exports to China, raising concerns over",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103979/chip-stocks-tumble-as-washington-moves-to-tighten-ai-export-controls-1103979.html?.tsrc=rss",
+        "title": "칩 수출 통제에 대한 트럼프; 앞서가는 PCE 데이터 - 시장을 움직이는 요인",
+        "description": "Investing.com - 휴일 단축 주의 마지막 거래일을 앞두고 미국 주식시장 선물이 잠잠하다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 22:34",
+        "publishedAt": "12/23 18:28",
         "score": 3
       },
       {
-        "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
-        "description": "The Iran war, Hormuz blockade, and UAE’s departure have severely weakened OPEC’s influence over global oil markets.",
-        "url": "https://finance.yahoo.com/energy/articles/opec-loses-grip-oil-markets-210000030.html?.tsrc=rss",
+        "title": "업데이트: 트럼프 행정부가 경제 혼란을 피하기 위해 중국과의 무역 휴전을 6개월 연장함에 따라 미국 주가 지수가 상승했습니다.",
+        "description": "(최신 금융정보 및 유가, 세계시장 업데이트, 기업정보 업데이트)",
+        "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-rise-trump-215459424.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 06:00",
+        "publishedAt": "12/24 06:54",
         "score": 1
       },
       {
-        "title": "Dollar Pressured by Trade Concerns and Weak US Consumer Confidence",
-        "description": "The dollar index (DXY00 ) fell by -0.03% on Tuesday. The dollar was under modest pressure Tuesday amid concerns that Congress's passage of US chip exp",
-        "url": "https://www.barchart.com/story/news/9400970/dollar-pressured-by-trade-concerns-and-weak-us-consumer-confidence?.tsrc=rss",
+        "title": "업데이트: 미중 무역 휴전 연장에 따른 월스트리트의 발전",
+        "description": "(하루가 끝날 때 시장 움직임에 따른 업데이트 및 기타 변경 사항이 있는 경우) 월스트리트의 주식",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-following-us-214531400.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 05:31",
+        "publishedAt": "12/24 06:45",
         "score": 1
       },
       {
-        "title": "The U.S. Dollar Is Finally a Must-Watch Asset For Traders Again: 4 ETFs for 2027",
-        "description": "For most of the last decade, the U.S. dollar was the market equivalent of background music.",
-        "url": "https://www.barchart.com/story/news/9400426/the-u-s-dollar-is-finally-a-must-watch-asset-for-traders-again-4-etfs-for-2027?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/23 04:42",
+        "title": "미·중 무역휴전 6개월 연장…다우 5만선 탈환 [월가 업&다운]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612249367i",
+        "source": "hankyung.com",
+        "publishedAt": "12/24 06:37",
         "score": 1
       },
       {
-        "title": "Exchange-Traded Funds Down, Equity Futures Mixed Pre-Bell Tuesday as Chip Stocks Slide Amid Export Curbs",
-        "description": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.6% and the actively tr",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
+        "title": "트럼프가 중국 무역 위험에 무게를 두면서 기술주가 주가를 상승시킵니다.",
+        "description": "Yahoo Finance 수석 비즈니스 리포터 Brooke DiPalma와 수석 자동차 리포터 Pras Subramanian은 투자자들에게 기술주 마감 종을 안내합니다.",
+        "url": "https://finance.yahoo.com/video/tech-leads-stocks-higher-as-trump-weighs-china-trade-risks-211212249.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 23:13",
+        "publishedAt": "12/24 06:12",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "SpaceX Moves Super Heavy “to the Pad” for Flight 16’s Double Catch. Goldman’s AI Case Rides on Starship",
-        "description": "Key TakeawaysSpaceX moved its Super Heavy booster to the Starbase pad on Dec. 18 for Starship Flight 16, which caught both the booster and the ship on",
-        "url": "https://www.tikr.com/blog/spacex-moves-super-heavy-to-the-pad-for-flight-16s-double-catch-goldmans-ai-case-rides-on-starship?ref=yahoofinance&tlnk=yf-261222-6gmm6285&.tsrc=rss",
+        "title": "SpaceX의 Dan Ives는 'AI 구축의 주인'이라고 말합니다. SPCX는 한 달 만에 20% 급등했으며 Starship의 첫 번째 완전 회복으로 목표액이 최대 250달러까지 상승했습니다.",
+        "description": "스타쉽은 두 단계를 모두 잡았지만 모건 스탠리는 로켓이 SpaceX의 가치 평가를 주도하는 다른 무언가에 뒤처질 수 있다고 경고합니다. 어떤 사업",
+        "url": "https://247wallst.com/investing/2026/12/23/the-landlord-of-the-ai-buildout-says-dan-ives-of-spacex-spcx-has-surged-20-in-a-month-and-starships-first-full-recovery-drove-his-target-up-to-250/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 02:06",
+        "publishedAt": "12/23 23:53",
         "score": 12
       },
       {
-        "title": "SpaceX Just Flew 24 Amazon Leo Satellites on a 30th-Flight Booster. Amazon’s Starlink Rival Still Can’t Do Without It",
-        "description": "Key TakeawaysSpaceX launched 24 Amazon Leo satellites on Dec. 19 on a booster flying its 30th mission, the fourth of 13 launches Amazon has booked wit",
-        "url": "https://www.tikr.com/blog/spacex-just-flew-24-amazon-leo-satellites-on-a-30th-flight-booster-amazons-starlink-rival-still-cant-do-without-it?ref=yahoofinance&tlnk=yf-261222-w46j68mj&.tsrc=rss",
+        "title": "오늘, 12월 22일 주식 시장: Starship의 역사적인 복귀로 인해 기술 주식이 매도되면서 SpaceX가 하락했습니다.",
+        "description": "2026년 12월 22일, 우주 거인의 주가는 획기적인 스타쉽 임무를 완료하면서 광범위한 기술 매각과 함께 하락했습니다.",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 15:21",
+        "publishedAt": "12/23 08:17",
         "score": 12
       },
       {
-        "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%",
-        "description": "Anthropic (ANT) rose 12.8% to $155.07 on Friday, Dec 18, the day index funds bought ahead of its Nasdaq-100 entry; about 566 million shares traded, ab",
-        "url": "https://www.trefis.com/stock/ant/articles/637284/anthropic-erased-its-index-jump-then-closed-down-4-spacex-fell-22-in-its-first-nasdaq-100/2026-12-22?.tsrc=rss",
+        "title": "SpaceX는 \"검은색 자동차와 동일한 비용\"으로 1kg 위성을 비행할 수 있다고 Chamath는 말합니다. 로켓 연구소는 걱정해야 한다",
+        "description": "주요 사항Chamath Palihapitiya는 SpaceX가 이제 Star 다음 날인 히드로에서 런던까지 검은색 자동차 비용 정도의 비용으로 1kg 위성을 비행할 수 있다고 말합니다.",
+        "url": "https://www.tikr.com/blog/spacex-can-fly-a-1-kg-satellite-for-the-same-cost-of-a-black-car-chamath-says-rocket-lab-should-worry?ref=yahoofinance&tlnk=yf-261223-pr3mfqgg&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/22 20:10",
-        "score": 11
+        "publishedAt": "12/24 02:47",
+        "score": 10
       },
       {
-        "title": "Michael Burry: “The AI Bubble Has Popped.” He’s Shorting Palantir Again and Circling Anthropic",
-        "description": "Key TakeawaysMichael Burry sold his Nvidia call options five days after buying them, and he is shorting Palantir again at around $208. He says the AI",
-        "url": "https://www.tikr.com/blog/michael-burry-the-ai-bubble-has-popped-hes-shorting-palantir-again-and-circling-anthropic?ref=yahoofinance&tlnk=yf-261222-99vgc3hf&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/23 00:10",
+        "title": "KT인베스트먼트, 800억 펀드 결성…AI 반도체·피지컬 AI 투자 확대",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612238530i",
+        "source": "hankyung.com",
+        "publishedAt": "12/23 16:36",
         "score": 9
       },
       {
-        "title": "‘The Next Big Wave of AI Chips,’ Says Morningstar’s Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors",
-        "description": "A Morningstar strategist sees Broadcom's custom chips as the next big thing after NVIDIA's GPUs, yet a unanimous House vote on China export controls j",
-        "url": "https://247wallst.com/investing/2026/12/22/the-next-big-wave-of-ai-chips-says-morningstars-dave-sekera-about-broadcom-the-stock-just-fell-4-as-china-chip-curbs-hit-semiconductors/?.tsrc=rss",
+        "title": "Sequoia의 Shaun Maguire에 따르면 우주선은 2027년에 \"40번 이상\" 비행할 수 있습니다. Starlink의 대역폭을 과급할 것입니다.",
+        "description": "주요 사항 월요일, SpaceX의 Starship Flight 16은 24개의 Starlink V3 위성을 배치했으며, Starlink는 이 위성의 용량이 최대 24테라비트에 달한다고 밝혔습니다. 세쿼이아",
+        "url": "https://www.tikr.com/blog/starship-could-fly-more-than-40-times-in-2027-per-sequoias-shaun-maguire-that-would-supercharge-starlinks-bandwidth?ref=yahoofinance&tlnk=yf-261223-v328hmwh&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/23 00:52",
+        "publishedAt": "12/24 01:36",
         "score": 8
       }
     ]
