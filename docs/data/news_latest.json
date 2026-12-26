@@ -1,309 +1,243 @@
 {
-  "generated_at_kst": "2026-12-25 11:41 KST",
-  "period": "12/24 07:00 ~ 12/25 07:00 KST",
+  "generated_at_kst": "2026-12-26 11:29 KST",
+  "period": "12/25 07:00 ~ 12/26 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "연준 금리 인상을 넘어서: 금 ETF를 여전히 매수할 가치가 있는 이유",
-        "description": "금은 매파적인 연준의 압력을 받고 있습니다. 그러나 장기 투자자들은 단기적인 약점을 넘어 금 ETF를 고려합니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/beyond-fed-rate-hikes-why-151000460.html?.tsrc=rss",
+        "title": "월스트리트 전략가는 S&P 500이 3월 최저치까지 15% 하락할 수 있다고 경고했습니다.",
+        "description": "메리 앤 바텔스(Mary Ann Bartels)는 S&P 500이 3월 최저치를 시험할 수 있다고 우려하는 반면, JPMorgan과 Goldman Sachs는 2027년에 차이를 보입니다.",
+        "url": "https://beincrypto.com/sp-500-march-low-retest-rally/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 00:10",
-        "score": 10
+        "publishedAt": "12/25 17:00",
+        "score": 8
       },
       {
-        "title": "두 주식으로 인해 나스닥의 142% 랠리가 작아 보인다",
-        "description": "가장 큰 승자는 간과된 AI 기회에서 나타났습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html?.tsrc=rss",
+        "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122517667",
+        "source": "hankyung.com",
+        "publishedAt": "12/25 07:22",
+        "score": 8
+      },
+      {
+        "title": "캘리포니아주 프레즈노에 사는 74세 미망인은 S&P 500 지수 펀드에 250,000달러를 투자하고 다른 동네로 이사했지만 한 번도 손대지 않았습니다. 주정부는 그녀의 주식을 매각했고 그 이후로 얻은 146,000달러는 사라졌습니다.",
+        "description": "캘리포니아는 회사가 보고한 후 18~20개월 후에 청구되지 않은 주식을 판매해야 합니다. 프레즈노 미망인의 손길이 닿지 않은 인덱스 펀드는 그 비용이 얼마인지 보여줍니다.",
+        "url": "https://247wallst.com/investing/2026/12/25/a-74-year-old-widow-in-fresno-california-put-250000-in-an-sp-500-index-fund-moved-across-town-and-never-touched-it-the-state-sold-her-shares-and-the-146000-they-have-gained-since-is-gone/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 02:11",
+        "publishedAt": "12/26 05:17",
+        "score": 7
+      },
+      {
+        "title": "2025년 최고의 S&P 500 주식 중 3개가 2026년에 다시 두 배로 증가했습니다.",
+        "description": "Micron, Western Digital 및 Seagate는 지난해 우승자들의 대부분이 계속 상승하는 동안 다시 두 배로 올랐지만 6월 이후의 구매자들은 가파른 손실을 입고 있습니다. 티",
+        "url": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/26 05:02",
         "score": 6
       },
       {
-        "title": "AI주 반등에 산타랠리…S&P500, 석 달 만에 2주 연속 상승 눈앞 [월가 업&다운]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612251663i",
-        "source": "hankyung.com",
-        "publishedAt": "12/25 00:01",
-        "score": 5
-      },
-      {
-        "title": "트럼프 \"연준 금리 인상, 중국보다 더 큰 문제\"",
-        "description": "트럼프 대통령은 방금 중국과의 무역 휴전을 연장하고 다른 적으로 중앙은행을 지명했습니다. S&P 500을 보유하고 있는 사람이라면 t 뒤에 있는 숫자를 살펴보세요.",
-        "url": "https://247wallst.com/investing/2026/12/24/trump-says-the-feds-rate-hikes-are-a-bigger-problem-than-china/?.tsrc=rss",
+        "title": "투자자들이 연말 랠리를 준비함에 따라 S&P 500은 2주 연속 상승했습니다 — SPCX, MRNA, ANT, BE, VKTX 집중",
+        "description": "도널드 트럼프 대통령은 목요일 NBC 뉴스에 수출 통제 법안에 거부권을 행사할 계획이 없다고 말했습니다.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/24 21:13",
-        "score": 5
-      },
-      {
-        "title": "오늘, 12월 24일 주식 시장: 무역 긴장 완화로 산타클로스 랠리가 촉발되면서 주가는 계속 상승",
-        "description": "미중 무역긴장 완화와 인공지능(AI)에 대한 새로운 낙관론이 단축 기간 중 주요 지수를 끌어올리면서 월스트리트는 계속 상승세를 이어갔다.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 06:57",
-        "score": 4
+        "publishedAt": "12/25 08:48",
+        "score": 6
       }
     ],
     "kr_market": [
       {
-        "title": "코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+        "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026122410406",
+        "url": "https://www.hankyung.com/article/202612241223i",
         "source": "hankyung.com",
-        "publishedAt": "12/24 15:42",
+        "publishedAt": "12/25 09:04",
         "score": 10
       },
       {
-        "title": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
+        "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
         "description": "",
-        "url": "https://www.hankyung.com/article/202612241062i",
+        "url": "https://www.hankyung.com/article/2026122523481",
         "source": "hankyung.com",
-        "publishedAt": "12/24 17:00",
-        "score": 8
-      },
-      {
-        "title": "[단독] 카카오 손뗄때…네이버, 헬스케어 공격 앞으로",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026122414271",
-        "source": "hankyung.com",
-        "publishedAt": "12/24 18:15",
-        "score": 6
-      },
-      {
-        "title": "묶는 네이버 vs 쪼개는 카카오…엇갈린 'AI 생존법' [정지은의 테크킥]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612249270i",
-        "source": "hankyung.com",
-        "publishedAt": "12/24 14:03",
-        "score": 6
-      },
-      {
-        "title": "SK하이닉스, SK 회장 7억600만 달러 이혼 법안 최종 확정 당일 AI에 100억 달러 투입",
-        "description": "두 개의 거대한 청구서가 서로 몇 시간 만에 SK 그룹에 부딪혔습니다. 하나는 칩 제조업체가 지불하고 다른 하나는 회장이 지불했습니다. 그 중 오직 하나만이 투자자 v의 방식을 바꿀 수 있습니다.",
-        "url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 00:08",
+        "publishedAt": "12/25 17:33",
         "score": 5
-      }
-    ],
-    "macro": [
-      {
-        "title": "오늘 영국 주식 시장: 꾸준한 미국 PCE 인플레이션 데이터를 바탕으로 FTSE 100 선물이 발전했습니다.",
-        "description": "모닝 강세 - 영국 시장 아침 업데이트 2026년 12월 24일 목요일 영국 주식은 긍정적인 개장을 앞두고 있으며, 주로 미국의 꾸준한 투자로 심리가 상승했습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/uk-stock-market-today-ftse-071421703.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/24 16:14",
-        "score": 10
       },
       {
-        "title": "알테오젠, 고용량 아일리아 바이오시밀러 신규 제형 국제특허 출원",
+        "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
         "description": "",
-        "url": "https://www.hankyung.com/article/202612240257i",
+        "url": "https://www.hankyung.com/article/202612102543i",
         "source": "hankyung.com",
-        "publishedAt": "12/24 10:45",
-        "score": 3
+        "publishedAt": "12/25 16:58",
+        "score": 5
       },
       {
-        "title": "Gavin Baker는 중국의 연석이 \"최악의 경우 엔비디아에게 경제적으로 무관하다\"고 말했습니다. 만들 수 있는 모든 루빈을 판매할 것입니다.",
-        "description": "핵심 내용트럼프는 책상에 있는 칩 수출 청구서로 인해 칩 재고가 급격히 하락할 수 있다고 경고했으며 Jefferies는 Nvidia의 지분을 최대 440억 달러까지 투자했습니다.",
-        "url": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j&.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/24 22:01",
-        "score": 1
-      },
-      {
-        "title": "반도체로 '경제 회춘'…투자국가 대전환",
+        "title": "개미들 '삼성전자' 살 때, 외국인은 '이 종목' 샀다",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026122413541",
+        "url": "https://www.hankyung.com/article/202612241222i",
         "source": "hankyung.com",
-        "publishedAt": "12/24 17:42",
-        "score": 1
-      }
-    ],
-    "bonds": [
-      {
-        "title": "Coinbase는 Stablecoin 예측을 60% 줄였습니다. 이제 더 높은 국채 수익률이 투자자의 달러를 놓고 경쟁하고 있습니다.",
-        "description": "코인베이스는 높은 수익률이 뛰어난 스테이블코인 공급 감소의 일부 원인이라고 말했습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-cuts-stablecoin-forecast-higher-treasury-yields-are-vying-for-investors-dollars/cNdk8uERaJR?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/24 18:34",
-        "score": 8
+        "publishedAt": "12/25 16:30",
+        "score": 5
       },
       {
-        "title": "재무부가 최종 확정한 GENIUS Act 규정에 따라 100억 달러의 손실이 발생함",
-        "description": "재무부의 최종 GENIUS Act 규칙은 스테이블코인 발행자가 어떻게 주 규제 기관과 협력할 수 있는지, 그리고 그 경로가 끝나는 곳을 보여줍니다.",
-        "url": "https://www.thestreet.com/crypto/policy/treasurys-finalized-genius-act-rule-has-a-10-billion-catch?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/24 07:32",
+        "title": "실적 부진에도 주가 뛴 현대차그룹주, 현 시점 투자전략은",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612241063i",
+        "source": "hankyung.com",
+        "publishedAt": "12/25 17:00",
         "score": 3
       }
     ],
+    "macro": [],
+    "bonds": [],
     "commodities": [
       {
-        "title": "공급 우려 완화로 원유 가격 하락",
-        "description": "2월 WTI 원유(CLG27)는 목요일에 -0.36(-0.44%) 하락세로 마감했고, 2월 RBOB 휘발유(RBG27)는 -0.0580(-2.34%) 하락세로 마감했습니다. 원유",
-        "url": "https://www.barchart.com/story/news/9431552/easing-supply-concerns-knock-crude-oil-prices-lower?.tsrc=rss",
+        "title": "뉴몬트(NEM)는 금 가격 반등과 마진 논쟁으로 인해 63% 과대평가될 수 있습니다.",
+        "description": "투자자들이 기록적인 영업 마진을 재확인하는 동안 금 가격이 최근 저점에서 반등하여 주가가 상승한 후 뉴몬트(NEM)가 다시 초점을 맞췄습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-nem-could-63-overvalued-070908295.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 04:43",
-        "score": 10
-      },
-      {
-        "title": "중동을 통한 공급 흐름으로 원유 가격 압박",
-        "description": "2월 WTI 원유(CLG27)는 오늘 -0.44(-0.54%) 하락했고, 2월 RBOB 휘발유(RBG27)는 -0.0337(-1.36%) 하락했습니다. 원유 및 휘발유 가격",
-        "url": "https://www.barchart.com/story/news/9429680/crude-oil-prices-pressured-as-supplies-flow-through-the-middle-east?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 01:24",
-        "score": 10
-      },
-      {
-        "title": "주가 강세와 원유 약세로 달러 하락",
-        "description": "오늘 달러 지수(DXY00)는 -0.35% 하락했습니다. 오늘날 달러화는 강한 주식시장이 달러 유동성에 대한 수요를 약화시키면서 압박을 받고 있습니다. 또한",
-        "url": "https://www.barchart.com/story/news/9428972/dollar-falls-on-stock-strength-and-crude-oil-weakness?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 00:33",
+        "publishedAt": "12/25 16:09",
         "score": 5
       },
       {
-        "title": "2026년 12월 24일 오늘의 금 가격: 실시간 현물 환율 및 과거 차트",
-        "description": "매일 업데이트되는 금 가격.",
-        "url": "https://nypost.com/business/gold-price-today-dec-24-2026-live-spot-rate-and-historical-chart/?.tsrc=rss",
+        "title": "금 가격 반등은 뉴몬트(NEM)의 게임 체인저가 될 수 있습니다.",
+        "description": "뉴몬트는 4회 연속 하락세로 금 가격이 하락한 후 금 가격이 온스당 3,600달러 위로 다시 상승하면서 상승세를 보였습니다. Bullio의 움직임",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/24 23:31",
+        "publishedAt": "12/25 14:11",
         "score": 5
       },
       {
-        "title": "달러 약세로 금 가격 상승, 투자자들은 미국 인플레이션 전망 평가",
-        "description": "Investing.com -- 금 가격은 미국 달러 약세로 인해 회복세를 이어가며 목요일 상승세를 보였으며, 투자자들은 미국 경제에 대한 강세를 평가했습니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-u-spending-040802181.html?.tsrc=rss",
+        "title": "나이지리아가 석유 강국이자 청정 에너지 리더가 될 수 있을까요?",
+        "description": "나이지리아는 재생에너지 전환을 위한 충분한 자금을 확보하기 위해 고군분투하는 동시에 석유 생산 및 정제의 대대적인 확장을 추구하고 있습니다.",
+        "url": "https://finance.yahoo.com/energy/articles/nigeria-become-oil-powerhouse-clean-200000833.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/24 13:08",
-        "score": 5
+        "publishedAt": "12/26 05:00",
+        "score": 3
+      },
+      {
+        "title": "Bloom Energy는 Jefferies가 SpaceX를 핵심 동력 촉매자로 부르면서 올해 144% 상승했습니다. BE 주식이 2027년에 250달러에 도달할 수 있을까요?",
+        "description": "소문에 따르면 SpaceX의 전력 주문으로 인해 Bloom Energy가 AI 거래에서 가장 큰 투자 대상이 되었고 연료 전지 경쟁업체는 침몰했습니다. 집회 뒤에는 처벌하는 발이 앉아 있습니다.",
+        "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/26 02:05",
+        "score": 3
+      },
+      {
+        "title": "AI 컴퓨팅이 기업이 석유나 쌀처럼 헤지하는 상품이 될 수 있는 방법",
+        "description": "Franklin Crypto의 책임자인 Chris Perkins는 AI가 컴퓨팅이라는 상품에서 실행된다고 말합니다. 그는 Zero Knowledge Group 창립자 Austin Campbell에게 자신이 기대하는 이유를 말합니다.",
+        "url": "https://unchainedcrypto.com/how-ai-compute-could-become-a-commodity-that-companies-hedge-like-oil-or-rice/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/25 11:15",
+        "score": 3
       }
     ],
     "fx": [
       {
-        "title": "미국 달러 가격 예측: DXY는 106.66 미만 보유, EUR/USD 가드 1.0656, GBP/USD 정지",
-        "description": "미국 달러 가격 예측: DXY는 1월 인상 확률이 85%에 도달하면서 105.80 이상을 유지하고 EUR/USD는 1.0656을 지키고 GBP/USD는 추세선을 1.2 아래로 테스트합니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065102839.html?.tsrc=rss",
+        "title": "달러 지수 연속 상승이 끝난 후 비트코인은 어떻게 되나요?",
+        "description": "달러지수는 8주 연속 행진을 마감했다. 비트코인은 이전 세 번의 연속 연속 중 하나 후에 반등했고 나머지 두 번의 연속 이후에는 하락했습니다.",
+        "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/24 15:51",
-        "score": 7
+        "publishedAt": "12/25 13:24",
+        "score": 6
       },
       {
-        "title": "중국 무역 휴전으로 인해 위안화 가치가 상승하고 인플레이션으로 인해 손실이 제한되면서 달러 가치가 하락했습니다.",
-        "description": "Investing.com - 미국-베이징 무역 휴전 연장으로 중국 위안화가 강세를 보이면서 목요일 미국 달러가 하락세를 보였습니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-gain-dollar-retreats-052655702.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/24 14:26",
-        "score": 4
-      },
-      {
-        "title": "상승할 예정이 아니었지만 2026년에 상승한 암호화폐",
-        "description": "스콧 멜커(Scott Melker)는 스테이블코인의 성공과 성장을 포함하여 2026년 암호화폐 세계에서 볼 수 있는 7가지 가장 큰 추세에 대해 논의합니다. \"데일리 W",
-        "url": "https://finance.yahoo.com/video/cryptocurrency-wasnt-supposed-did-2026-180000233.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 03:00",
+        "title": "中, 기업 해외 송금 빗장 푼다…月 20만달러까지 허용",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122524381",
+        "source": "hankyung.com",
+        "publishedAt": "12/25 18:06",
         "score": 3
       },
       {
-        "title": "중국 무역, 석유 전망 상승으로 월스트리트 프리벨 상승; 아시아, 유럽 위로",
-        "description": "월스트리트 선물은 수요일 중국과 미국에 이어 목요일 프리 벨이 다소 높게 나타났습니다.",
-        "url": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html?.tsrc=rss",
+        "title": "금과 더 부드러운 달러로 인해 이 3가지 펀드가 생각보다 더 이상하게 매치됩니다",
+        "description": "금 가격이 움직일 때 금속과 광부에 연결된 세 가지 펀드가 어떻게 그렇게 다르게 반응할 수 있으며, 자신의 목적에 맞지 않는 펀드를 소유하지 않는 방법은 무엇입니까?",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-softer-dollar-3-funds-120912193.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/24 20:13",
-        "score": 3
-      },
-      {
-        "title": "주식 반등과 원유 가격 하락으로 달러 하락",
-        "description": "달러지수(DXY00)는 목요일에 -0.24% 하락했다. 목요일 강한 주식시장이 달러 유동성에 대한 수요를 잠식하면서 달러는 압박을 받았습니다.",
-        "url": "https://www.barchart.com/story/news/9431616/dollar-slips-as-stocks-rally-and-crude-prices-fall?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 04:57",
+        "publishedAt": "12/25 21:09",
         "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "오늘, 12월 24일 주식 시장: 무역 긴장 완화로 산타클로스 랠리가 촉발되면서 주가는 계속 상승",
-        "description": "미중 무역긴장 완화와 인공지능(AI)에 대한 새로운 낙관론이 단축 기간 중 주요 지수를 끌어올리면서 월스트리트는 계속 상승세를 이어갔다.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/?.tsrc=rss",
+        "title": "싱가포르는 48억 달러 규모의 Nvidia 칩을 구매한 Megaspeed를 청구할 예정입니다. 상원 의원은 1월까지 Nvidia의 세금 답변을 원합니다",
+        "description": "주요 내용Megaspeed는 4달러를 구입한 싱가포르 클라우드 회사입니다. New York Times에 따르면 2024년 6월부터 2025년 6월까지 80억 개의 Nvidia 칩이 판매됩니다.",
+        "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 06:57",
-        "score": 4
+        "publishedAt": "12/26 03:36",
+        "score": 3
       },
       {
-        "title": "엔비디아가 아닙니다. 브로드컴이 아닙니다. 이 주식은 AI 칩 전쟁에서 어느 쪽이든 지급됩니다.",
-        "description": "모든 주요 기업은 이 강력한 기술 주식을 사용합니다.",
-        "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
+        "title": "워렌 버핏은 이것이 대부분의 사람들에게 가장 좋은 투자이며 월 500달러를 170만 달러로 바꿀 수 있다고 말했습니다.",
+        "description": "버핏은 대부분의 사람들이 자신처럼 주식을 선택해서는 안 된다고 믿었습니다. 대신에 이와 같은 저비용 인덱스 펀드를 시도해 보세요.",
+        "url": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 06:20",
+        "publishedAt": "12/26 04:50",
         "score": 1
       },
       {
-        "title": "업데이트: 중국 무역 휴전 연장으로 크리스마스 랠리가 촉발되면서 미국 주가지수는 상승 마감",
-        "description": "(최신 금융정보 및 유가, 세계시장 업데이트, 기업정보 업데이트)",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-181839156.html?.tsrc=rss",
+        "title": "전략가는 S&P 500이 3월 최저치로 15% 하락할 수 있다고 경고합니다",
+        "description": "지수는 7번의 세션 동안 상승했지만 한 베테랑 전략가는 금리 상승, 경기 둔화, 수익 등 함정이 형성되고 있다고 봅니다.",
+        "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 03:18",
+        "publishedAt": "12/26 03:32",
         "score": 1
       },
       {
-        "title": "미국 주식 지수는 미국과 중국의 무역 휴전 이후 상승세로 마감했습니다.",
-        "description": "미국 주가지수는 트럼프 대통령이 미국이 \"더 이상 위험을 피할 계획\"이라고 밝힌 이후 상승세로 마감했다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-higher-180224947.html?.tsrc=rss",
+        "title": "의견: Gary Gensler에 따르면 AI의 Capex 붐은 아마도 2027년 말까지 \"최고점\"이 될 것입니다. 이는 Nvidia 보유자에 대한 경고입니다.",
+        "description": "주요 시사점 전 SEC 의장 Gary Gensler는 AI 지출 붐이 아마도 2027년 말에 정점에 이를 것이며 주식 시장은 일반적으로 2027년 말에 정점에 이를 것이라고 말했습니다.",
+        "url": "https://www.tikr.com/blog/opinion-ais-capex-boom-will-probably-crest-by-end-of-2027-per-gary-gensler-thats-a-warning-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261225-m3rw5mf8&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 03:02",
+        "publishedAt": "12/26 02:55",
         "score": 1
       },
       {
-        "title": "12월 24일 정오: 미중 무역 휴전 연장에 대한 시장 반등",
-        "description": "2026년 12월 24일, 연휴가 시작되기 전에 더 넓은 시장이 상승하면서 주식은 상승폭을 늘렸습니다.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
+        "title": "ServiceNow 대 Palantir: 2027년에는 어느 AI 소프트웨어 주식이 더 나은 투자입니까?",
+        "description": "ServiceNow는 연간 46억 달러의 무료 현금 흐름과 함께 강력한 매출 성장을 이루고 있으며 Palantir는 50%가 넘는 순마진을 자랑합니다.",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 02:40",
+        "publishedAt": "12/26 01:28",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "SpaceX의 Starship Double Catch가 소매 강세를 이겼지만 ASTS는 주간 이익을 주도했습니다. SPCX는 RKLB, RDW 및 LUNR 슬라이드로 VOYG를 넘어섰습니다.",
-        "description": "SPCX는 6개 주식 중 '매우 낙관적인' 소매 심리를 보인 유일한 주식이었고, VOYG는 '매우 높은' 메시지 볼륨을 기록했으며 LUNR은 그대로 유지되었습니다.",
-        "url": "https://stocktwits.com/news-articles/markets/equity/spacex-starship-double-catch-retail-bulls-asts-leads-weekly-gains-spcx-edges-past-voyg-rklb-rdw-lunr-slide/cNdkWIcRa7J?.tsrc=rss",
+        "title": "2,500억 달러 규모의 Nvidia 수요 보고서 이후 주목해야 할 3가지 AI 칩 주식",
+        "description": "SpaceX가 2027년에 약 2,500억 달러 규모의 Nvidia 칩을 구매할 것으로 예상되면서 AI 인프라는 스토리라인에서 쇼핑 목록으로 바뀌었습니다.",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/24 11:56",
-        "score": 12
-      },
-      {
-        "title": "엔비디아가 아닙니다. 브로드컴이 아닙니다. 이 주식은 AI 칩 전쟁에서 어느 쪽이든 지급됩니다.",
-        "description": "모든 주요 기업은 이 강력한 기술 주식을 사용합니다.",
-        "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/25 06:20",
+        "publishedAt": "12/26 05:09",
         "score": 10
       },
       {
-        "title": "AI 칩 수요로 인한 주가 급등으로 Nvidia Corp.(NVDA)의 비중축소 포지션 하락",
-        "description": "투자운용사 파르나서스 인베스트먼트(Parnassus Investments)가 '파르나서스 성장 주식 펀드'에 대한 2026년 3분기 투자자 서신을 공개했다. 레트",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
+        "title": "Cathie Wood는 TSMC 주식을 늘리고 인류 지분을 줄였습니다.",
+        "description": "ARK Invest의 일일 거래 공개에 따르면 Cathie Wood의 회사는 약 900만 달러 상당의 Taiwan Semiconductor Manufacturing(TSM) 주식을 추가했습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/25 01:27",
-        "score": 10
-      },
-      {
-        "title": "오늘, 12월 23일 주식 시장: 보고된 Nvidia 칩 거래 협상에서 우주 탐사 기술 상승",
-        "description": "2026년 12월 23일 오늘, Starship의 완전한 복구와 새로운 분석가 업그레이드로 재사용성에 대한 관심이 계속 높아지면서 주가가 상승했습니다.",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/24 07:29",
-        "score": 9
-      },
-      {
-        "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026122413461",
-        "source": "hankyung.com",
-        "publishedAt": "12/24 17:57",
+        "publishedAt": "12/25 07:10",
         "score": 8
+      },
+      {
+        "title": "로켓 연구소가 일찍 문을 닫았지만 여전히 피를 흘리고 있습니다. SpaceX 라이벌을 파격적인 가격으로 구매하는 것을 멈출 수 없는 이유",
+        "description": "Rocket Lab은 방금 블록버스터 인수를 마감하고 기록적인 잔고를 게시했지만 여전히 주가가 하락하는 것을 지켜보았습니다. 한 투자자는 시장이 스파 가격을 잘못 책정하는 것을 보고 있습니다.",
+        "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-closed-early-and-still-bleeds-why-i-cant-stop-buying-a-spacex-rival-at-fire-sale-prices/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/26 02:17",
+        "score": 7
+      },
+      {
+        "title": "로켓 연구소 vs. SpaceX: 35억 7천만 달러 규모의 주문장 vs. 발사 독점 - 어느 궤도 베팅이 연체금을 처벌합니까?",
+        "description": "한 회사는 로켓을 배급하고 가격을 인상하고 있으며 단일 연료 탱크 테스트로 내년이 결정됩니다. 다른 하나는 이미 이익을 내고 l을 지출합니다.",
+        "url": "https://247wallst.com/investing/2026/12/25/rocket-lab-vs-spacex-3-57b-order-book-vs-launch-monopoly-which-orbit-bet-punishes-late-money/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/25 22:38",
+        "score": 7
+      },
+      {
+        "title": "Bloom Energy는 Jefferies가 SpaceX를 핵심 동력 촉매자로 부르면서 올해 144% 상승했습니다. BE 주식이 2027년에 250달러에 도달할 수 있을까요?",
+        "description": "소문에 따르면 SpaceX의 전력 주문으로 인해 Bloom Energy가 AI 거래에서 가장 큰 투자 대상이 되었고 연료 전지 경쟁업체는 침몰했습니다. 집회 뒤에는 처벌하는 발이 앉아 있습니다.",
+        "url": "https://247wallst.com/investing/2026/12/25/bloom-energy-is-up-144-this-year-as-jefferies-calls-spacex-a-key-power-catalyst-can-be-stock-hit-250-in-2027/?.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/26 02:05",
+        "score": 6
       }
     ]
   }
