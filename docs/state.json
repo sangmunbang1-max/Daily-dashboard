@@ -1,5 +1,5 @@
 {
-  "updated_kst": "2026-12-25 23:59 KST",
+  "updated_kst": "2026-12-26 11:01 KST",
   "macro": {
     "us10y": 5.02,
     "us10y_1d_bp": 0.0,
@@ -33,7 +33,7 @@
     "zq_price": 95.93,
     "implied_rate": 4.07,
     "dff": 4.14,
-    "as_of": "2026-12-25 23:59 KST",
+    "as_of": "2026-12-26 11:01 KST",
     "source": "ZQ Futures + FRED DFF"
   },
   "us_results": {
@@ -53,7 +53,7 @@
         "trend": {
           "close": 740.22998046875,
           "ma50": 736.44755859375,
-          "ma200": 732.8496755981446,
+          "ma200": 732.8496752929688,
           "ret20": 3.6198291663868565,
           "max_score": 35
         },
@@ -103,7 +103,7 @@
         "trend": {
           "close": 680.8400268554688,
           "ma50": 671.7640905761718,
-          "ma200": 686.628810119629,
+          "ma200": 686.6288107299805,
           "ret20": 7.587304082718194,
           "max_score": 30
         },
@@ -142,7 +142,7 @@
     "KOSPI": {
       "asset": "KOSPI",
       "total_score": 72,
-      "signal": "매수",
+      "signal": "보유",
       "original_signal": "매수",
       "module_scores": {
         "trend": 8,
@@ -191,15 +191,15 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": NaN,
-          "foreign_5d_bil": NaN,
-          "foreign_20d_bil": NaN,
-          "foreign_5d_ratio": NaN,
+          "foreign_1d_bil": -3987.3,
+          "foreign_5d_bil": -22456.2,
+          "foreign_20d_bil": -73700.7,
+          "foreign_5d_ratio": -1.32,
           "max_score": 20
         },
         "fx": {
-          "usdkrw": 1342.1400146484375,
-          "usdkrw_ret20": -0.10345988687464613,
+          "usdkrw": 1336.25,
+          "usdkrw_ret20": -0.5003813078267583,
           "max_score": 20
         },
         "oil": {
@@ -208,11 +208,14 @@
           "max_score": 10
         }
       },
-      "guardrail_reasons": []
+      "guardrail_reasons": [
+        "외국인 1일 순매도 → 매수 제한",
+        "5일·20일 누적 수급 동반 부진 → 매수 제한"
+      ]
     },
     "KOSDAQ": {
       "asset": "KOSDAQ",
-      "total_score": 74,
+      "total_score": 79,
       "signal": "보유",
       "original_signal": "매수",
       "module_scores": {
@@ -221,7 +224,7 @@
         "tactical": 12,
         "leadership": 1,
         "turnover": 8,
-        "flow": 0,
+        "flow": 5,
         "fx": 15,
         "oil": 8
       },
@@ -262,15 +265,15 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": NaN,
-          "foreign_5d_bil": NaN,
-          "foreign_20d_bil": NaN,
-          "foreign_5d_ratio": NaN,
+          "foreign_1d_bil": 401.4,
+          "foreign_5d_bil": -2650.6,
+          "foreign_20d_bil": -1235.3,
+          "foreign_5d_ratio": -0.37,
           "max_score": 18
         },
         "fx": {
-          "usdkrw": 1342.1400146484375,
-          "usdkrw_ret20": -0.10345988687464613,
+          "usdkrw": 1336.25,
+          "usdkrw_ret20": -0.5003813078267583,
           "max_score": 20
         },
         "oil": {
