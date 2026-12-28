@@ -1,5 +1,5 @@
 {
-  "updated_kst": "2026-12-26 11:01 KST",
+  "updated_kst": "2026-12-28 10:56 KST",
   "macro": {
     "us10y": 5.02,
     "us10y_1d_bp": 0.0,
@@ -8,13 +8,13 @@
     "curve_2s10s": 0.16999999999999993,
     "curve_2s10s_1d_bp": 1.0000000000000675,
     "curve_2s10s_5d_bp": 0.0,
-    "dxy": 106.05999755859375,
-    "dxy_1d": -0.29144042491645594,
-    "dxy_5d": 0.009424334321850303,
-    "dxy_ma20": 105.42050056457519,
-    "gold": 3646.699951171875,
-    "gold_1d": 0.7765393455282599,
-    "gold_5d": -2.3536695813706876,
+    "dxy": 106.23899841308594,
+    "dxy_1d": 0.16877320253878558,
+    "dxy_5d": -0.04798429015155925,
+    "dxy_ma20": 105.53195037841797,
+    "gold": 3629.0,
+    "gold_1d": -0.4853690023547741,
+    "gold_5d": -1.3295604459650612,
     "hy_oas": 3.55,
     "hy_oas_1d_bp": -3.000000000000025,
     "hy_oas_5d_bp": -34.00000000000003
@@ -23,17 +23,17 @@
     "meeting_date": "2027-01-27",
     "current_range": "400-425",
     "probabilities": {
-      "375-400": 28.0,
-      "400-425": 72.0
+      "400-425": 90.0,
+      "425-450": 10.0
     },
-    "ease_prob": 28.0,
-    "hold_prob": 72.0,
-    "hike_prob": 0.0,
+    "ease_prob": 0.0,
+    "hold_prob": 90.0,
+    "hike_prob": 10.0,
     "zq_ticker": "ZQ=F",
-    "zq_price": 95.93,
-    "implied_rate": 4.07,
+    "zq_price": 95.835,
+    "implied_rate": 4.165,
     "dff": 4.14,
-    "as_of": "2026-12-26 11:01 KST",
+    "as_of": "2026-12-28 10:56 KST",
     "source": "ZQ Futures + FRED DFF"
   },
   "us_results": {
@@ -53,7 +53,7 @@
         "trend": {
           "close": 740.22998046875,
           "ma50": 736.44755859375,
-          "ma200": 732.8496752929688,
+          "ma200": 732.8496746826172,
           "ret20": 3.6198291663868565,
           "max_score": 35
         },
@@ -103,7 +103,7 @@
         "trend": {
           "close": 680.8400268554688,
           "ma50": 671.7640905761718,
-          "ma200": 686.6288107299805,
+          "ma200": 686.6288122558594,
           "ret20": 7.587304082718194,
           "max_score": 30
         },
@@ -141,14 +141,14 @@
   "kr_results": {
     "KOSPI": {
       "asset": "KOSPI",
-      "total_score": 72,
+      "total_score": 66,
       "signal": "보유",
-      "original_signal": "매수",
+      "original_signal": "보유",
       "module_scores": {
         "trend": 8,
         "vkospi": 8,
-        "tactical": 17,
-        "leadership": 6,
+        "tactical": 14,
+        "leadership": 3,
         "turnover": 10,
         "flow": 0,
         "fx": 15,
@@ -156,10 +156,10 @@
       },
       "module_meta": {
         "trend": {
-          "close": 5246.43017578125,
-          "ma50": 5298.879580078125,
-          "ma200": 6481.650974121094,
-          "ret20": 11.360568076597556,
+          "close": 5163.64990234375,
+          "ma50": 5288.79158203125,
+          "ma200": 6479.544873046875,
+          "ret20": 5.044464198143039,
           "max_score": 40
         },
         "vkospi": {
@@ -170,18 +170,18 @@
           "max_score": 27
         },
         "tactical": {
-          "dist20": 0.7210037479281395,
-          "ret10": -1.9558570501482242,
-          "above_5dma": 1,
+          "dist20": -1.1036118718085408,
+          "ret10": 1.9613705605633358,
+          "above_5dma": 0,
           "two_of_three_up": 1,
           "max_score": 17
         },
         "leadership": {
-          "bucket": "kosdaq_weak",
-          "approx_pct": 28.0,
-          "rel": 0.14052030728855902,
-          "rel_ma20": 0.14077594664561327,
-          "rel_ret20": 0.962414669249112,
+          "bucket": "neutral",
+          "approx_pct": 50.0,
+          "rel": 0.14283888746784326,
+          "rel_ma20": 0.14070637638744482,
+          "rel_ret20": -0.9647107677483668,
           "max_score": 6
         },
         "turnover": {
@@ -191,20 +191,20 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": -3987.3,
-          "foreign_5d_bil": -22456.2,
-          "foreign_20d_bil": -73700.7,
-          "foreign_5d_ratio": -1.32,
+          "foreign_1d_bil": -469.8,
+          "foreign_5d_bil": -20250.9,
+          "foreign_20d_bil": -85795.1,
+          "foreign_5d_ratio": -1.19,
           "max_score": 20
         },
         "fx": {
-          "usdkrw": 1336.25,
-          "usdkrw_ret20": -0.5003813078267583,
+          "usdkrw": 1337.1800537109375,
+          "usdkrw_ret20": -0.4726336923976837,
           "max_score": 20
         },
         "oil": {
-          "wti": 80.93000030517578,
-          "wti_ret20": -3.2863288599078833,
+          "wti": 80.56999969482422,
+          "wti_ret20": -3.0211869052851226,
           "max_score": 10
         }
       },
@@ -215,14 +215,14 @@
     },
     "KOSDAQ": {
       "asset": "KOSDAQ",
-      "total_score": 79,
-      "signal": "보유",
+      "total_score": 84,
+      "signal": "매수",
       "original_signal": "매수",
       "module_scores": {
         "trend": 22,
         "vkospi": 8,
         "tactical": 12,
-        "leadership": 1,
+        "leadership": 6,
         "turnover": 8,
         "flow": 5,
         "fx": 15,
@@ -230,10 +230,10 @@
       },
       "module_meta": {
         "trend": {
-          "close": 737.22998046875,
-          "ma50": 717.4788037109375,
-          "ma200": 902.2166015625,
-          "ret20": 12.432318519525886,
+          "close": 737.5700073242188,
+          "ma50": 716.3346032714844,
+          "ma200": 900.1311013793945,
+          "ret20": 4.031088941099981,
           "max_score": 36
         },
         "vkospi": {
@@ -244,18 +244,18 @@
           "max_score": 27
         },
         "tactical": {
-          "dist20": 0.5847614666298018,
-          "ret10": 0.47016149719703026,
+          "dist20": 0.43533736816532276,
+          "ret10": 4.194214024497178,
           "above_5dma": 0,
           "two_of_three_up": 0,
           "max_score": 17
         },
         "leadership": {
-          "bucket": "weak",
-          "approx_pct": 28.0,
-          "rel": 0.14052030728855902,
-          "rel_ma20": 0.14077594664561327,
-          "rel_ret20": 0.962414669249112,
+          "bucket": "neutral",
+          "approx_pct": 50.0,
+          "rel": 0.14283888746784326,
+          "rel_ma20": 0.14070637638744482,
+          "rel_ret20": -0.9647107677483668,
           "max_score": 12
         },
         "turnover": {
@@ -265,26 +265,24 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": 401.4,
-          "foreign_5d_bil": -2650.6,
-          "foreign_20d_bil": -1235.3,
-          "foreign_5d_ratio": -0.37,
+          "foreign_1d_bil": 944.6,
+          "foreign_5d_bil": -2499.8,
+          "foreign_20d_bil": -3244.4,
+          "foreign_5d_ratio": -0.35,
           "max_score": 18
         },
         "fx": {
-          "usdkrw": 1336.25,
-          "usdkrw_ret20": -0.5003813078267583,
+          "usdkrw": 1337.1800537109375,
+          "usdkrw_ret20": -0.4726336923976837,
           "max_score": 20
         },
         "oil": {
-          "wti": 80.93000030517578,
-          "wti_ret20": -3.2863288599078833,
+          "wti": 80.56999969482422,
+          "wti_ret20": -3.0211869052851226,
           "max_score": 10
         }
       },
-      "guardrail_reasons": [
-        "코스닥 리더십 약세 → 매수 제한"
-      ]
+      "guardrail_reasons": []
     }
   }
 }
