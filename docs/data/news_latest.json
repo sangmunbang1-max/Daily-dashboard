@@ -1,261 +1,229 @@
 {
-  "generated_at_kst": "2026-12-27 10:45 KST",
-  "period": "12/26 07:00 ~ 12/27 07:00 KST",
+  "generated_at_kst": "2026-12-28 11:15 KST",
+  "period": "12/27 07:00 ~ 12/28 07:00 KST",
   "news": {
     "us_market": [
       {
-        "title": "2027년 도널드 트럼프 대통령 하에서 주식시장이 붕괴될 것인가? 역사는 불쾌한 대답으로 가득 차 있습니다.",
-        "description": "주식시장에 역사적 역풍이 가중되고 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/will-stock-market-crash-under-donald-trump-in-2027-history-weighs-in-with-unpleasant-answer/?.tsrc=rss",
+        "title": "2027년 주식시장은 붕괴될 것인가? 역사가 말하는 것.",
+        "description": "일부 투자자들은 시장 붕괴를 예상하고 있지만 나는 그것에 베팅하지 않을 것입니다.",
+        "url": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/26 23:21",
+        "publishedAt": "12/28 02:05",
         "score": 9
       },
       {
-        "title": "예측: 약세장이 다가오고 있습니다. 100년의 시장 역사를 통해 모든 투자자가 지금 해야 할 일을 알려드립니다.",
-        "description": "다음 약세장을 환영하는 사례가 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/prediction-a-bear-market-is-coming-heres-what-100-years-of-market-history-says-every-investor-should-do-now/?.tsrc=rss",
+        "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122741301",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 17:21",
+        "score": 8
+      },
+      {
+        "title": "대부분의 투자자가 잠든 동안 S&P 500은 2026년에 모든 이익을 얻었습니다.",
+        "description": "S&P 500은 2026년 거래 시간 외에 모두 상승했습니다. 우리는 33년간의 데이터를 분석하여 이것이 2027년을 맞이하는 투자자들에게 어떤 의미인지 알아냈습니다.",
+        "url": "https://beincrypto.com/sp500-overnight-gains-stock-market-2026/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 03:05",
+        "publishedAt": "12/28 06:53",
         "score": 6
       },
       {
-        "title": "지역 은행 주식은 KRE 20년 역사상 S&P 500 대비 가장 약한 지점에 도달했습니다.",
-        "description": "은행 이익은 증가하고 있으며 대출은 수년 만에 가장 빠른 속도로 증가하고 있지만 지역 은행 주가는 시장 대비 계속 하락하고 있습니다. 균일한 수확량 c",
-        "url": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss",
+        "title": "S&P 500은 2026년을 \"나쁜\" 해로 끝낼 것인가, 아니면 \"정상적인\" 해로 끝낼 것인가? 역사는 투자자를 위한 한 가지 중요한 교훈을 보여줍니다.",
+        "description": "몇 주 전만 해도 S&P 500은 2026년 수익률이 거의 0%에 가까운 좋지 않은 한 해를 맞이하는 것처럼 보였습니다. 그러나 갑자기 주식 시장은 놀라울 정도로 좋지 않은 모습을 보이고 있습니다.",
+        "url": "https://www.fool.com/investing/2026/12/27/will-the-s-and-p-500-end-2026-as-a-bad-year-or-a-normal-year-history-shows-1-important-lesson-for-investors/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 02:43",
+        "publishedAt": "12/28 06:50",
         "score": 6
       },
       {
-        "title": "올해 S&P 500 주식 중 41%가 국채를 이길 수 없었습니다.",
-        "description": "3개월치 정부 법안만 보유하고 있는 펀드가 가장 축하하는 일부를 포함해 올해 시장의 큰 부분을 조용히 당황하게 만들었습니다.",
-        "url": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+        "title": "3 미국 은행 주식은 연준 금리 상승을 위해 만들어졌습니다.",
+        "description": "연준 관계자들은 장기적으로 금리가 더 높아질 것이라는 점을 다시 한번 암시하고 있으며, 인플레이션은 여전히 ​​목표치를 상회하고 있으며 달러 강세는 조용히 승자를 재편하고 있습니다.",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-bank-stocks-built-190716515.html?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 00:08",
+        "publishedAt": "12/28 04:07",
         "score": 6
-      },
-      {
-        "title": "SpaceX는 2조 달러의 가치가 있지만 S&P 500에는 포함되어 있지 않습니다. 진입하기 위해 필요한 사항은 다음과 같습니다.",
-        "description": "SpaceX는 이미 Nasdaq-100에 포함되어 있지만 S&P 500은 이를 기다리고 있습니다. 마침내 자격을 얻을 수 있었던 때는 다음과 같습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 05:05",
-        "score": 5
       }
     ],
     "kr_market": [
       {
-        "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
-        "description": "",
-        "url": "https://www.hankyung.com/article/202612240831i",
-        "source": "hankyung.com",
-        "publishedAt": "12/26 12:30",
+        "title": "SK하이닉스는 삼성전자의 3월 시작 발표 이전에 HBM4E 양산을 시작했다. 그렇다면 마이크론은 어디로 가는가?",
+        "description": "핵심 내용SK하이닉스는 HBM4E 양산을 시작했다고 27일 밝혔다.",
+        "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/28 04:37",
         "score": 5
       },
       {
-        "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
-        "description": "",
-        "url": "https://www.hankyung.com/article/2026122630247",
-        "source": "hankyung.com",
-        "publishedAt": "12/26 11:33",
+        "title": "SK하이닉스, AI 메모리 선두 굳혔다. 주식은 매수인가?",
+        "description": "SK하이닉스 주가는 평균 목표치의 절반 수준에서 거래되고 있다. 분석가들이 매수라고 말하는 이유와 삼성이 여전히 앞서나갈 수 있는 이유를 알아보세요.",
+        "url": "https://beincrypto.com/sk-hynix-stock-ai-memory-lead/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "source": "finance.yahoo.com",
+        "publishedAt": "12/28 04:00",
         "score": 5
       },
       {
-        "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
+        "title": "삼성전자 반도체부문 임직원 개인정보 유출",
         "description": "",
-        "url": "https://www.hankyung.com/article/202612252526i",
+        "url": "https://www.hankyung.com/article/2026122742891",
         "source": "hankyung.com",
-        "publishedAt": "12/26 09:00",
+        "publishedAt": "12/27 20:35",
         "score": 5
       },
       {
-        "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
+        "title": "현대차그룹ETF 뜀박질…아틀라스 호재 올라탔다",
         "description": "",
-        "url": "https://www.hankyung.com/article/2026122411216",
+        "url": "https://www.hankyung.com/article/2026122741021",
         "source": "hankyung.com",
-        "publishedAt": "12/26 17:00",
+        "publishedAt": "12/27 17:21",
         "score": 3
       },
       {
-        "title": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
+        "title": "네이버 '버드' 초반 흥행…피클·뮤즈에 도전장",
         "description": "",
-        "url": "https://www.hankyung.com/article/202612241290i",
+        "url": "https://www.hankyung.com/article/2026122741061",
         "source": "hankyung.com",
-        "publishedAt": "12/26 08:00",
+        "publishedAt": "12/27 17:18",
         "score": 3
       }
     ],
     "macro": [
       {
-        "title": "경기 침체가 다가오고 있다면, 역사는 이것이 지금 당장 할 수 있는 최선의 투자 조치라고 말합니다.",
-        "description": "불황에는 일반적으로 약세장이 동반되며, 가장 좋은 방법은 두 가지 모두를 미리 준비하는 것입니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 05:50",
+        "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122741301",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 17:21",
         "score": 5
       }
     ],
     "bonds": [
       {
-        "title": "올해 S&P 500 주식 중 41%가 국채를 이길 수 없었습니다.",
-        "description": "3개월치 정부 법안만 보유하고 있는 펀드가 가장 축하하는 일부를 포함해 올해 시장의 큰 부분을 조용히 당황하게 만들었습니다.",
-        "url": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 00:08",
+        "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122741311",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 17:22",
         "score": 3
       }
     ],
     "commodities": [
       {
-        "title": "금 재활용 시장 규모는 2033년까지 19억 4천만 달러에 달할 것이며 금 가격 변동성 및 규정 준수 기반 추적 가능성이 2차 회복을 촉진함에 따라 CAGR 5.5% 성장할 것입니다 - 검증된 시장 조사",
-        "description": "글로벌 금 재활용 시장은 산업 구매자, 보석 제조업체 및 전자 제품 생산자가 점점 더 보안으로 전환함에 따라 꾸준히 확장되고 있습니다.",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-recycling-market-size-reach-043100651.html?.tsrc=rss",
+        "title": "쿠바에 대한 미국의 공격으로 유가가 상승할 것인가? 알아야 할 모든 것",
+        "description": "미국이 베네수엘라와 이란을 공격한 이후 유가가 상승했다. 쿠바에 대한 미국의 공격이 원유와 휘발유에 어떤 의미를 가질 수 있는지 알아보세요.",
+        "url": "https://beincrypto.com/us-attack-cuba-oil-prices/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/26 13:31",
-        "score": 6
+        "publishedAt": "12/27 22:01",
+        "score": 5
       },
       {
-        "title": "이번 주 에너지 연료 주가가 14.2% 상승한 이유",
-        "description": "투자자들이 이 주식으로 포트폴리오를 강화하는 데 관심을 갖는 것은 희토류 원소에만 초점을 맞추는 것이 아닙니다.",
-        "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-energy-fuels-stock-rocketed-14-2-higher-this-week/?.tsrc=rss",
+        "title": "에너지 주식은 43% 상승했지만 여전히 가장 저렴합니다",
+        "description": "당신은 올해 주유소에서 그것을 느꼈습니다. 석유주들도 좋은 의미로 이를 느꼈습니다.",
+        "url": "https://www.trefis.com/stock/xle/articles/638666/energy-stocks-are-up-43-and-still-the-cheapest/2026-12-27?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 06:05",
-        "score": 4
-      },
-      {
-        "title": "Chevron 대 Enbridge: 2027년에는 어느 에너지 주식이 더 나은 매수인가요?",
-        "description": "Chevron의 Hess 거래와 Enbridge의 규제 파이프라인은 반대 방향으로 움직이며, 가치 평가 격차로 인해 어느 쪽이 귀하의 계획에 맞는지 결정할 수 있습니다.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/26/chevron-vs-enbridge-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 04:20",
+        "publishedAt": "12/28 00:55",
         "score": 3
       },
       {
-        "title": "에어택시 붐에는 많은 전력이 필요할 것이다. 이익을 얻을 수 있는 3가지 에너지 주식.",
-        "description": "Joby Aviation은 eVTOL 항공기의 낮은 배출량을 강조했지만 이는 전기를 사용하기 때문입니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/the-air-taxi-boom-will-need-a-lot-of-power-3-energy-stocks-that-could-benefit/?.tsrc=rss",
+        "title": "퇴직자를 위한 더 나은 배당금: Devon Energy vs. Kraft Heinz",
+        "description": "주요 내용Kraft Heinz의 수익률은 6.5%이고 Devon Energy의 수익률은 2입니다.",
+        "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-devon-energy-vs-kraft-heinz?ref=yahoofinancedividend&tlnk=yf-261227-pr786xj2&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 01:50",
-        "score": 3
-      },
-      {
-        "title": "Enbridge vs. Occidental Petroleum: 2027년에는 어느 에너지 주식이 더 나은 매수인가요?",
-        "description": "Enbridge의 액체 파이프라인은 광범위한 Canadian Mainline 시스템을 통한 배송의 약 70%를 처리합니다.",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/26/enbridge-vs-occidental-petroleum-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 00:40",
+        "publishedAt": "12/27 21:37",
         "score": 3
       }
     ],
     "fx": [
       {
-        "title": "달러 노출이 있는 Safran 주식과 Airbus 주식 유로존 투자자들은 주목해야 합니다",
-        "description": "AI 붐과 연계된 미국 달러의 강세는 자본을 월스트리트로 끌어들이고 있는 반면, 유로화 약세는 유로존 수출업체의 수입 방식을 조용히 재편하고 있습니다.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/safran-stock-airbus-shares-dollar-080630037.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/26 17:06",
-        "score": 4
+        "title": "환율·채권, 하이닉스 분기 배당…원·달러 환율 변수",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122741311",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 17:22",
+        "score": 8
       },
       {
-        "title": "Citi의 2027년 USD/JPY 예측: 주요 금리 동인 및 통화 목표",
-        "description": "Investing.com -- Citi Research의 애널리스트들은 연준이 2019년 1월 초까지 미국 달러가 155~165엔 범위 내에서 대부분 160엔 정도를 유지할 것으로 예상합니다.",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/citi-2027-usd-jpy-forecast-080352846.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/26 17:03",
-        "score": 4
+        "title": "강만수 \"외환위기는 숨겨진 축복…이젠 달러보다 리더십 필요\"",
+        "description": "",
+        "url": "https://www.hankyung.com/article/2026122741921",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 17:39",
+        "score": 6
       },
       {
-        "title": "'AI달러'가 유로화를 무너뜨리고 있다. 2027년에는 패리티가 가능할까요?",
-        "description": "2026년 유로화는 ECB의 세 차례 금리 인상에도 불구하고 2015년 이후 최악의 해인 달러 대비 9.1% 하락했습니다. 은행들이 2027년에 기대하는 바는 다음과 같습니다.",
-        "url": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/26 14:18",
-        "score": 4
+        "title": "사상 최대 경상수지 흑자는 강달러의 방파제인가?",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612238416i",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 15:00",
+        "score": 3
       },
       {
-        "title": "미국 달러의 8주 연속 상승세가 막 끝났습니다. 2022년 이후 최고의 해가 아직 다가오고 있습니다.",
-        "description": "워싱턴의 적자는 올해 달러 가치를 하락시켰어야 했습니다. 대신, 연준의 하이킹과 급격한 성장이 그것을 끌어올렸고, 그 법안은 쇼핑객들에게 닿았습니다.",
-        "url": "https://247wallst.com/investing/2026/12/26/the-u-s-dollars-8-week-winning-streak-just-ended-its-best-year-since-2022-is-still-within-reach/?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 00:33",
-        "score": 1
-      },
-      {
-        "title": "BTIG는 미국 달러와 실질 수익률을 귀금속 가격 상승의 잠재적 동인으로 식별합니다.",
-        "description": "BTIG 전략가 조나단 크린스키(Jonathan Krinsky)에 따르면 귀금속은 광범위한 하락 추세에도 불구하고 최근 회복세를 연장할 수 있다고 합니다.",
-        "url": "https://investorshub.advfn.com/market-news/article/42230/btig-identifies-us-dollar-and-real-yields-as-potential-drivers-of-further-precious-metals-gains?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/26 20:20",
+        "title": "지인 얼굴로 영상통화했는데 北 해커였다…AI로 가상화폐 4억불 탈취",
+        "description": "",
+        "url": "https://www.hankyung.com/article/202612273700i",
+        "source": "hankyung.com",
+        "publishedAt": "12/27 11:01",
         "score": 1
       }
     ],
     "geopolitics": [
       {
-        "title": "걸프전으로 인해 2026년 11월 러시아-중국 무역이 33.4% 증가한 2,718억 달러에 이르렀으며, 이는 모스크바의 베이징에 대한 의존도가 심화됨에 따라 이루어졌습니다.",
-        "description": "러시아와 중국의 무역은 전년 동기 대비 33.4% 증가한 $271를 기록했습니다.",
-        "url": "http://www.intellinews.com/gulf-war-lifts-russia-china-trade-33-4-to-271-8bn-in-11m26-as-moscows-reliance-on-beijing-deepens/?.tsrc=rss",
+        "title": "S&P 500의 751% 충격 승자는 워렌 버핏의 의지를 지지합니다",
+        "description": "예상치 못한 주가 상승은 그의 시대를 초월한 지혜를 입증합니다.",
+        "url": "https://www.thestreet.com/investing/stocks/sp-500-751-winner-moderna-warren-buffett-will-rule?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/26 22:51",
-        "score": 2
-      },
-      {
-        "title": "'이것을 추진하는 것은 실수입니다': Hugging Face CEO Clément Delangue는 Nvidia 거래에 대한 DOJ 조사를 요청한 Elizabeth Warren의 요청에 대응합니다.",
-        "description": "Quick Read Hugging Face CEO Clément Delangue는 Nvidia가 제안한 129억 3천만 달러 규모의 ACQ에 대한 DOJ의 조사를 요청한 Elizabeth Warren 상원의원의 요청에 대해 반발했습니다.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
-        "source": "finance.yahoo.com",
-        "publishedAt": "12/27 04:00",
+        "publishedAt": "12/28 04:03",
         "score": 1
       },
       {
-        "title": "Okta 대 Palantir Technologies: 2027년에는 어떤 인프라 소프트웨어 주식이 더 나은 구매입니까?",
-        "description": "Okta는 순손실에서 순익으로 전환한 반면 Palantir의 수익은 약 87% 증가했습니다. 그렇다면 2027년에 어떤 소프트웨어 주식이 귀하의 포트폴리오에 적합할까요?",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/26/okta-vs-palantir-technologies-which-infrastructure-software-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "title": "Palantir CEO Alex Karp는 부유한 미국인들에게 강력한 경고를 보냅니다.",
+        "description": "알렉스 카프(Alex Karp)는 미국의 가장 부유한 사람들에게 메시지를 전하고 있으며 주저하지 않습니다.",
+        "url": "https://www.thestreet.com/technology/palantir-alex-karp-warning-to-wealthy-americans-who-benefits-from-ai-boom?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/26 22:55",
+        "publishedAt": "12/27 08:07",
         "score": 1
       }
     ],
     "tech": [
       {
-        "title": "Taiwan Semiconductor(TSMC)는 Nvidia, AMD, Apple 및 Broadcom용 칩을 만듭니다. 그것이 초능력인 이유는 다음과 같습니다.",
-        "description": "Taiwan Semiconductor는 당신이 살 수 있는 최고의 AI 주식일 수 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+        "title": "SK하이닉스는 삼성전자의 3월 시작 발표 이전에 HBM4E 양산을 시작했다. 그렇다면 마이크론은 어디로 가는가?",
+        "description": "핵심 내용SK하이닉스는 HBM4E 양산을 시작했다고 27일 밝혔다.",
+        "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 05:35",
-        "score": 12
+        "publishedAt": "12/28 04:37",
+        "score": 13
       },
       {
-        "title": "Michael Burry는 일주일 이내에 Nvidia 지분을 매각하고 대신 이 AI 칩 주식에서 새로운 위치를 구축하고 있습니다.",
-        "description": "Michael Burry는 대부분의 AI 주식에 대해 약세를 보이고 있습니다. 이 칩 제조업체가 다른 점은 무엇입니까?",
-        "url": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss",
+        "title": "엔비디아가 아닙니다. 대만 세미가 아닙니다. 이 네덜란드 회사는 모든 AI 칩 뒤에 있는 기계를 제어합니다.",
+        "description": "어떤 AI 주식도 ASML이 갖고 있는 경쟁 우위를 갖고 있지 않습니다.",
+        "url": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 05:50",
+        "publishedAt": "12/28 02:50",
         "score": 10
       },
       {
-        "title": "SpaceX는 2조 달러의 가치가 있지만 S&P 500에는 포함되어 있지 않습니다. 진입하기 위해 필요한 사항은 다음과 같습니다.",
-        "description": "SpaceX는 이미 Nasdaq-100에 포함되어 있지만 S&P 500은 이를 기다리고 있습니다. 마침내 자격을 얻을 수 있었던 때는 다음과 같습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
+        "title": "예측: SpaceX가 Falcon 9를 폐기하면 Boeing에 대박이 창출될 것입니다",
+        "description": "스페이스X는 미국에서 유인 우주비행을 독점하고 있었는데 이제는 이를 보잉에 넘길 계획이다.",
+        "url": "https://www.fool.com/investing/2026/12/27/prediction-when-spacex-retires-the-falcon-9-it-will-create-a-bonanza-for-boeing/?.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 05:05",
+        "publishedAt": "12/28 06:35",
         "score": 6
       },
       {
-        "title": "25%와 50% 하락, 양자 컴퓨팅 리더인 Quantinuum과 IonQ는 2027년 말까지 이만큼 가치가 있을 수 있습니다",
-        "description": "IonQ와 Quantinuum은 2027년에 강력한 상승 잠재력을 가지고 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/down-25-and-50-quantum-computing-leaders-quantinuum-and-ionq-could-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+        "title": "Bernstein은 서버 CPU가 2030년까지 2,230억 달러(2026년의 3.5배)에 이를 것으로 예상합니다. 이는 AMD와 Arm에 좋은 소식입니다.",
+        "description": "주요 시사점Bernstein은 AI 데이터 센터가 GPU당 하나의 CPU로 전환함에 따라 서버 CPU가 2030년까지 2,230억 달러 규모의 시장이 될 것으로 예상합니다. 좋은 소식이군요",
+        "url": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/27 03:35",
-        "score": 5
+        "publishedAt": "12/28 04:01",
+        "score": 6
       },
       {
-        "title": "Quantinuum 대 IonQ: 어떤 양자 컴퓨팅 주식이 더 나은 구매인가요?",
-        "description": "둘 다 수익성이 없지만 둘 다 미국 정부와 수익성 있는 계약을 맺고 있습니다.",
-        "url": "https://www.fool.com/investing/2026/12/26/quantinuum-vs-ionq-which-quantum-computing-stock-is-the-better-buy/?.tsrc=rss",
+        "title": "머스크는 기하급수적 성장을 “우주에서 가장 강력한 힘”이라고 부릅니다. SpaceX의 수익 예측은 이에 달려 있습니다",
+        "description": "주요 내용Elon Musk는 크리스마스 날 SpaceX의 170 궤도에 대한 게시물에 답하면서 기하급수적 성장을 \"우주에서 가장 강력한 힘\"이라고 불렀습니다.",
+        "url": "https://www.tikr.com/blog/musk-calls-exponential-growth-the-most-powerful-force-in-the-universe-spacexs-revenue-forecasts-count-on-it?ref=yahoofinance&tlnk=yf-261227-8xq6f3wh&.tsrc=rss",
         "source": "finance.yahoo.com",
-        "publishedAt": "12/26 22:28",
-        "score": 5
+        "publishedAt": "12/28 02:20",
+        "score": 6
       }
     ]
   }
