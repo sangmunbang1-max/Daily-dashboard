@@ -1,5 +1,5 @@
 {
-  "updated_kst": "2026-12-30 11:27 KST",
+  "updated_kst": "2026-12-31 00:24 KST",
   "macro": {
     "us10y": 5.04,
     "us10y_1d_bp": 0.0,
@@ -8,75 +8,75 @@
     "curve_2s10s": 0.1900000000000004,
     "curve_2s10s_1d_bp": 0.0,
     "curve_2s10s_5d_bp": 1.9999999999999574,
-    "dxy": 106.77200317382812,
-    "dxy_1d": 0.34962560396085696,
-    "dxy_5d": 0.5764878396826711,
-    "dxy_ma20": 105.6591007232666,
-    "gold": 3560.0,
-    "gold_1d": -1.1961948457742233,
-    "gold_5d": -2.08751352848916,
-    "hy_oas": 3.52,
-    "hy_oas_1d_bp": -0.9999999999999787,
-    "hy_oas_5d_bp": -12.99999999999999
+    "dxy": 106.85399627685547,
+    "dxy_1d": 0.04119344562065752,
+    "dxy_5d": 0.7011550864427507,
+    "dxy_ma20": 105.7677001953125,
+    "gold": 3561.60009765625,
+    "gold_1d": -0.07294353715397994,
+    "gold_5d": -1.266874131713025,
+    "hy_oas": 3.51,
+    "hy_oas_1d_bp": -1.000000000000023,
+    "hy_oas_5d_bp": -6.000000000000005
   },
   "fedwatch": {
     "meeting_date": "2027-01-27",
     "current_range": "400-425",
     "probabilities": {
-      "400-425": 16.0,
-      "425-450": 84.0
+      "400-425": 90.0,
+      "425-450": 10.0
     },
     "ease_prob": 0.0,
-    "hold_prob": 16.0,
-    "hike_prob": 84.0,
+    "hold_prob": 90.0,
+    "hike_prob": 10.0,
     "zq_ticker": "ZQ=F",
-    "zq_price": 95.65,
-    "implied_rate": 4.35,
+    "zq_price": 95.835,
+    "implied_rate": 4.165,
     "dff": 4.14,
-    "as_of": "2026-12-30 11:27 KST",
+    "as_of": "2026-12-31 00:24 KST",
     "source": "ZQ Futures + FRED DFF"
   },
   "us_results": {
     "SPY": {
       "asset": "SPY",
-      "total_score": 88,
+      "total_score": 78,
       "signal": "매수",
       "original_signal": "매수",
       "module_scores": {
-        "trend": 35,
+        "trend": 30,
         "vix": 25,
-        "tactical": 15,
+        "tactical": 10,
         "breadth": 5,
         "rates": 8
       },
       "module_meta": {
         "trend": {
-          "close": 738.5800170898438,
-          "ma50": 735.8335217285156,
-          "ma200": 733.2488232421875,
-          "ret20": 1.7393450841713065,
+          "close": 736.1901245117188,
+          "ma50": 734.787548828125,
+          "ma200": 734.0275775146484,
+          "ret20": -0.06219941162852738,
           "max_score": 35
         },
         "vix": {
-          "vix": 15.550000190734863,
-          "vix_5d_chg": -8.529410642736101,
-          "vix_ratio20": 0.7766263090126709,
-          "off_10d_high": -38.77952588869119,
+          "vix": 15.470000267028809,
+          "vix_5d_chg": -10.835735291676475,
+          "vix_ratio20": 0.7800131269786561,
+          "off_10d_high": -34.91796394990791,
           "max_score": 25
         },
         "tactical": {
-          "dist20": 2.3917506580415138,
-          "ret10": 5.061469871423818,
-          "above_5dma": 1,
-          "two_of_three_up": 1,
+          "dist20": 2.0231375584925493,
+          "ret10": 7.2643798696098605,
+          "above_5dma": 0,
+          "two_of_three_up": 0,
           "max_score": 15
         },
         "breadth": {
           "bucket": "weak",
           "approx_pct": 35.0,
-          "ratio": 0.2947818735721614,
-          "ratio_ma20": 0.2978781296226619,
-          "ret20": -1.6375356545315856,
+          "ratio": 0.29497135529130586,
+          "ratio_ma20": 0.29776377119303443,
+          "ret20": -0.22020138620180152,
           "max_score": 15
         },
         "rates": {
@@ -89,44 +89,44 @@
     },
     "QQQ": {
       "asset": "QQQ",
-      "total_score": 73,
-      "signal": "매수",
-      "original_signal": "매수",
+      "total_score": 68,
+      "signal": "보유",
+      "original_signal": "보유",
       "module_scores": {
         "trend": 18,
         "vix": 25,
-        "tactical": 15,
+        "tactical": 10,
         "breadth": 3,
         "rates": 12
       },
       "module_meta": {
         "trend": {
-          "close": 678.6699829101562,
-          "ma50": 670.8028552246094,
-          "ma200": 687.0511828613281,
-          "ret20": 4.433919441462719,
+          "close": 676.419921875,
+          "ma50": 669.3122143554688,
+          "ma200": 687.86701171875,
+          "ret20": 1.132874382204574,
           "max_score": 30
         },
         "vix": {
-          "vix": 15.550000190734863,
-          "vix_5d_chg": -8.529410642736101,
-          "vix_ratio20": 0.7766263090126709,
-          "off_10d_high": -38.77952588869119,
+          "vix": 15.470000267028809,
+          "vix_5d_chg": -10.835735291676475,
+          "vix_ratio20": 0.7800131269786561,
+          "off_10d_high": -34.91796394990791,
           "max_score": 25
         },
         "tactical": {
-          "dist20": 3.2103143288550573,
-          "ret10": 6.1327225879239,
-          "above_5dma": 1,
-          "two_of_three_up": 1,
+          "dist20": 2.670664664064182,
+          "ret10": 8.15130204051162,
+          "above_5dma": 0,
+          "two_of_three_up": 0,
           "max_score": 15
         },
         "breadth": {
           "bucket": "weak",
           "approx_pct": 35.0,
-          "ratio": 0.22178674180789146,
-          "ratio_ma20": 0.22246532984706108,
-          "ret20": 1.1955205870924468,
+          "ratio": 0.2225023243928426,
+          "ratio_ma20": 0.22277001570031355,
+          "ret20": 1.4127028942820363,
           "max_score": 10
         },
         "rates": {
@@ -141,13 +141,13 @@
   "kr_results": {
     "KOSPI": {
       "asset": "KOSPI",
-      "total_score": 58,
+      "total_score": 69,
       "signal": "보유",
       "original_signal": "보유",
       "module_scores": {
-        "trend": 0,
+        "trend": 8,
         "vkospi": 8,
-        "tactical": 14,
+        "tactical": 17,
         "leadership": 3,
         "turnover": 10,
         "flow": 0,
@@ -156,10 +156,10 @@
       },
       "module_meta": {
         "trend": {
-          "close": 5155.740234375,
-          "ma50": 5276.054990234375,
-          "ma200": 6478.941423339844,
-          "ret20": -1.2531614270179348,
+          "close": 5238.43994140625,
+          "ma50": 5277.708984375,
+          "ma200": 6479.354921875,
+          "ret20": 0.33076915307610477,
           "max_score": 40
         },
         "vkospi": {
@@ -170,18 +170,18 @@
           "max_score": 27
         },
         "tactical": {
-          "dist20": -1.1699332843258636,
-          "ret10": 0.4774674129632617,
-          "above_5dma": 0,
+          "dist20": 0.3358028539012903,
+          "ret10": 2.0891578280257006,
+          "above_5dma": 1,
           "two_of_three_up": 1,
           "max_score": 17
         },
         "leadership": {
           "bucket": "neutral",
           "approx_pct": 50.0,
-          "rel": 0.14924917766491308,
-          "rel_ma20": 0.14115073630863942,
-          "rel_ret20": 5.798021886283311,
+          "rel": 0.14542497314352426,
+          "rel_ma20": 0.14095952608256998,
+          "rel_ret20": 3.0871642455136517,
           "max_score": 6
         },
         "turnover": {
@@ -191,31 +191,28 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": -2240.4,
-          "foreign_5d_bil": -4901.9,
-          "foreign_20d_bil": -125612.4,
-          "foreign_5d_ratio": -0.29,
+          "foreign_1d_bil": NaN,
+          "foreign_5d_bil": NaN,
+          "foreign_20d_bil": NaN,
+          "foreign_5d_ratio": NaN,
           "max_score": 20
         },
         "fx": {
-          "usdkrw": 1336.0799560546875,
-          "usdkrw_ret20": 0.9139092557618245,
+          "usdkrw": 1334.3699951171875,
+          "usdkrw_ret20": 0.7847561746937348,
           "max_score": 20
         },
         "oil": {
-          "wti": 78.23999786376953,
-          "wti_ret20": -5.048548040139133,
+          "wti": 76.88999938964844,
+          "wti_ret20": -11.01724785209729,
           "max_score": 10
         }
       },
-      "guardrail_reasons": [
-        "외국인 1일 순매도 → 매수 제한",
-        "5일·20일 누적 수급 동반 부진 → 매수 제한"
-      ]
+      "guardrail_reasons": []
     },
     "KOSDAQ": {
       "asset": "KOSDAQ",
-      "total_score": 99,
+      "total_score": 90,
       "signal": "매수",
       "original_signal": "매수",
       "module_scores": {
@@ -224,16 +221,16 @@
         "tactical": 17,
         "leadership": 12,
         "turnover": 8,
-        "flow": 9,
+        "flow": 0,
         "fx": 15,
         "oil": 8
       },
       "module_meta": {
         "trend": {
-          "close": 769.489990234375,
-          "ma50": 715.5492028808594,
-          "ma200": 898.4678012084961,
-          "ret20": 4.472201885456428,
+          "close": 761.7999877929688,
+          "ma50": 715.3954028320312,
+          "ma200": 898.4293511962891,
+          "ret20": 3.4281447856187253,
           "max_score": 36
         },
         "vkospi": {
@@ -244,8 +241,8 @@
           "max_score": 27
         },
         "tactical": {
-          "dist20": 4.54650509484642,
-          "ret10": 4.810875975099771,
+          "dist20": 3.555802969638,
+          "ret10": 3.7634342898753115,
           "above_5dma": 1,
           "two_of_three_up": 1,
           "max_score": 17
@@ -253,9 +250,9 @@
         "leadership": {
           "bucket": "strong",
           "approx_pct": 65.0,
-          "rel": 0.14924917766491308,
-          "rel_ma20": 0.14115073630863942,
-          "rel_ret20": 5.798021886283311,
+          "rel": 0.14542497314352426,
+          "rel_ma20": 0.14095952608256998,
+          "rel_ret20": 3.0871642455136517,
           "max_score": 12
         },
         "turnover": {
@@ -265,20 +262,20 @@
           "max_score": 12
         },
         "flow": {
-          "foreign_1d_bil": -21.5,
-          "foreign_5d_bil": 3048.6,
-          "foreign_20d_bil": -1266.4,
-          "foreign_5d_ratio": 0.43,
+          "foreign_1d_bil": NaN,
+          "foreign_5d_bil": NaN,
+          "foreign_20d_bil": NaN,
+          "foreign_5d_ratio": NaN,
           "max_score": 18
         },
         "fx": {
-          "usdkrw": 1336.0799560546875,
-          "usdkrw_ret20": 0.9139092557618245,
+          "usdkrw": 1334.3699951171875,
+          "usdkrw_ret20": 0.7847561746937348,
           "max_score": 20
         },
         "oil": {
-          "wti": 78.23999786376953,
-          "wti_ret20": -5.048548040139133,
+          "wti": 76.88999938964844,
+          "wti_ret20": -11.01724785209729,
           "max_score": 10
         }
       },
