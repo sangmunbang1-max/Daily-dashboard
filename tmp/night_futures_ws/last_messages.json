@@ -1,6 +1,6 @@
 [
   {
-    "received_at_kst": "2026-12-31T01:51:34.618669+09:00",
+    "received_at_kst": "2027-01-02T02:09:41.346657+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "H0MFCNT0",
@@ -15,14 +15,14 @@
         "msg_cd": "OPSP0000",
         "msg1": "SUBSCRIBE SUCCESS",
         "output": {
-          "iv": "9a6d0b1390be60c5",
-          "key": "gcwxaerupifebgjxspynhcxoxvzqiajo"
+          "iv": "3b8739a6d6ab1ddc",
+          "key": "mkdbynphvejbnttirusqpyothpzueoqq"
         }
       }
     }
   },
   {
-    "received_at_kst": "2026-12-31T01:51:34.814348+09:00",
+    "received_at_kst": "2027-01-02T02:09:41.564022+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "H0MFCNT0",
@@ -37,14 +37,14 @@
         "msg_cd": "OPSP0000",
         "msg1": "SUBSCRIBE SUCCESS",
         "output": {
-          "iv": "9a6d0b1390be60c5",
-          "key": "gcwxaerupifebgjxspynhcxoxvzqiajo"
+          "iv": "3b8739a6d6ab1ddc",
+          "key": "mkdbynphvejbnttirusqpyothpzueoqq"
         }
       }
     }
   },
   {
-    "received_at_kst": "2026-12-31T01:51:34.814416+09:00",
+    "received_at_kst": "2027-01-02T02:09:41.564105+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "H0MFASP0",
@@ -59,21 +59,21 @@
         "msg_cd": "OPSP0000",
         "msg1": "SUBSCRIBE SUCCESS",
         "output": {
-          "iv": "9a6d0b1390be60c5",
-          "key": "gcwxaerupifebgjxspynhcxoxvzqiajo"
+          "iv": "3b8739a6d6ab1ddc",
+          "key": "mkdbynphvejbnttirusqpyothpzueoqq"
         }
       }
     }
   },
   {
-    "received_at_kst": "2026-12-31T01:51:44.665579+09:00",
+    "received_at_kst": "2027-01-02T02:09:51.460311+09:00",
     "ws_url": "ws://ops.koreainvestment.com:21000",
     "msg_type": "ack",
     "tr_id": "PINGPONG",
     "parsed": {
       "header": {
         "tr_id": "PINGPONG",
-        "datetime": "20261231015144"
+        "datetime": "20270102020951"
       }
     }
   }
